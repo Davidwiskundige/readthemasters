@@ -1,0 +1,42 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 8–10 of Fuss, Correspondance mathématique et physique, tome I (1843).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: []
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full text of the letter from its first printing. The formulas were recomputed numerically; two that do not hold as printed are kept and noted. The heading and summary of the editor are omitted.
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex.
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex.

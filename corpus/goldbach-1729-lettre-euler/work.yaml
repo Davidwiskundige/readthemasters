@@ -1,0 +1,75 @@
+id: goldbach-1729-lettre-euler
+title: Lettre de Goldbach à Euler (1 décembre 1729)
+title_en: Letter to Euler on interpolating series and Fermat's primes (1 December
+  1729)
+authors:
+- name: Christian Goldbach
+  birth_year: 1690
+  death_year: 1764
+  mactutor: Goldbach
+publication:
+  year: 1843
+  venue: collected-works
+  pages: 8–10
+  title_full: Correspondance mathématique et physique de quelques célèbres géomètres
+    du XVIIIème siècle, publiée par P. H. Fuss, tome I (St. Petersburg, 1843), Lettre
+    II, pp. 8–10.
+edition:
+  year: 1843
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing (1843). Its editor, Paul Heinrich
+    Fuss, died in 1855; his heading and summary are not transcribed.
+discipline: mathematics
+tags:
+- number-theory
+- analysis
+language: la
+type: letter
+significance: The postscript of this letter put Fermat's number theory before the
+  young Euler. Goldbach asks whether he knows Fermat's observation that all numbers
+  $2^{2^{x-1}}+1$, that is $3, 5, 17$ and so on, are prime, which Fermat admitted
+  he could not prove. Euler answered on 8 January 1730 that he had been able to find
+  nothing about it, and that he was not persuaded that Fermat could rightly have inferred
+  it by induction alone.[1] He later found that the next case after $65537$ fails,
+  since $2^{32}+1$ is divisible by $641$. The body of the letter answers Euler's first
+  letter, on giving a meaning to the terms of a series between the whole-number places.
+  Goldbach proves that Euler's infinite product for the series $1, 2, 6, 24$, and
+  so on, gives the right values at $2$ and $3$; that product defines what is now called
+  the gamma function.
+significance_sources:
+- citation: Euler to Goldbach, 8 January 1730, in P. H. Fuss (ed.), Correspondance
+    mathématique et physique, tome I (1843), Lettre III, p. 18.
+  url: https://archive.org/details/bub_gb_ZT6u1fau4zUC
+source:
+  scan_url: https://archive.org/details/bub_gb_ZT6u1fau4zUC
+  scan_id: archive.org:bub_gb_ZT6u1fau4zUC (Fuss, Correspondance, tome I, 1843, pp.
+    8–10)
+sources:
+  death_date: Christian Goldbach, 1690–1764 (MacTutor archive, https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/).
+  publication_date: Title page of Fuss's Correspondance, tome I, St. Petersburg 1843.
+  edition: First printing, Fuss, Correspondance mathématique et physique, tome I (1843),
+    pp. 8–10, Internet Archive scan bub_gb_ZT6u1fau4zUC.
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1764
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1843
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'
