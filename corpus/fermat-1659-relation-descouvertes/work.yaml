@@ -1,0 +1,83 @@
+id: fermat-1659-relation-descouvertes
+title: Relation des nouvelles descouvertes en la science des nombres
+title_en: Account of the new discoveries in the science of numbers
+authors:
+- name: Pierre de Fermat
+  wikidata_id: Q75655
+  birth_year: 1607
+  death_year: 1665
+  mactutor: Fermat
+publication:
+  year: 1879
+  venue: bullettino-boncompagni
+  volume: '12'
+  pages: 737–740
+  title_full: '"Relation des découvertes en la science des nombres", piece XXIX in
+    Charles Henry, "Recherches sur les manuscrits de Pierre de Fermat", Bullettino
+    di bibliografia e di storia delle scienze matematiche e fisiche, tomo XII, Rome
+    1879, pp. 737–740. Reprinted in the offprint of 1880, pp. 213–216, and in Œuvres
+    de Fermat, vol. II, Paris 1894, no. CI, pp. 431–436.'
+edition:
+  year: 1879
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing (1879), a diplomatic print of Huygens's
+    manuscript copy. The editor, Charles Henry, died in 1926; his heading, footnotes
+    and marginal page references are not transcribed.
+discipline: mathematics
+tags:
+- number-theory
+language: fr
+type: letter
+significance: 'In August 1659 Fermat sent Carcavi, for Huygens, this summary of a
+  lifetime of work on numbers. It is the only place where he describes at any length
+  the method behind his theorems, infinite descent: from a supposed solution make
+  a smaller one, and so on, until the positive whole numbers run out. He says how
+  he used it first for impossibility proofs, such as that no right triangle in whole
+  numbers has a square area, and how hard it was to turn it to positive statements,
+  above all that every prime one more than a multiple of $4$ is a sum of two squares.
+  The construction of the smaller case, "tout le mystere de ma methode", he keeps
+  to himself. Around it stand the four-square theorem, what is now called Pell''s
+  equation, the impossibility of splitting a cube into two cubes, and the claim that
+  the numbers $2^{2^{k}}+1$ are all prime, which Euler later refuted. Euler''s published
+  proof of the two-squares theorem came a century later.[1]'
+significance_sources:
+- citation: 'Euler''s completed proof, in this corpus: "Demonstratio theorematis Fermatiani"
+    (1760).'
+  url: /works/euler-1760-theorematis-fermatiani/
+source:
+  scan_url: https://archive.org/details/bullebiblistoriamatema12
+  scan_id: archive.org:bullebiblistoriamatema12 (Bullettino XII, 1879, pp. 737–740)
+sources:
+  death_date: Pierre de Fermat, died 12 January 1665 (wikidata:Q75655; MacTutor archive,
+    https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/).
+  publication_date: Bullettino di bibliografia e di storia delle scienze matematiche
+    e fisiche, tomo XII, dated 1879 in the signature lines of the scanned volume.
+    The letter itself is of August 1659.
+  edition: First printing, Bullettino XII (1879), pp. 737–740, Internet Archive scan
+    bullebiblistoriamatema12, made from Leiden University Library, MS "Huygens, n°
+    10", pp. 140 and 143–147. Compared with the offprint of 1880 (Internet Archive
+    recherchessurlesmanuscritsdepi).
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1665
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1879
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'

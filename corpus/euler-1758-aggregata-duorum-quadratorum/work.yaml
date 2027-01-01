@@ -1,0 +1,87 @@
+id: euler-1758-aggregata-duorum-quadratorum
+title: De numeris qui sunt aggregata duorum quadratorum
+title_en: On the numbers which are sums of two squares
+authors:
+- name: Leonhard Euler
+  wikidata_id: Q7604
+  birth_year: 1707
+  death_year: 1783
+  mactutor: Euler
+  portrait:
+    file: portrait.jpg
+    alt: Portrait of Leonhard Euler
+    credit: Emanuel Handmann, pastel, 1753 (Kunstmuseum Basel)
+    source: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
+publication:
+  year: 1758
+  venue: novi-commentarii-petropolitanae
+  volume: '4'
+  pages: 3–40
+  title_full: '"De numeris, qui sunt aggregata duorum quadratorum", Novi Commentarii
+    Academiae Scientiarum Imperialis Petropolitanae, tomus IV (for 1752/3), St Petersburg
+    1758, pp. 3–40. Eneström index E228; reprinted in Opera Omnia, ser. I, vol. 2,
+    pp. 295–327.'
+edition:
+  year: 1758
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the original first printing in the Novi Commentarii
+    Academiae Scientiarum Imperialis Petropolitanae, tomus IV (1758), pp. 3–40 — an
+    original 18th-century edition with no modern critical apparatus, commentary, or
+    re-typesetting. Only Euler's own text is transcribed.
+discipline: mathematics
+tags:
+- number-theory
+language: la
+type: paper
+significance: 'Which whole numbers are sums of two squares? Euler starts from a list
+  up to $200$ and builds the theory in a chain of propositions. A product of two such
+  sums is again one (§ 5); dividing such a sum by a prime that is itself one leaves
+  another (§ 8); and a sum of two squares without common factor has no divisors except
+  numbers that are themselves sums of two squares (§ 22). The last is proved by descent,
+  the method Fermat had described but never shown at work on this theorem.[1] There
+  remained Fermat''s claim that every prime $4n+1$ is a sum of two squares. Euler
+  reduces it to one missing step, says so openly, and calls his argument a "tentamen
+  demonstrationis", an attempt at a proof (§ 28); he closed the gap in a sequel.[2]
+  The second half turns the theory into a primality test: a number $4n+1$ that is
+  a sum of two squares in exactly one way, without common factor, is prime, and two
+  different ways yield its factors, as with $1000009=293.\,3413$ (§ 48).'
+significance_sources:
+- citation: 'Fermat''s description of the descent, in this corpus: "Relation des nouvelles
+    descouvertes en la science des nombres" (1659), printed p. 738.'
+  url: /works/fermat-1659-relation-descouvertes/#p-738
+- citation: 'The sequel, in this corpus: "Demonstratio theorematis Fermatiani" (1760).'
+  url: /works/euler-1760-theorematis-fermatiani/
+source:
+  scan_url: https://archive.org/details/novicommentar417521753imp
+  scan_id: archive.org:novicommentar417521753imp (Novi Commentarii IV, 1758, pp. 3–40)
+sources:
+  death_date: Leonhard Euler, 1707–1783 (wikidata:Q7604; MacTutor archive, https://mathshistory.st-andrews.ac.uk/Biographies/Euler/).
+  publication_date: Title page of the scanned volume (1758); Euler Archive record
+    E228, https://scholarlycommons.pacific.edu/euler-works/228/.
+  edition: Original first printing, Novi Commentarii … Petropolitanae, tomus IV (1758),
+    pp. 3–40, Internet Archive scan novicommentar417521753imp (Natural History Museum,
+    London, copy).
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1783
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1758
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'

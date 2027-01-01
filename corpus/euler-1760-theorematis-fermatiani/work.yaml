@@ -1,0 +1,99 @@
+id: euler-1760-theorematis-fermatiani
+title: Demonstratio theorematis Fermatiani omnem numerum primum formae 4n+1 esse summam
+  duorum quadratorum
+title_en: Proof of Fermat's theorem that every prime number of the form 4n+1 is a
+  sum of two squares
+title_tex: Demonstratio theorematis Fermatiani omnem numerum primum formae $4n+1$
+  esse summam duorum quadratorum
+title_en_tex: Proof of Fermat's theorem that every prime number of the form $4n+1$
+  is a sum of two squares
+authors:
+- name: Leonhard Euler
+  wikidata_id: Q7604
+  birth_year: 1707
+  death_year: 1783
+  mactutor: Euler
+  portrait:
+    file: portrait.jpg
+    alt: Portrait of Leonhard Euler
+    credit: Emanuel Handmann, pastel, 1753 (Kunstmuseum Basel)
+    source: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
+publication:
+  year: 1760
+  venue: novi-commentarii-petropolitanae
+  volume: '5'
+  pages: 3–13
+  title_full: '"Demonstratio theorematis Fermatiani omnem numerum primum formae 4n+1
+    esse summam duorum quadratorum", Novi Commentarii Academiae Scientiarum Imperialis
+    Petropolitanae, tomus V (for 1754/5), St Petersburg 1760, pp. 3–13. Eneström index
+    E241; reprinted in Opera Omnia, ser. I, vol. 2, pp. 328–337.'
+edition:
+  year: 1760
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the original first printing in the Novi Commentarii
+    Academiae Scientiarum Imperialis Petropolitanae, tomus V (1760), pp. 3–13 — an
+    original 18th-century edition with no modern critical apparatus, commentary, or
+    re-typesetting. Only Euler's own text is transcribed.
+discipline: mathematics
+tags:
+- number-theory
+language: la
+type: paper
+significance: 'Fermat had announced that every prime of the form $4n+1$ is a sum of
+  two squares, and that he could prove it by descent, but he never published a proof.[1]
+  In his earlier paper on sums of two squares Euler had carried the descent through,
+  except for one step: he could not show that some number $a^{2n}-b^{2n}$ escapes
+  the divisor $4n+1$. This short paper supplies the step (§§ 3–5). If all the first
+  differences of the sequence $1, 2^{2n}, 3^{2n}, \ldots$ were divisible by $4n+1$,
+  so would be the differences of order $2n$; but those all equal $1.\,2.\,3\,\ldots\,2n$,
+  which a prime $4n+1$ cannot divide. Hence some $a^{2n}+(a-1)^{2n}$, a sum of two
+  squares without common factor, is divisible by the prime, and by the earlier paper
+  the prime is then itself a sum of two squares. It is the first published proof of
+  the theorem.[2]'
+significance_sources:
+- citation: 'Fermat''s own account, in this corpus: "Relation des nouvelles descouvertes
+    en la science des nombres" (1659), printed p. 738.'
+  url: /works/fermat-1659-relation-descouvertes/#p-738
+- citation: 'A. Weil, "Number Theory: An Approach through History from Hammurapi to
+    Legendre", Birkhäuser (1984), chapters II and III, on Fermat''s and Euler''s work
+    on sums of two squares.'
+relations:
+- to: euler-1758-aggregata-duorum-quadratorum
+  kind: cites
+  recommended: primary
+  note: 'The paper this one completes: § 2 takes from it the theorem that every divisor
+    of a sum of two squares without common factor is itself a sum of two squares.'
+source:
+  scan_url: https://archive.org/details/novicommentariac05impe
+  scan_id: archive.org:novicommentariac05impe (Novi Commentarii V, 1760, pp. 3–13)
+sources:
+  death_date: Leonhard Euler, 1707–1783 (wikidata:Q7604; MacTutor archive, https://mathshistory.st-andrews.ac.uk/Biographies/Euler/).
+  publication_date: Title page of the scanned volume, dated MDCCLX (1760); Euler Archive
+    record E241, https://scholarlycommons.pacific.edu/euler-works/241/.
+  edition: Original first printing, Novi Commentarii … Petropolitanae, tomus V (1760),
+    pp. 3–13, Internet Archive scan novicommentariac05impe (American Museum of Natural
+    History Library copy).
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1783
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1760
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'

@@ -1,0 +1,998 @@
+% Nederlandse vertaling, gemaakt uit onze eigen transcriptie (original.tex), niet uit een bestaande
+% vertaling. Alle wiskundige uitdrukkingen, rekentabellen en \origpage-markeringen zijn ongewijzigd;
+% alleen het proza, de woorden binnen \text{...} (HOUSESTYLE R21) en de redactionele noten zijn
+% vertaald. De gesignaleerde drukfouten in formules en tabellen staan er zoals gedrukt.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{3}
+\section*{OVER DE GETALLEN DIE SOMMEN VAN TWEE KWADRATEN ZIJN.}
+
+DOOR L.\ EULER.
+
+\textbf{§.~1.} De rekenkundigen plegen de aard van de getallen op verscheidene manieren te onderzoeken,
+doordat zij hun oorsprong hetzij door optelling, hetzij door vermenigvuldiging voorstellen. Van de eerste
+soort is zonder twijfel de samenstelling uit eenheden de eenvoudigste, waarbij alle gehele getallen worden
+opgevat als ontstaan door samenvoeging van eenheden. Vervolgens kunnen de getallen ook zo worden
+beschouwd, naarmate zij ontstaan uit de optelling van twee of meer andere gehele getallen; daartoe behoort
+het vraagstuk van de verdeling van de getallen, waarvan ik enkele jaren geleden de oplossing heb
+uiteengezet, en waarin wordt gevraagd op hoeveel verschillende manieren een willekeurig gegeven getal door
+optelling van twee of meer kleinere getallen kan ontstaan. Hier heb ik mij echter voorgenomen die
+samenstelling van getallen te overwegen waardoor zij uit de optelling van twee kwadraten voortkomen; en
+omdat op deze manier niet alle getallen ontstaan, want de menigte van getallen die niet door optelling van
+twee kwadraten kunnen worden voortgebracht is geweldig groot, zal ik hier de aard en de eigenschappen
+onderzoeken van die getallen die sommen van twee kwadraten zijn. Al zijn de meeste van deze eigenschappen
+\origpage{4}
+al bekend, en als het ware door inductie opgespoord, toch missen zij grotendeels stevige bewijzen; en omdat
+op hun waarheid een niet te verachten deel van de Diophantische Analyse steunt, zal ik in deze verhandeling
+van verscheidene van zulke proposities, die tot nu toe zonder bewijs zijn aanvaard, de bewijzen leveren;
+maar tegelijk zal ik ook die vermelden welke ik zelf tot op heden niet heb kunnen bewijzen, ook al kunnen
+wij aan hun waarheid op geen enkele manier twijfelen.
+
+\textbf{§.~2.} Omdat dan de kwadraatgetallen zijn: $0$, $1$, $4$, $9$, $16$, $25$, $36$, $49$,
+$64$, $81$, $100$, $121$, $144$, $169$, $196$, enz., zal het in de eerste plaats nuttig zijn de getallen te
+bekijken die uit de combinatie van telkens twee kwadraten ontstaan; ik geef ze daarom hier tot aan $200$:
+\[ \begin{array}{l}
+0, 1, 2, 4, 5, 8, 9, 10, 13, 16, 17, 18, 20, 25, 26, 29, \\
+32, 34, 36, 37, 40, 41, 45, 49, 50, 52, 53, 58, 61, 64, \\
+65, 68, 72, 73, 74, 80, 81, 82, 85, 89, 90, 97, 98, 100, \\
+101, 104, 106, 109, 113, 116, 117, 121, 122, 125, \\
+128, 130, 136, 137, 144, 145, 146, 148, 149, 153, \\
+157, 160, 162, 164, 169, 170, 173, 178, 180, 181, 185, \\
+193, 194, 169, 197, 200\ \text{enz.}
+\end{array} \]
+\ednote{In de laatste rij staat tussen $194$ en $197$ gedrukt $169$ in plaats van $196$; kennelijk een drukfout (verwisselde cijfers), want $169$ staat al in de rij erboven en $196=14^{2}+0$ ontbreekt anders.}
+Dit zijn namelijk alle getallen tot aan $200$ die uit de optelling van twee kwadraten voortkomen; en deze
+getallen, met alle die tot in het oneindige volgen, noem ik sommen van twee kwadraten. Het is duidelijk dat
+zij dus vervat zijn in deze algemene formule $xx+yy$, als voor $x$ en $y$ achtereenvolgens alle gehele
+getallen $0$, $1$, $2$, $3$, $4$, $5$, $6$ enz.\ worden ingevuld. De getallen die hier niet onder worden
+aangetroffen, zijn dus geen sommen van twee kwadraten; dat zijn bijgevolg
+\origpage{5}
+tot aan $200$:
+\[ \begin{array}{l}
+3, 6, 7, 11, 12, 14, 15, 19, 21, 22, 23, 24, 27, 28, 30, \\
+31, 33, 35, 38, 39, 42, 43, 44, 46, 47, 48, 51, 54, 55, \\
+56, 57, 59, 60, 62, 63, 66, 67, 69, 70, 71, 75, 76, 77, \\
+78, 79, 83, 84, 86, 87, 88, 91, 92, 93, 94, 95, 96, 99, \\
+102, 103, 105, 107, 108, 110, 111, 112, 114, 115, \\
+118, 119, 120, 123, 124, 126, 127, 129, 131, 132, 133, \\
+134, 135, 138, 139, 140, 141, 142, 143, 147, 150, \\
+151, 152, 154, 155, 156, 158, 159, 161, 163, 165, \\
+166, 167, 168, 171, 172, 174, 175, 176, 177, 179, \\
+182, 183, 184, 186, 187, 188, 189, 190, 191, 192, \\
+195, 198, 199, \text{enz.}
+\end{array} \]
+Hieruit blijkt dat, tenminste tot aan $200$, de menigte van getallen die geen sommen van twee kwadraten zijn
+groter is dan die van de getallen die wel sommen van twee kwadraten zijn. Overigens zal wie toekijkt meteen
+zien dat geen van beide reeksen door een vaste en aanwijsbare wet wordt geregeld; en juist daarom zal het
+moeilijker zijn de aard van beide te onderzoeken.
+
+\textbf{§.~3.} Omdat ieder kwadraatgetal ofwel even is, en in dat geval deelbaar door $4$ en vervat in deze
+vorm $4a$, ofwel oneven, en in dat geval vervat in deze vorm $8b+1$, zal ieder getal dat uit twee kwadraten
+is samengesteld, ofwel $1^{\text{o}}$. een som zijn van twee even kwadraten, en tot deze vorm $4a+4b$
+behoren; en het zal dus door $4$ deelbaar zijn.
+
+Ofwel $2^{\text{o}}$. Een som van twee kwadraten, het ene even, het andere oneven, en daarom zal het in een
+vorm als deze
+\origpage{6}
+$4a+8b+1$, ofwel in deze $4a+1$, vervat zijn: het zal dus één groter zijn dan een veelvoud van vier.
+
+Ofwel $3^{\text{o}}$. Een som van twee oneven kwadraten, en het zal dus van deze vorm $8a+1+8b+1$ zijn,
+ofwel in deze $8a+2$ vervat zijn. Het zal namelijk een oneven-even getal zijn [het dubbele van een oneven
+getal] en twee groter dan een veelvoud van acht.
+
+Omdat dus alle oneven getallen ofwel één groter zijn dan een veelvoud van vier, dat wil zeggen van deze vorm
+$4n+1$ zijn, ofwel één kleiner dan een veelvoud van vier, dat wil zeggen van deze vorm $4n-1$, blijkt dat
+geen oneven getallen van deze laatste vorm $4n-1$ sommen van twee kwadraten zijn; ofwel, uit de reeks van
+getallen die sommen van twee kwadraten zijn, worden alle getallen uitgesloten die in deze vorm $4n-1$ vervat
+zijn.
+
+Vervolgens, omdat alle oneven-even getallen ofwel twee groter zijn dan een veelvoud van acht, zodat zij
+$8n+2$ zijn, ofwel twee kleiner dan een veelvoud van acht, zodat zij $8n-2$ zijn, blijkt dat geen getallen
+van deze laatste vorm sommen van twee kwadraten zijn; en zo worden uit de reeks van getallen die sommen van
+twee kwadraten zijn, de getallen van deze vorm $8n-2$ uitgesloten.
+
+Intussen moet toch goed worden opgemerkt dat noch alle getallen die in deze vorm $4n+1$, noch alle die in
+deze $8n+2$ vervat zijn, sommen van twee kwadraten zijn. Van de eerste vorm worden namelijk deze getallen
+uitgesloten: $21$, $33$, $57$, $69$, $77$, $93$, $105$, $129$, enz., en van de laatste deze: $42$, $66$,
+$114$, $138$, $154$, enz.; de reden daarvan zal hierna worden onderzocht.
+
+\origpage{7}
+\textbf{§.~4.} Intussen zijn de getallen die sommen van twee kwadraten zijn toch door een zekere band zo met
+elkaar verbonden, dat uit één getal van deze aard oneindig veel andere van dezelfde natuur kunnen worden
+aangewezen. Om dit gemakkelijker te doorzien, zal ik de volgende lemma's toevoegen, die weliswaar algemeen
+genoeg bekend zijn.
+
+I. Als het getal $p$ een som van twee kwadraten is, dan zullen ook de getallen $4p$, $9p$, $16p$ en in het
+algemeen $nnp$ sommen van twee kwadraten zijn.
+
+Want als $p=aa+bb$, dan is $4p=4aa+4bb$; $9p=9aa+9bb$: $16p=16aa+16bb$ en $nnp=nnaa+nnbb$, en deze formules
+zijn eveneens sommen van twee kwadraten.
+
+II. Als het getal $p$ een som van twee kwadraten is, dan zal ook $2p$, en in het algemeen $2nnp$, een som van
+twee kwadraten zijn.
+
+Zij namelijk $p=aa+bb$; dan is $2p=2aa+2bb$. Maar $2aa+2bb=(a+b)^{2}+(a-b)^{2}$, en daarom zal
+$2p=(a+b)^{2}+(a-b)^{2}$ zijn, en dus een som van twee kwadraten. Hieruit volgt verder
+$2nnp=nn(a+b)^{2}+nn(a-b)^{2}$.
+
+III. Als het even getal $2p$ een som van twee kwadraten is, dan zal ook zijn helft $p$ een som van twee
+kwadraten zijn.
+
+Zij namelijk $2p=aa+bb$; dan zijn de getallen $a$ en $b$ ofwel beide even, ofwel beide oneven, en in beide
+gevallen zal dus zowel $\frac{a+b}{2}$ als $\frac{a-b}{2}$ een geheel getal zijn. Nu is
+$aa+bb=2\left(\frac{a+b}{2}\right)^{2}+2\left(\frac{a-b}{2}\right)^{2}$,
+\origpage{8}
+en als deze waarde wordt ingevuld, wordt $p=\left(\frac{a+b}{2}\right)^{2}+\left(\frac{a-b}{2}\right)^{2}$.
+
+Hierdoor worden dus alle even getallen die sommen van twee kwadraten zijn, door voortgezette halvering ten
+slotte teruggebracht tot oneven getallen van dezelfde aard. Omgekeerd zullen dus, als alleen de oneven
+getallen bekend zijn die sommen van twee kwadraten zijn, daaruit ook alle even getallen door voortgezette
+verdubbeling worden afgeleid.
+
+\textbf{§.~5.} Vervolgens is de volgende stelling het vermelden waard, die de natuur van de getallen die
+sommen van twee kwadraten zijn niet weinig verheldert.
+
+STELLING. \emph{Als $p$ en $q$ twee getallen zijn die elk een som van twee kwadraten zijn, dan zal ook hun
+product $pq$ een som van twee kwadraten zijn.}
+
+BEWIJS. Zij $p=aa+bb$ en $q=cc+dd$; dan is $pq=(aa+bb)(cc+dd)=aacc+aadd+bbcc+bbdd$. Deze uitdrukking kan zo
+worden voorgesteld, dat
+\[ pq=aacc+2abcd+bbdd+aadd-2abcd+bbcc, \]
+en dus $pq=(ac+bd)^{2}+(ad-bc)^{2}$; daarom zal het product $pq$ een som van twee kwadraten zijn. Q.\ E.\ D.
+
+Uit deze propositie volgt dat, hoeveel getallen die elk een som van twee kwadraten zijn men ook met elkaar
+vermenigvuldigt, de producten altijd sommen van twee kwadraten zijn. En uit de gegeven algemene vorm blijkt
+dat een product van twee zulke getallen op twee manieren
+\origpage{9}
+in twee kwadraten kan worden ontbonden: want als $p=aa+bb$ en $q=cc+dd$, dan zal zowel
+$pq=(ac+bd)^{2}+(ad-bc)^{2}$ zijn, als $pq=(ac-bd)^{2}+(ad+bc)^{2}$, en deze formules zullen verschillend
+zijn, tenzij $a=b$ of $c=d$. Omdat bijvoorbeeld $5=1+4$ en $13=4+9$, zal het product $5.\,13=65$ op twee
+manieren een som van twee kwadraten zijn, namelijk $65=(1.\,3+2.\,2)^{2}+(2.\,3-1.\,2)^{2}=49+16$, en
+$65=(2.\,2-1.\,3)^{2}+(2.\,3+1.\,2)^{2}=1+64$. En als men een product heeft van meer getallen die elk een som
+van twee kwadraten zijn, dan zal het op meer manieren in twee kwadraten kunnen worden ontbonden. Neemt men
+bijvoorbeeld het getal $1105=5.\,13.\,17$, dan zijn de ontbindingen ervan in twee kwadraten deze:
+$1105=33^{2}+4^{2}=32^{2}+9^{2}=31^{2}+12^{2}=24^{2}+23^{2}$. Hier zijn er dus vier ontbindingen.
+
+\textbf{§.~6.} Maar al staat zo vast dat, als de factoren $p$ en $q$ sommen van twee kwadraten zijn, ook het
+product $pq$ een som van twee kwadraten zal zijn, toch volgt hieruit niet het omgekeerde van deze propositie:
+dat, als het product een som van twee kwadraten is, ook zijn factoren getallen van dezelfde natuur zouden
+zijn; want noch de regels van de logica, noch de natuur van de zaak zelf zouden deze conclusie goedkeuren.
+Het getal $45=36+9$ is immers een som van twee kwadraten, terwijl toch van zijn factoren $3.\,15$ geen van
+beide een som van twee kwadraten is. Steviger lijkt echter deze conclusie: als het product $pq$ en één van
+zijn factoren, $p$, sommen van twee kwadraten zijn, dan zal ook de andere factor $q$ een som van twee
+kwadraten zijn. Maar al is deze conclusie misschien waar, door de regels van het redeneren wordt zij toch
+niet bevestigd; want
+\origpage{10}
+hoewel bewezen is dat, als van het product $pq$ de twee factoren $p$ en $q$ sommen van twee kwadraten zijn,
+ook $pq$ zelf een som van twee kwadraten zal zijn, kan hieruit niet met een wettige gevolgtrekking worden
+afgeleid dat, als zowel het product $pq$ als de ene factor $p$ sommen van twee kwadraten zijn, ook de andere
+factor $q$ een som van twee kwadraten zal zijn. Dat zo'n gevolgtrekking niet wettig is, toont dit voorbeeld
+duidelijk aan: het is zeker dat, als de twee factoren $p$ en $q$ even getallen zijn, ook het product $pq$ een
+even getal zal zijn; maar als iemand hieruit zou willen besluiten dat, als het product $pq$ en de ene factor
+$p$ even getallen zijn, ook de andere factor $q$ even zal zijn, dan zou hij zich deerlijk vergissen.
+
+\textbf{§.~7.} Als het dus waar is dat, wanneer het product $pq$ en één van zijn factoren, $p$, sommen van
+twee kwadraten zijn, ook de andere factor $q$ een som van twee kwadraten is, dan kan deze propositie niet uit
+de eerder bewezene worden afgeleid, maar moet zij door een eigen bewijs worden gestaafd. Dit bewijs is echter
+niet zo eenvoudig als het voorgaande, en kan alleen langs verscheidene omwegen worden opgebouwd; en het
+bewijs dat ik heb gevonden, lijkt van dien aard dat het geen geringe denkkracht vergt. Daarom zal ik de
+proposities waaruit ten slotte niet alleen deze waarheid voortkomt, maar ook andere opmerkelijke
+eigenschappen van zulke getallen die sommen van twee kwadraten zijn worden gekend, hier met hun bewijzen op
+volgorde voorleggen, en mij ervoor inspannen dat er aan de strengheid van het bewijzen niets te wensen
+overblijft. Wat ik echter tot nu toe over deze getallen heb vooropgestuurd, zal ik, omdat het gewoon en
+algemeen bekend is, in de volgende bewijzen als lemma's gebruiken.
+
+\origpage{11}
+\subsection*{PROPOSITIE I.}
+
+\textbf{§.~8.} \emph{Als het product $pq$ een som van twee kwadraten is, en de ene factor $p$ een priemgetal
+is en eveneens een som van twee kwadraten, dan zal ook de andere factor $q$ een som van twee kwadraten zijn.}
+
+\subsection*{BEWIJS.}
+
+Zij $pq=aa+bb$, en $p=cc+dd$; omdat $p$ een priemgetal is, zullen $c$ en $d$ onderling ondeelbare getallen
+zijn. Dan is $q=\frac{aa+bb}{cc+dd}$, en dus zal, omdat $q$ een geheel getal is, de teller $aa+bb$ door de
+noemer $cc+dd$ deelbaar zijn. Hieruit volgt dat ook het getal $cc(aa+bb)=aacc+bbcc$ door $cc+dd$ deelbaar is;
+en omdat ook dit getal $aa(cc+dd)=aacc+aadd$ door $cc+dd$ deelbaar is, moet noodzakelijk het verschil van deze
+getallen, $aacc+bbcc-aacc-aadd$ ofwel $bbcc-aadd$, door $cc+dd$ deelbaar zijn. Omdat nu $cc+dd$ een priemgetal
+is, en $bbcc-aadd$ de factoren $bc+ad$ en $bc-ad$ heeft, zal één van deze factoren, namelijk
+$bc+ad$\ednote{In de druk staat $bc+ad$; de zin eist $bc\pm ad$, zoals in de volgende zin.}
+door $cc+dd$ deelbaar zijn. Zij dus $bc\pm ad=mcc+mdd$. Welke getallen $a$ en $b$ nu ook zijn, zij kunnen zo
+worden uitgedrukt dat $b=mc+x$ en $a=\pm md+y$, waarbij $x$ en $y$ gehele getallen zijn, positief of negatief.
+Als men deze waarden voor $b$ en $a$ invult, zal de vergelijking $bc\pm ad=mcc+mdd$ deze vorm aannemen:
+$mcc+cx+mdd\pm dy=mcc+mdd$ ofwel $cx\pm dy=0$. Dus is $\frac{x}{y}=\mp\frac{d}{c}$, en omdat $d$ en $c$
+onderling ondeelbare getallen zijn, moet $x=nd$ en $y=\mp nc$ zijn, waaruit men krijgt $a=\pm md\mp nc$ en
+$b=mc+nd$;
+\origpage{12}
+zulke waarden zullen de getallen $a$ en $b$ namelijk moeten hebben, wil het getal $pq=aa+bb$ deelbaar zijn
+door het priemgetal $p=cc+dd$. Vult men nu deze waarden voor $a$ en $b$ in, dan wordt
+\[ pq=mmdd-2mncd+nncc+mmcc+2mncd+nndd, \]
+ofwel $pq=(mm+nn)(cc+dd)$. Omdat nu $p=cc+dd$, is $q=mm+nn$; en dus, als het product $pq$ een som van twee
+kwadraten $aa+bb$ is, en de ene factor $p$ een priemgetal is en eveneens een som van twee kwadraten $cc+dd$,
+volgt noodzakelijk dat ook de andere factor $q$ een som van twee kwadraten is. Q.\ E.\ D.
+
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~9.} Als dus een som van twee kwadraten deelbaar is door een priemgetal dat zelf een som van twee
+kwadraten is, dan zal ook het quotiënt dat uit de deling ontstaat een som van twee kwadraten zijn. Als dus een
+som van twee kwadraten deelbaar is door een van deze priemgetallen $2$, $5$, $13$, $17$, $29$, $37$, $41$,
+$53$, $61$, $73$, $89$, $97$ enz., dan zal het quotiënt altijd een som van twee kwadraten zijn.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~10.} Als dus de letters $\alpha$, $\beta$, $\gamma$, $\delta$, enz.\ zulke priemgetallen aanduiden
+die sommen van twee kwadraten zijn, dan blijkt hieruit dat, als het product $\alpha q$ een som van twee
+kwadraten is, ook de factor $q$ een som van twee kwadraten zal zijn.
+
+\origpage{13}
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~11.} Hieruit leidt men verder gemakkelijk af dat, als het product $\alpha\beta q$ een som van twee
+kwadraten is, ook de factor $q$ een som van twee kwadraten zal zijn. Want omdat $\alpha\beta q$ een som van
+twee kwadraten is, zal volgens \emph{het voorgaande gevolg} ook $\beta q$ een som van twee kwadraten zijn; en
+om dezelfde reden zal ook $q$ een som van twee kwadraten zijn.
+
+\subsection*{GEVOLG 4.}
+
+\textbf{§.~12.} Op gelijke wijze is het duidelijk dat, als het product $\alpha\beta\gamma\delta\varepsilon q$
+een som van twee kwadraten is, ook de factor $q$ dan een som van twee kwadraten is; en daarom zal, als het
+product $pq$ een som van twee kwadraten is, en zijn factor $p$ een product van willekeurig veel priemgetallen
+die elk een som van twee
+kwadraten\ednote{In de druk staat ``quadratornm'' (een omgekeerde u) in plaats van ``quadratorum''; kennelijk een drukfout.}
+zijn, ook de andere factor $q$ een som van twee kwadraten zijn.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~13.} De regels van de logica staan niet toe dat deze propositie zo wordt omgekeerd, dat, telkens
+als de ene factor $q$ een som van twee kwadraten is, ook van de andere factor $p$ zou mogen worden beweerd dat
+hij ofwel een som van twee kwadraten is, als hij priem is, ofwel een product van priemgetallen die elk een som
+van twee kwadraten zijn. Want juist hierover staat nog niet vast of een product van enkele priemgetallen die
+zelf geen sommen van twee kwadraten zijn, niet toch een som van twee kwadraten kan zijn; integendeel, wij
+hebben al een geval waarin het product
+\origpage{14}
+$45=3.\,3.\,5$ een som van twee kwadraten is, hoewel zijn factoren $3$ en $3$ niet van deze aard zijn. Maar de
+propositie van \emph{het laatste gevolg} kan zo worden omgekeerd, dat uit de ontkenning van het gevolg terecht
+tot de ontkenning van het voorafgaande wordt besloten; en deze omkering zal ik, omdat zij van het grootste
+belang is, in deze propositie vervatten.
+
+\subsection*{PROPOSITIE II.}
+
+\textbf{§.~14.} \emph{Als het product $pq$ een som van twee kwadraten is, maar zijn factor $q$ geen som van
+twee kwadraten is, dan zal de andere factor $p$, als hij een priemgetal is, geen som van twee kwadraten zijn;
+en als hij niet priem is, zal hij in elk geval zeker een priemfactor hebben die geen som van twee kwadraten
+is.}
+
+\subsection*{BEWIJS.}
+
+Omdat de andere factor $p$ ofwel een priemgetal, ofwel een samengesteld getal is, past het beide gevallen
+afzonderlijk te overwegen. Zij ten 1e $p$ een priemgetal; omdat dan, als het een som van twee kwadraten was,
+ook de andere factor $q$ een som van twee kwadraten zou zijn, wat met de veronderstelling in strijd is, volgt
+dat de factor $p$ geen som van twee kwadraten is. Zij ten 2e $p$ een samengesteld getal; dan blijkt uit het
+voorgaande dat, als al zijn priemfactoren sommen van twee kwadraten waren, ook de andere factor $q$ van
+dezelfde aard zou zijn. Omdat nu volgens de veronderstelling $q$ geen som van twee kwadraten is, volgt dat niet
+alle factoren van $p$ sommen van twee kwadraten zijn. Q.\ E.\ D.
+
+\origpage{15}
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~15.} Als dus het product $pq$ een som van twee kwadraten is, maar zijn ene factor $q$ niet in twee
+kwadraten te ontbinden is, dan zal de andere factor $p$ ofwel zelf geen som van twee kwadraten zijn, ofwel in
+elk geval een priemfactor hebben die niet in twee kwadraten te ontbinden is. Als bijvoorbeeld $pq=45$ en $q=3$,
+dan is $p=15$, en dit heeft de factor $3$, die geen som van twee kwadraten is.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~16.} Hieruit mag men echter nog niet besluiten dat de andere factor $p$ in het geheel geen som van
+twee kwadraten is; want hoewel dit zeker is in het geval dat $p$ een priemgetal is, staat het toch nog niet
+vast in het geval dat $p$ een samengesteld getal is, omdat $p$ een factor zou kunnen hebben die niet in twee
+kwadraten te ontbinden is, ook al was het getal $p$ zelf een som van twee kwadraten.
+
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~17.} Wel mag men dit afleiden: als $p$ een som van twee kwadraten was, dan moet het niet slechts
+één, maar ten minste twee priemfactoren hebben die niet in twee kwadraten te ontbinden zijn. Zij namelijk
+$p=\alpha\beta\gamma\delta$, en $\delta$ die factor die niet in twee kwadraten te ontbinden is; dan is het
+duidelijk dat, als $p$ een som van twee kwadraten was, na verwijdering van de factor $\delta$ de overblijvende
+factor $\alpha\beta\gamma$ bovendien een factor moet hebben die niet in twee kwadraten te ontbinden is.
+
+\origpage{16}
+\subsection*{SCHOLION.}
+
+\textbf{§.~18.} Wanneer de vraag wordt gesteld naar de delers van getallen die sommen van twee kwadraten zijn,
+moeten bij de som van kwadraten $aa+bb$ deze gevallen goed worden onderscheiden: of deze kwadraten $aa$ en
+$bb$, ofwel hun wortels $a$ en $b$, onderling ondeelbare getallen zijn of niet. Want als $a$ en $b$ geen
+onderling ondeelbare getallen zijn, maar een gemeenschappelijke deler $n$ hebben, zodat $a=nc$ en $b=nd$, dan
+zal de som van de kwadraten $nncc+nndd=nn(cc+dd)$ zijn, en dus de deler $n$ hebben, dat wil zeggen: een
+willekeurig getal. Maar als de wortels $a$ en $b$ onderling ondeelbare getallen zijn, dan zal de som van de
+kwadraten $aa+bb$ veel getallen niet als delers toelaten; het is namelijk duidelijk dat zo'n som van twee
+kwadraten $aa+bb$ nooit door $3$ deelbaar is. Want omdat volgens de veronderstelling niet elk van beide
+kwadraten afzonderlijk door $3$ deelbaar is, daar zij anders niet onderling ondeelbaar zouden zijn, zou, als de
+som $aa+bb$ door $3$ deelbaar was, geen van beide door $3$ deelbaar zijn. De wortels van beide zouden dus ofwel
+van deze vorm $3m+1$, ofwel van deze $3m-1$ zijn; maar de som van twee zulke kwadraten laat, door $3$ gedeeld,
+altijd de rest $2$, en is dus nooit door $3$ deelbaar. Op dezelfde manier ziet men in dat een som van twee
+onderling ondeelbare kwadraten $aa+bb$ nooit door $7$, of $11$, of $19$ enz.\ deelbaar is. Maar welke getallen
+het in het algemeen zijn die nooit delers van een som van twee onderling ondeelbare kwadraten kunnen zijn, laat
+zich op deze manier niet gemakkelijk bepalen. Daarom past het een propositie te bewijzen die overigens goed
+genoeg bekend is: dat een som van twee onderling ondeelbare kwadraten geen andere
+\origpage{17}
+priemdelers toelaat dan die welke zelf sommen van twee kwadraten zijn. Maar eerst moet de volgende propositie
+worden vooropgesteld.
+
+\subsection*{PROPOSITIE III.}
+
+\textbf{§.~19.} \emph{Als een som van twee onderling ondeelbare kwadraten $aa+bb$ door het getal $p$ deelbaar
+is, dan kan altijd een som van twee andere kwadraten $cc+dd$ worden aangewezen die door hetzelfde getal $p$
+deelbaar is, en wel zo dat deze som $cc+dd$ niet groter is dan $\frac{1}{2}pp$.}
+
+\subsection*{BEWIJS.}
+
+Zij de som van twee onderling ondeelbare kwadraten $aa+bb$ deelbaar door het getal $p$, en $a$ en $b$ getallen
+zo groot als men wil. Omdat dus noch $a$ noch $b$ afzonderlijk door $p$ deelbaar is, kunnen de getallen $a$ en
+$b$ zo worden uitgedrukt dat $a=mp\pm c$ en $b=np\pm d$, waarbij men de getallen $m$ en $n$ zo mag bepalen dat
+$c$ en $d$ niet groter zijn dan de helft van $p$. Dan is
+$aa+bb=mmpp\pm 2mcp+cc+nnpp\pm 2ndp+dd$; en omdat deze formule zowel in haar geheel door $p$ deelbaar is
+(volgens de veronderstelling), als haar deel $mmpp\pm 2mcp+nnpp\pm 2ndp$ uit zichzelf de deler $p$ heeft, moet
+noodzakelijk het andere deel $cc+dd$, dat een som van twee kwadraten is, eveneens door $p$ deelbaar zijn. Maar
+omdat de wortels $c$ en $d$ niet groter zijn dan de helft van $p$, zal de som van de kwadraten $cc+dd$ niet
+groter zijn dan tweemaal het kwadraat $\frac{1}{4}pp$; en dus kan een som van twee kwadraten $cc+dd$ worden
+aangewezen die niet groter is dan $\frac{1}{2}pp$, en die toch door $p$ deelbaar is. Q.\ E.\ D.
+
+\origpage{18}
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~20.} Als er dus geen som van twee onderling ondeelbare kwadraten bestaat die door het getal $p$
+deelbaar is en niet groter is dan $\frac{1}{2}pp$, dan bestaan er in het geheel geen sommen van twee onderling
+ondeelbare kwadraten die door dit getal $p$ deelbaar zijn.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~21.} Omdat er zo geen som van twee onderling ondeelbare kwadraten bestaat beneden
+$\frac{1}{2}.\,3^{2}$, ofwel beneden $4\frac{1}{2}$, die door $3$ deelbaar is, volgt hieruit zonneklaar dat in
+het geheel geen som van twee onderling ondeelbare kwadraten door $3$ deelbaar is. En op gelijke wijze volgt voor
+het getal $7$, omdat er geen som van twee kwadraten beneden $\frac{1}{2}7^{2}=24\frac{1}{2}$ bestaat die door
+$7$ deelbaar is, dat er zelfs onder de grootste getallen geen sommen van twee onderling ondeelbare kwadraten
+bestaan die door $7$ deelbaar zijn.
+
+\subsection*{PROPOSITIE IV.}
+
+\textbf{§.~22.} \emph{Een som van twee onderling ondeelbare kwadraten kan niet worden gedeeld door enig getal
+dat zelf geen som van twee kwadraten is.}
+
+\subsection*{BEWIJS.}
+
+Om dit te bewijzen, stellen wij dat een som van twee onderling ondeelbare kwadraten $aa+bb$ deelbaar is door het
+getal $p$, dat geen som van twee kwadraten is. Dan zou een andere som van twee onderling ondeelbare kwadraten
+\origpage{19}
+$cc+dd$ kunnen worden aangewezen, niet groter dan $\frac{1}{2}pp$, die door $p$ deelbaar is. Zij dus
+$cc+dd=pq$; omdat $p$ geen som van twee kwadraten is, zal ofwel het getal $q$ zelf niet zo'n som zijn, ofwel in
+elk geval een factor $r$ hebben die geen som van twee kwadraten is. Omdat nu $pq<\frac{1}{2}pp$, zal
+$q<\frac{1}{2}p$ zijn, en des te meer $r<\frac{1}{2}p$. Omdat dus $cc+dd$ ook deelbaar is door
+$r<\frac{1}{2}p$, zou volgens \emph{de voorgaande propositie} een som van twee kwadraten $ee+ff$ kunnen worden
+aangewezen die door hetzelfde getal $r$ deelbaar is en niet groter dan $\frac{1}{2}rr$, en dus zeker niet groter
+dan $\frac{1}{8}pp$. En omdat $r$ geen som van twee kwadraten is, zou men, door op dezelfde manier verder te
+gaan, steeds tot kleinere sommen van twee kwadraten afdalen die door een getal dat geen som van twee kwadraten is
+deelbaar zijn. Omdat er nu onder de kleinste getallen geen som van twee onderling ondeelbare kwadraten bestaat
+die deelbaar is door een getal dat geen som van twee kwadraten is, zullen er ook onder de grootste getallen geen
+zulke sommen van twee kwadraten zijn die deelbaar zijn door getallen die zelf geen sommen van twee kwadraten
+zijn. Q.\ E\ednote{De punt na E ontbreekt in de druk; kennelijk een drukfout voor ``Q. E. D.''.} D.
+
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~23.} Als dus een som van twee onderling ondeelbare kwadraten geen priemgetal is, dan zullen ook al
+haar priemfactoren sommen van twee kwadraten zijn. Zoals dus een product van willekeurig veel priemgetallen die
+zelf sommen van twee kwadraten zijn, eveneens een som van twee kwadraten is, zo is nu het omgekeerde van deze
+propositie bewezen: dat een som
+\origpage{20}
+van twee (onderling ondeelbare) kwadraten door vermenigvuldiging alleen kan ontstaan uit getallen die zelf
+sommen van twee kwadraten zijn.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~24.} Alle getallen die sommen van twee onderling ondeelbare kwadraten zijn, zijn dus ofwel zelf vervat
+in deze reeks van priemgetallen:
+\[ \begin{array}{l}
+2, 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, 113, \text{enz.}
+\end{array} \]
+ofwel zij zijn door vermenigvuldiging uit twee of meer getallen van deze reeks samengesteld. Al deze
+priemgetallen behalve $2$ zijn één groter dan een veelvoud van vier, ofwel zijn in deze vorm $4n+1$ vervat.
+
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~25.} Als dus een som van twee kwadraten $aa+bb$ deelbaar is door een getal dat geen som van twee
+kwadraten is, dan zal men hieruit inzien dat die kwadraten $aa$ en $bb$ niet onderling ondeelbaar zijn, en dus
+evenmin hun wortels $a$ en $b$.
+
+\subsection*{GEVOLG 4.}
+
+\textbf{§.~26.} Maar omdat, als $a=nc$ en $b=nd$, de som van twee kwadraten $aa+bb=nn(cc+dd)$ door ieder
+willekeurig getal $n$ dat geen som van twee kwadraten is kan worden gedeeld, daar zij niet alleen door $n$, maar
+ook door $nn$ deelbaar is, is het duidelijk dat, als een som van twee kwadraten deelbaar is door enig getal dat
+geen som van twee kwadraten is, zij dan ook door het kwadraat van dat getal deelbaar zal zijn. Zo is
+$45=36+9$, omdat het deelbaar is door $3$, tegelijk ook deelbaar door $9$.
+
+\origpage{21}
+\subsection*{GEVOLG 5.}
+
+\textbf{§.~27.} Omdat geen van de getallen die in deze vorm $4n-1$ vervat zijn een som van twee kwadraten is, is
+het ook duidelijk dat geen som van onderling ondeelbare kwadraten kan worden gedeeld door enig priemgetal dat in
+de vorm $4n-1$ vervat is; deze priemgetallen zijn:
+\[ \begin{array}{l}
+3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107\ \text{enz.}
+\end{array} \]
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~28.} Omdat alle priemgetallen die sommen van twee kwadraten zijn, twee uitgezonderd, deze reeks vormen:
+\[ \begin{array}{c}
+5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, \\
+113, 137, 149, \text{enz.}
+\end{array} \]
+die niet alleen in deze vorm $4n+1$ vervat zijn, maar waarin wij ook, hoe ver de reeks ook wordt voortgezet,
+werkelijk alle priemgetallen van deze vorm $4n+1$ zullen zien voorkomen, mag men door inductie met genoeg
+waarschijnlijkheid besluiten dat er geen priemgetal van de vorm $4n+1$ bestaat dat niet tegelijk een som van twee
+kwadraten is. Maar omdat een inductie, hoe uitgebreid ook, niet de plaats van een bewijs kan innemen, mag men
+deze waarheid, dat ieder priemgetal van de vorm $4n+1$ tegelijk een som van twee kwadraten is, toch nog niet
+onder de bewezen waarheden van de wiskunde rekenen, ook al aarzelt niemand haar te erkennen. \emph{Fermat} heeft
+weliswaar verklaard dat hij het bewijs ervan had gevonden; maar omdat hij het nergens openbaar heeft gemaakt,
+hechten wij wel terecht geloof aan de bewering van deze zeer diepzinnige man, en geloven wij deze
+\origpage{22}
+eigenschap van de getallen; maar deze kennis van ons steunt op louter geloof, zonder weten. Hoewel ik nu veel
+vergeefse moeite heb gedaan om het bewijs op te sporen, heb ik toch een ander argument gevonden om deze waarheid
+te staven, dat, ook al heeft het niet de hoogste strengheid, toch samen met de inductie vrijwel gelijkwaardig
+lijkt aan een streng bewijs.
+
+\subsection*{PROPOSITIE V.}
+
+\textbf{§.~28.}\ednote{Het nummer 28 is hier voor de tweede keer gedrukt, na het Scholion op blz. 21; kennelijk een drukfout in de nummering, die de druk daarna met 29 voortzet.}
+\emph{Ieder priemgetal dat één groter is dan een veelvoud van vier, is een som van twee kwadraten.}
+
+\subsection*{POGING TOT EEN BEWIJS.}
+
+De priemgetallen waarover hier wordt gesproken, zijn in deze vorm $4n+1$ vervat. Als nu het getal $4n+1$ priem
+is, heb ik bewezen dat deze vorm $a^{4n}-b^{4n}$ er altijd door deelbaar is, welke getallen ook voor $a$ en $b$
+worden ingevuld, mits geen van beide afzonderlijk door $4n+1$ deelbaar is. Omdat nu
+$a^{4n}-b^{4n}=(a^{2n}-b^{2n})(a^{2n}+b^{2n})$, moet één van beide factoren, namelijk ofwel $a^{2n}-b^{2n}$,
+ofwel $a^{2n}+b^{2n}$, deelbaar zijn door het priemgetal $4n+1$. Naarmate echter voor $a$ en $b$ steeds andere
+getallen worden genomen, zal in sommige gevallen de formule $a^{2n}-b^{2n}$, in andere de formule
+$a^{2n}+b^{2n}$ door $4n+1$ deelbaar zijn; daarom mag men aannemen, ook al kan ik dit nog niet met een stevig
+bewijs aantonen, dat er voor $a$ en $b$ altijd zulke getallen kunnen worden aangewezen dat de formule
+$a^{2n}-b^{2n}$ niet door $4n+1$ deelbaar is; in die gevallen zal dus de andere formule $a^{2n}+b^{2n}$
+noodzakelijk door $4n+1$ deelbaar zijn. Zij $a^{n}=p$ en $b^{n}=q$; dan heeft men
+\origpage{23}
+een som van twee kwadraten $pp+qq$ die door $4n+1$ deelbaar is, en wel zo dat geen van beide kwadraten $pp$ of
+$qq$ afzonderlijk de deler $4n+1$ heeft. En ook al hebben $pp$ en $qq$ misschien een gemeenschappelijke deler
+$mm$, zodat $pp+qq=mm(rr+ss)$, dan moet toch, omdat de gemeenschappelijke factor $mm$ niet de deler $4n+1$ heeft,
+de som van twee onderling ondeelbare kwadraten $rr+ss$ de deler $4n+1$ hebben. Omdat nu zo'n som van twee
+kwadraten geen andere delers toelaat dan die welke zelf sommen van twee kwadraten zijn, moet het priemgetal
+$4n+1$ een som van twee kwadraten zijn.
+
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~29.} Dit bewijs zou dus volkomen zijn, als maar bewezen kon worden dat er altijd zulke waarden bestaan
+om voor $a$ en $b$ in te vullen, waarbij de formule $a^{2n}-b^{2n}$ niet deelbaar wordt door het priemgetal
+$4n+1$; want in diezelfde gevallen is de formule $a^{2n}+b^{2n}$ noodzakelijk deelbaar door $4n+1$.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~30.} Als iemand deze zaak door berekening beproeft, zal hij niet alleen altijd verscheidene, ja
+oneindig veel gevallen van de formule $a^{2n}-b^{2n}$ vinden waarin zij niet door het priemgetal $4n+1$ deelbaar
+is, maar men mag ook voor $b$ de eenheid nemen, zodat ook deze eenvoudiger formule $a^{2n}-1$ dikwijls niet door
+$4n+1$ deelbaar is.
+
+\origpage{24}
+\subsection*{SCHOLION.}
+
+\textbf{§.~31.} De gevallen, ofwel waarden van $a$, waarin de formule $a^{2n}-1$ zeker deelbaar wordt door het
+priemgetal $4n+1$, kunnen gemakkelijk worden aangewezen. Ten eerste namelijk: als $a=pp$, dan is de formule
+$a^{2n}-1=p^{4n}-1$ altijd deelbaar door $4n+1$, mits $p$ niet $=4n+1$ is, of een veelvoud daarvan. Vervolgens:
+als $a=pp\pm(4n+1)q$, dan heeft de formule $a^{2n}-1$ ook de deler $4n+1$; want $a^{2n}=(pp\pm(4n+1)q)^{2n}$ wordt
+ontwikkeld in een reeks van termen waarvan de eerste $p^{4n}$ is, terwijl alle volgende vanzelf door $4n+1$
+deelbaar zijn. Hieruit blijkt dat geschikte waarden voor $a$ alle resten zijn die overblijven als de
+kwadraatgetallen $p^{2}$ door $4n+1$ worden gedeeld. Deze resten komen hetzelfde uit, of men nu voor $a$ neemt
+$r$, of $4n+1+r$, of $(4n+1)q+r$; daarom krijgt men alle mogelijke resten als voor $p$ achtereenvolgens de
+getallen $1$, $2$, $3$, $4$, $5$, $\ldots.$ tot aan $4n$ worden genomen. Maar de waarde $4n$, voor $p$ genomen,
+geeft dezelfde rest als de waarde $1$, en op gelijke wijze geven de waarden $2$ en $4n-1$, evenzo $3$ en $4n-2$,
+evenzo $4$ en $4n-3$ enz.\ dezelfde resten. Omdat dus telkens twee resten die voortkomen uit de getallen $1$,
+$2$, $3$, $..$ tot aan $4n$, genomen als wortels van de kwadraten, gelijk zijn, zal het aantal verschillende
+resten dat ontstaat slechts $2n$ zijn; en dus zullen er evenveel getallen kleiner dan $4n+1$ bestaan die geen
+resten kunnen zijn bij de deling van kwadraatgetallen door $4n+1$; en deze getallen, voor $a$ ingevuld, zullen de
+formule $a^{2n}-1$ altijd niet deelbaar maken door $4n+1$. Dit kan weliswaar evenmin worden bewezen; maar omdat
+bij het beproeven, hoeveel getallen er ook op deze manier worden onderzocht, zelfs geen enkel geval zal
+voorkomen waarin deze regel
+\origpage{25}
+faalt, moet men de waarheid ervan erkennen. Om dit duidelijker te doorzien, voeg ik enkele voorbeelden toe. Zij
+eerst $4n+1=5$; de gevallen waarin de formule $a^{2}-1$ door $5$ deelbaar is, krijgt men als voor $a$ de resten
+worden genomen die uit de deling van de kwadraten door $5$ ontstaan, en deze resten zijn $1$, $4$. Maar als voor
+$a$ ofwel $2$, ofwel $3$ wordt genomen, zal de formule $a^{2}-1$ niet door $5$ deelbaar zijn; in deze gevallen zal
+dus de formule $a^{2}+1$ de deler $5$ hebben. Zij vervolgens $4n+1=13$, ofwel $n=3$; de resten die overblijven
+bij de deling van de kwadraatgetallen door $13$, zijn $1$, $4$, $9$, $3$, $12$, $10$. Als dus een van de overige
+getallen, $2$, $5$, $6$, $7$, $8$, $11$, voor $a$ wordt ingevuld, zal niet de formule $a^{6}-1$, maar $a^{6}+1$
+door $13$ deelbaar zijn. Als verder $4n+1=17$, ofwel $n=4$, dan zal, omdat de resten van de door $17$ gedeelde
+kwadraten $1$, $4$, $9$, $16$, $8$, $2$, $15$, $13$ zijn, als voor $a$ een van de overige getallen $3$, $5$, $6$,
+$7$, $10$, $11$, $12$, $14$ wordt genomen, niet de formule $a^{8}-1$, maar deze $a^{8}+1$ door $17$ deelbaar
+zijn. Omdat nu deze wet altijd wordt nageleefd, moet men oordelen dat deze inductie bijna de kracht van een bewijs
+krijgt; en hierdoor lijkt de propositie zozeer bevestigd dat men haar waarheid niet langer in twijfel mag trekken.
+Intussen zou het des te meer de moeite waard zijn als iemand een streng bewijs van deze propositie kon leveren,
+naarmate wij zekerder zijn van haar waarheid; want het lijdt geen twijfel dat zo'n bewijs, zo lang vergeefs
+gezocht, ons tot zeer veel andere opmerkelijke eigenschappen van de getallen zal voeren. Maar hoewel de waarheid
+van deze propositie buiten twijfel staat, zal ik toch de gevolgen die op haar steunen zorgvuldig merken, en ze
+onderscheiden van de andere, die door strenge bewijzen
+\origpage{26}
+worden gestaafd. Uit deze nog niet bewezen propositie volgen dan deze gevolgen, die ik onder deze titel gemerkt
+wil hebben.
+
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~32.} Als dus een getal van de vorm $4n+1$ op geen enkele manier in twee kwadraten kan worden ontbonden,
+dan zal dat een zeker teken zijn dat dit getal niet priem is; want als dit getal $4n+1$ priem was, zou het zeker
+in twee kwadraten kunnen worden ontbonden. Omdat dus de getallen $21$, $33$, $57$, $69$, $77$, $93$ enz., die in
+de vorm $4n+1$ vervat zijn, geen sommen van twee kwadraten zijn, blijkt juist hieruit dat zij niet priem zijn.
+
+\subsection*{GEVOLG 4.}
+
+\textbf{§.~33.} In de reeks van getallen die sommen van twee kwadraten zijn, zijn dus ten eerste alle
+priemgetallen van deze vorm $4n+1$ vervat, vervolgens alle
+producten\ednote{In de druk staat ``propucta'' in plaats van ``producta''; kennelijk een drukfout.}
+van twee of meer van zulke priemgetallen,
+en dan\ednote{In de druk staat ``tam''; waarschijnlijk een drukfout voor ``tum''.}
+de producten van elk van deze getallen met twee en met willekeurige kwadraatgetallen.
+
+\subsection*{GEVOLG 5.}
+
+\textbf{§.~34.} Alle getallen $n$ waarvoor de formule $4n+1$ een priemgetal oplevert, zijn sommen van twee
+driehoeksgetallen. Omdat namelijk $4n+1$ een som van twee kwadraten is, zal het dubbele ervan, $8n+2$, een som van
+twee oneven kwadraten zijn. Zij dus $8n+2=(2x+1)^{2}+(2y+1)^{2}$; dan wordt
+$n=\frac{xx+x}{2}+\frac{yy+y}{2}$. Als dus $n$ geen som van twee driehoeksgetallen is, zal het getal $4n+1$ zeker
+niet priem zijn.
+
+\origpage{27}
+\subsection*{PROPOSITIE VI.}
+
+\textbf{§.~35.} \emph{Als een getal van de vorm $4n+1$ op slechts één manier in twee onderling ondeelbare
+kwadraten kan worden ontbonden, dan is het zeker een priemgetal.}
+
+\subsection*{BEWIJS.}
+
+Omdat namelijk dit getal een som van twee onderling ondeelbare kwadraten is, zullen, als het niet priem is, al zijn
+factoren sommen van twee kwadraten zijn. Als dus dit getal niet priem was, zou het in ten minste twee zulke
+factoren kunnen worden ontbonden, zodat $4n+1=(aa+bb)(cc+dd)$; en in dit geval is er een dubbele ontbinding in twee
+kwadraten, namelijk:
+\[ \begin{array}{rl}
+\text{I.} & 4n+1=(ac+bd)^{2}+(ad-bc)^{2} \\
+\text{II.} & 4n+1=(ad+bc)^{2}+(ac-bd)^{2}
+\end{array} \]
+En deze ontbindingen zijn altijd verschillend, tenzij ofwel $ac+bd=ad+bc$, ofwel $ac+bd=ac-bd$. In het eerste geval
+zou $ac+bd-ad-bc=0$ zijn, ofwel $(a-b)(c-d)=0$, en dus ofwel $a=b$, ofwel $c=d$; en dan zou ofwel $aa+bb$, ofwel
+$cc+dd$ een even getal zijn, en geen van beide kan een deler zijn van $4n+1$, omdat dit een oneven getal is. In het
+laatste geval zou ofwel $b=0$, ofwel $d=0$ zijn, en dus $4n+1$ ofwel $=aa(cc+dd)$, ofwel $=cc(aa+bb)$; en dan zouden
+deze twee kwadraten, tegen de veronderstelling, niet onderling ondeelbaar zijn. Na deze opmerkingen volgt dat een
+samengesteld getal $4n+1$, als het in twee onderling ondeelbare kwadraten te ontbinden is, op ten minste twee
+manieren in twee kwadraten te ontbinden is. Als daarom
+\origpage{28}
+het getal $4n+1$ slechts op één manier een som van twee kwadraten is, dan zal het zeker niet samengesteld zijn, en
+bijgevolg priem zijn. Q.\ E.\ D.
+
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~36.} Als dus bij een gegeven getal van de vorm $4n+1$ na onderzoek blijkt dat het op slechts één manier
+in twee onderling ondeelbare kwadraten kan worden ontbonden, dan zullen wij daaruit veilig besluiten dat dit getal
+priem is, ook al hebben wij zijn deelbaarheid door priemgetallen niet op de gewone manier beproefd. Omdat zo het
+getal $73$ op slechts één manier een som van twee kwadraten is, namelijk $64+9$, weten wij zeker dat het priem is.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~37.} Als men dus een vlotte methode had met behulp waarvan men gemakkelijk kon onderzoeken of, en op
+hoeveel manieren, een gegeven getal dat in de vorm $4n+1$ vervat is in twee kwadraten kan worden ontbonden, dan
+zouden wij daaruit vlug kunnen beoordelen of het priem is; want als het op slechts één manier in twee kwadraten te
+ontbinden is, en die kwadraten onderling ondeelbaar zijn, moet het zeker voor priem worden gehouden.
+
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~38.} Het is echter duidelijk dat, als de twee kwadraten waarin een getal wordt ontbonden niet onderling
+ondeelbaar zijn, dat getal niet priem is. Want als het gegeven getal $=nnaa+nnbb$ blijkt te zijn, dan zal het de
+delers $n$ en $nn$ hebben; en hetzelfde geldt als
+\origpage{29}
+het gegeven getal zelf een kwadraat is, ofwel $=aa+0$, want dan zal het de deler $a$ hebben.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~39.} Deze regel om priemgetallen op te sporen is beperkt tot de oneven getallen van de vorm $4n+1$; want
+even getallen kunnen soms op slechts één manier in twee kwadraten worden ontbonden, hoewel zij toch niet priem zijn.
+Zo is $10$ op slechts één manier een som van twee kwadraten, al is het niet priem; en de reden hiervan is dat in het
+product $(aa+bb)(cc+dd)$, waaraan zulke getallen gelijk zijn, ofwel $a=b$, ofwel $c=d$ is, in welk geval de dubbele
+ontbinding, die in het algemeen lijkt te worden aangegeven, op één enkele neerkomt, zoals in het bewijs is opgemerkt.
+Maar door deze uitzondering wordt de gegeven regel niet aangetast, omdat het oordeel over even getallen uit zichzelf
+gemakkelijk is. De oneven getallen van de andere vorm $4n-1$ worden hier echter vanzelf uitgesloten, omdat zij in het
+geheel niet in twee kwadraten te ontbinden zijn.\ednote{In de druk staat ``resolubilis'' in plaats van ``resolubiles''; kennelijk een drukfout.}
+Overigens, wat betreft het geval dat het getal $4n+1$ ofwel in het geheel niet in twee kwadraten te ontbinden is,
+ofwel dat deze ontbinding op verscheidene manieren lukt: voor het eerste geval hebben wij al opgemerkt dat dat getal
+zeker niet priem is, al steunt dit op \emph{de voorgaande propositie}, die niet streng genoeg bewezen is. Voor het
+laatste geval zal het oordeel in de volgende propositie worden gegeven.
+
+\subsection*{PROPOSITIE. VII.}
+
+\textbf{§.~40.} \emph{Een getal dat op twee of meer verschillende manieren in twee kwadraten kan worden ontbonden, is
+niet priem, maar uit ten minste twee factoren samengesteld.}
+
+\origpage{30}
+\subsection*{BEWIJS.}
+
+Zij $N$ het gegeven getal, dat op twee manieren in twee kwadraten te ontbinden is, namelijk $N=aa+bb=cc+dd$. Omdat deze
+kwadraten niet gelijk zijn, want anders zou het getal $N$ uit zichzelf niet priem zijn, zij $a>b$ en $c>d$; en omdat
+deze twee ontbindingen verschillend zijn, zal noch $a=c$, noch $b=d$ zijn. Zij dus $a>c$; dan is $b<d$; stel daarom
+$a=c+x$ en $d=b+y$. Omdat $aa+bb=cc+dd$, wordt dan $2cx+xx=2by+yy$. Zij elk van beide vormen $=xyz$, omdat de ene door
+$x$, de andere door $y$ deelbaar is; dan wordt
+$x=\frac{yz-x}{2}$;\ednote{In de druk staat $x=\frac{yz-x}{2}$ in plaats van $c=\frac{yz-x}{2}$; kennelijk een drukfout, want $2cx+xx=xyz$.}
+$b=\frac{xz-y}{2}$; $a=\frac{yz+x}{2}$; $d=\frac{xz+y}{2}$, en hieruit volgt
+$N=aa+bb=\frac{xxzz+yy+yyzz+xx}{4}$ ofwel $N=\frac{(yy+xx)(1+zz)}{4}$. Tenzij dus $xx+yy$ door $4$ deelbaar is, zal
+$xx+yy$ een deler van $N$ zijn; maar als $xx+yy$ door $4$ deelbaar is, of op welke manier dan ook een samengesteld
+getal is, zal zeker een of andere factor ervan een deler van $N$ zijn. Omdat nu $x=a-c$ en $y=d-b$, zal het gegeven
+getal $N=aa+bb=cc+dd$ als deler hebben ofwel het getal $(a-c)^{2}+(d-b)^{2}$ zelf, ofwel de helft of het vierde deel
+ervan; en omdat men de getallen $a$, $b$ en $c$, $d$ onderling naar believen mag verwisselen, zullen ook
+$(a-d)^{2}+(c-b)^{2}$ factoren van $N$ zijn, of ook, omdat men de wortels $a$, $b$, $c$, $d$ negatief mag nemen,
+$(a\pm c)^{2}+(d\pm b)^{2}$ of $(a\pm d)^{2}+(c\pm b)^{2}$, ofwel de helften of andere evenmatige delen van deze
+formules. Omdat dus van een getal dat op meer dan één manier in twee kwadraten te ontbinden is zelfs de factoren
+kunnen worden aangewezen, zal dat getal zeker niet priem zijn, maar samengesteld. Q.\ E.\ D.
+
+\origpage{31}
+\subsection*{GEVOLG 1.}
+
+\textbf{§.~41.} Omdat dus het getal $N=aa+bb=cc+dd$ samengesteld is, zal het van deze aard zijn:
+$N=(pp+qq)(rr+ss)$. Hieruit ontstaat omgekeerd een dubbele ontbinding in twee kwadraten; er zal namelijk gelden:
+\[ \begin{array}{l}
+a=pr+qs \\
+b=ps-qr
+\end{array} \quad\text{en}\quad \begin{array}{l}
+c=ps+qr \\
+d=pr-qs.
+\end{array} \]
+En hieruit verkrijgt men verder $a-d=2qs$ en $c-b=2qr$, zodat $\frac{r}{s}=\frac{c-b}{a-d}$ wordt. Als dus de breuk
+$\frac{c-b}{a-d}$ tot de kleinste termen wordt herleid, zodat $\frac{c-b}{a-d}=\frac{r}{s}$, dan zal uit deze breuk
+$\frac{r}{s}$ een deler van het getal $N$ ontstaan, $=rr+ss$, tenzij dit even is; want als het even is, moet de helft
+ervan worden genomen.
+
+\subsection*{GEVOLG 2.}
+
+\textbf{§.~42.} Omdat men op gelijke wijze de getallen $a$, $b$ en $c$, $d$ onderling mag verwisselen, en ook negatief
+mag nemen, zal, als een van deze breuken $\frac{a\pm c}{b\pm d}$ of $\frac{a\pm d}{b\pm c}$ tot de kleinste termen
+wordt herleid, zodat zij $=\frac{r}{s}$ wordt, $rr+ss$ altijd een deler zijn van het gegeven getal $N$.
+
+\subsection*{GEVOLG 3.}
+
+\textbf{§.~43.} Hoewel hieruit nu meer dan twee delers lijken te ontstaan, voeren de verschillende formules toch zo tot
+dezelfde deler dat er niet meer dan twee uit voortkomen, als tenminste het gegeven getal op slechts twee manieren in
+twee kwadraten te ontbinden is. Zo\ednote{In de druk staat ``Sit''; waarschijnlijk een drukfout voor ``Sic''.}
+leveren, als $N=85=9^{2}+2^{2}=7^{2}+6^{2}$, de formules $\frac{9\pm 7}{6\pm 2}$; $\frac{9\pm 6}{7\pm 2}$ slechts deze
+\origpage{32}
+vier breuken in de kleinste termen, namelijk: $\frac{2}{1}$; $\frac{4}{1}$; $\frac{5}{3}$; $\frac{3}{1}$; waarvan de
+laatste twee voor de formule $rr+ss$ slechts de dubbele waarde
+geven\ednote{In de druk staat ``exhiberit''; waarschijnlijk een drukfout voor ``exhibent''.}
+van die welke uit de eerste ontstaat. Hieruit blijkt dat er twee factoren zijn, $2^{2}+1=5$ en $4^{2}+1=17$. Deze
+factoren worden dus het kortst gevonden als men alleen de even en de oneven wortels van de kwadraten afzonderlijk met
+elkaar combineert, en de combinatie van even met oneven geheel weglaat, omdat daaruit breuken zouden ontstaan met een
+oneven teller en noemer.
+
+\subsection*{VRAAGSTUK.}
+
+\textbf{§.~44.} \emph{Van een willekeurig gegeven getal van de vorm $4n+1$ onderzoeken of het priem is of niet.}
+
+\subsection*{OPLOSSING.}
+
+Met de hierna uiteen te zetten bewerking onderzoekt men van het gegeven getal of het in twee kwadraten kan worden
+ontbonden of niet, en, als dat kan, of de ontbinding op meer dan één manier lukt. Want als het in het geheel geen
+ontbinding in twee kwadraten toelaat, zal dat volgens §.~32 een zeker teken zijn dat het gegeven getal niet priem is,
+ook al volgt deze conclusie uit de niet voldoende bewezen \emph{Prop.\ V.} In dit geval staat over zijn delers
+weliswaar niets vast, maar wij besluiten toch met zekerheid dat het priemdelers van de vorm $4m-1$ heeft, omdat het,
+als al zijn factoren van de vorm $4m+1$ waren, zeker in twee kwadraten te ontbinden zou zijn. Maar als het gegeven
+getal op slechts één manier in twee kwadraten te ontbinden is, dan moet het onfeilbaar voor priem worden gehouden. En
+als
+\origpage{33}
+de ontbinding op meer dan één manier lukt, dan zal niet alleen vaststaan dat het niet priem is, maar zullen ook zijn
+delers kunnen worden aangewezen volgens §.~43. Na deze overwegingen zal ik de regel geven met behulp waarvan de
+ontbindbaarheid in twee kwadraten zonder moeite kan worden onderzocht.
+
+Het gegeven getal zal eindigen ofwel op $1$, ofwel op $3$, ofwel op $7$, ofwel op $9$; het geval waarin het op $5$
+eindigt, laat ik hier weg, omdat dan de deler $5$ duidelijk is, en aangeeft dat het getal niet priem is. Vervolgens
+worden de kwadraatgetallen, te beginnen met de grootste die kleiner zijn dan het gegeven getal, er achtereenvolgens van
+afgetrokken, opdat blijkt of er ooit een kwadraatgetal overblijft; want zo vaak als dit gebeurt, zo vaak lukt de
+ontbinding in twee kwadraten.
+
+Maar omdat kwadraatgetallen op geen van deze cijfers $2$, $3$, $7$, $8$ kunnen eindigen, kan de aftrekking van die
+kwadraatgetallen worden weggelaten die resten geven welke op deze cijfers eindigen. Daarom hoeft men van het gegeven
+getal alleen die kwadraten af te trekken die resten opleveren welke eindigen op $0$, $1$, $4$, $5$, $6$, $9$; namelijk
+\[ \begin{array}{r|l|l}
+\text{Als het gegeven} & \text{moeten de af te trekken} & \text{en hun wortels} \\
+\text{getal eindigt op} & \text{kwadraten} & \quad\text{eindigen op} \\
+& \text{eindigen op} & \\
+1 & 0,\ 1,\ 5,\ 6, & 0,\ 1,\ 4,\ 5,\ 6,\ 9 \\
+3 & 4,\ 9 & 2,\ 3,\ 7,\ 8 \\
+7 & 1,\ 6 & 1,\ 4,\ 6,\ 9 \\
+9 & 0,\ 4,\ 5,\ 9 & 0,\ 2,\ 3,\ 5,\ 7,\ 8
+\end{array} \]
+Voor ieder gegeven getal $4n+1=N$ voert men dus evenveel bewerkingen afzonderlijk uit als er geschikte uitgangen van de
+wortels zijn. Zij dus $pp$ het grootste kwadraat
+\origpage{34}
+van deze aard dat van het gegeven getal $N$ moet worden afgetrokken; en trek dan achtereenvolgens de kwadraten
+$(p-10)^{2}$, $(p-20)^{2}$, $(p-30)^{2}$, $(p-40)^{2}$, enz.\ af. Maar de resten die hieruit voortkomen, kunnen vlot
+door voortgezette optelling worden gevonden, op deze manier:
+\[ \begin{array}{rlr}
+\text{Gegeven getal} & & N\qquad \\
+\text{trek hiervan af} & & \underline{\qquad pp\qquad} \\
+& & N-pp\quad \\
+\text{Tel op} & \ldots & \underline{\quad 20p-100} \\
+& & N-(p-10)^{2} \\
+\text{Tel op} & \ldots & \underline{\quad 20p-300} \\
+& & N-(p-20)^{2} \\
+\text{Tel op} & \ldots & \underline{\quad 20p-500} \\
+& & N-(p-30)^{2}
+\end{array} \]
+De getallen die achtereenvolgens moeten worden opgeteld, zijn dus: $20p-100$, $20p-300$, $20p-500$, $20p-700$, enz., die
+rekenkundig afnemen met het verschil $=200$. Zo'n bewerking voert men uit voor elk van de getallen $p$ waarvan de
+kwadraten het dichtst onder het gegeven getal liggen, en die eindigen op een van de hierboven aangegeven cijfers; en men
+hoeft haar niet verder voort te zetten dan tot men bij de helft van het gegeven getal $N$ aankomt. Want als het getal
+$N$ een som van twee kwadraten is, moet het ene zeker kleiner zijn dan de helft
+ervan.\ednote{In de druk staat ``psius'' in plaats van ``ipsius''; kennelijk een drukfout. Ook in de volgende regels zijn de eerste letters verstoord: ze staan telkens aan het begin van de regel erboven.}
+Let men hierop, dan zal het gegeven getal op evenveel manieren in twee kwadraten te ontbinden zijn als er door deze
+bewerking kwadraten tevoorschijn komen. Dat deze bewerking niet\ednote{In de druk staat ``nnon'' in plaats van ``non''; de extra n aan het begin van de regel hoort bij ``numeros'' in de volgende regel.}
+bijzonder lastig is, en verre te verkiezen boven alle andere methoden om
+priemgetallen\ednote{In de druk staat ``eumeros'' in plaats van ``numeros''; de e aan het begin van de regel hoort bij ``exempla'' in de volgende regel.}
+op te sporen, zullen de volgende
+voorbeelden\ednote{In de druk staat ``xempla'' in plaats van ``exempla''; de eerste letter staat aan het begin van de regel erboven.}
+duidelijk maken.
+
+\origpage{35}
+\subsection*{VOORBEELD 1.}
+
+\textbf{§.~45.} \emph{Onderzoeken of dit getal $82421$ priem is of niet.}
+
+De bewerking wordt in de volgende zes kolommen uitgevoerd.
+\[ \begin{array}{rr|rr|rr|rr|rr|rr|}
+p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 \\
+286. & 81796 & 285. & 81225 & 284. & 80656 & 281. & 78961 & 280. & 78400 & 279. & 77841 \\ \hline
+\square & 625 & & 1196 & & 1765 & & 3460 & & 4021 & & 4580 \\
+& 5620 & & 5600 & & 5580 & & 5520 & & 5500 & & 5480 \\ \hline
+& 6245 & & 6796 & & 7345 & & 8980 & & 9521 & & 10060 \\
+& 5420 & & 5400 & & 5380 & & 5320 & & 5300 & & 5280 \\ \hline
+& 11665 & & 12196 & & 12725 & & 14300 & & 14821 & & 15340 \\
+& 5220 & & 5200 & & 5180 & & 5120 & & 5100 & & 5080 \\ \hline
+& 16885 & & 17396 & & 17905 & & 19420 & & 19921 & & 20420 \\
+& 5020 & & 5000 & & 4980 & & 4920 & & 4900 & & 4880 \\ \hline
+& 21905 & & 22396 & & 22885 & & 24340 & & 24821 & & 25300 \\
+& 4820 & & 4800 & & 4780 & & 4720 & & 4700 & & 4680 \\ \hline
+& 26725 & & 27196 & & 27665 & & 29060 & & 29521 & & 29980 \\
+& 4620 & & 4600 & & 4580 & & 4520 & & 4500 & & 4480 \\ \hline
+& 31345 & & 31796 & & 32245 & & 33580 & & 34021 & & 34460 \\
+& 4420 & & 4400 & & 4380 & & 4320 & & 4300 & & 4280 \\ \hline
+& 35765 & & 36196 & & 36625 & & 37900 & & 38321 & & 38740 \\
+& 4220 & & 4200 & & 4180 & & 4120 & & 4100 & & 4080 \\ \hline
+& 39985 & & 40396 & & 40805 & & 42020 & & 42421 & & 42820
+\end{array} \]
+Omdat hier dus één enkel kwadraat $625$ voorkomt, en het gegeven getal $82421$ bijgevolg op slechts één manier in twee
+kwadraten te ontbinden is, namelijk $=25^{2}+286^{2}$, is het priem.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~46.} In deze berekening kunnen de vier kolommen waarin de overblijvende getallen eindigen op $5$ of op $0$,
+aanmerkelijk worden bekort, door alle getallen weg te laten die niet eindigen op $25$ of op $00$. Daarom trekt men in de
+kolommen waarin de resten eindigen op $5$ of op $0$, eerst
+\origpage{36}
+het dichtstbijzijnde kwadraat af dat een rest oplevert die eindigt op $25$ of op $00$; noem dit kwadraat $pp$, zodat de
+rest $=N-pp$ is. Dan zullen de kwadraten waaruit resten ontstaan die op gelijke wijze eindigen, $(p-50)^{2}$,
+$(p-100)^{2}$, $(p-150)^{2}$ enz.\ zijn; en deze resten verkrijgt men dus als bij $N-pp$ steeds deze getallen worden
+opgeteld: $100p-2500$;
+$100p-17500$;\ednote{In de druk staat $100p-17500$ in plaats van $100p-7500$; kennelijk een drukfout, want de getallen nemen af met $5000$.}
+$100p-125000$,\ednote{In de druk staat $100p-125000$ in plaats van $100p-12500$; kennelijk een drukfout, want de getallen nemen af met $5000$.}
+die rekenkundig afnemen met het constante verschil $5000$. Daarom komen deze kolommen al gauw ten einde, omdat zij niet
+verder dan de helft van het gegeven getal hoeven te worden voortgezet. Deze bekorting is dus van toepassing bij getallen
+die eindigen op $1$ of op $9$; en die zullen daarom, ook al vergen zij zes kolommen, terwijl voor de overige vier
+volstaan, gemakkelijker worden afgehandeld.
+
+\subsection*{VOORBEELD 2.}
+
+\textbf{§.~47.} \emph{Onderzoeken of dit getal $100981$ priem is of
+niet.}\ednote{In de druk staat ``nec?'' in plaats van ``nec ne?'', zoals in de andere voorbeelden; kennelijk een drukfout.}
+\[ \begin{array}{rr|rr|rr|rr|}
+p & 100981 & p & 100981 & p & 100981 & p & 100981 \\
+316. & \underline{99856} & 315. & \underline{99225} & 309. & \underline{95481} & 310. & \underline{96100} \\
+& 1125 & & 1756 & & 5500 & & 4881 \\
+& \underline{29100} & & \underline{6200} & & \underline{28400} & & \underline{6100} \\
+& 30225 & & 7956 & & 33900 & & 10981 \\
+& \underline{24100} & & \underline{6000} & & \underline{23400} & & \underline{5900} \\
+& *\ \underline{54325} & & 13956 & & *\ \underline{\underline{57300}} & & 16881 \\
+p & 100981 & & \underline{5800} & & 100981 & & \underline{5700} \\
+284 & \underline{80656} & & 19756 & 291.. & \underline{84681} & & 22581 \\
+& 20326 & & \underline{5600} & & 16300 & & \underline{5500} \\
+& \underline{25900} & & 25356 & & \underline{26600} & & 28081 \\
+215^{2}= & 46225 & & \underline{5400} & & 42900 & & \underline{5300} \\
+& & & 30756 & & \underline{21600} & & 33381 \\
+& & & \underline{5200} & & *\ 64500 & & \underline{5100} \\
+& & & 35956 & & & & 38481 \\
+& & & \underline{5000} & & & & \underline{4900} \\
+& & & 40956 & & & & 43381 \\
+& & & \underline{4800} & & & & \underline{4700} \\
+& & & 45756 & & & & 48081 \\
+& & & \underline{4600} & & & & \\
+& & & 50356 & & & &
+\end{array} \]
+\ednote{In de eerste kolom staat onder $80656$ gedrukt $20326$ in plaats van $20325$; kennelijk een drukfout, want $100981-80656=20325$ en $20325+25900=46225$.}
+\origpage{37}
+Omdat er dus één enkel kwadraat voorkomt, $46225=215^{2}$, zodat $100981=215^{2}+234^{2}$, is dit getal priem.
+
+\subsection*{VOORBEELD 3.}
+
+\textbf{§.~48.} \emph{Onderzoeken of dit getal $1000009$ priem is of niet.}
+\[ \begin{array}{r|rr|rr|rr|rr|r|}
+ & p & 1000009 & p & 1000009 & p & 1000009 & & 1000009 &  \\
+ & 1000 & \underline{1000000} & 978.. & \underline{956484} & 997.. & \underline{994009} & 995. & \underline{990025} &  \\
+ & 3^{2}= & 9 & & 43525 & & 6000 & & 9984 &  \\
+ & & \underline{19900} & & \underline{95300} & & \underline{97200} & & \underline{19800} &  \\
+ & & 19909 & & 138825 & & 103200 & & 29784 &  \\
+ & & \underline{19700} & & \underline{90300} & & \underline{92200} & & \underline{19600} &  \\
+ & & 39609 & & 229125 & & 195400 & & 49384 &  \\
+ & & \underline{19500} & & \underline{85300} & & \underline{87200} & & \underline{19400} &  \\
+ & & 59109 & & 314425 & & 282600 & & 69784 &  \\
+ & & \underline{19300} & & \underline{80300} & & \underline{82200} & & \underline{19200} &  \\
+ & & 78409 & & 394725 & & 364800 & & 88984 &  \\
+ & & \underline{19100} & & \underline{75300} & & \underline{77200} & & \underline{19000} &  \\
+ & & 97509 & & \underline{\underline{470025}} & & \underline{\underline{442000}} & & 107984 &  \\
+ & & \underline{18900} & p & 1000009 & & 1000009 & & \underline{18800} &  \\
+ & & 116409 & 972 & \underline{944784} & 953.. & \underline{908209} & & 126784 &  \\
+ & & \underline{18700} & 235^{2}= & 55225 & & 91800 & & \underline{18600} &  \\
+ & & 135109 & & \underline{94700} & & \underline{92800} & & 145384 &  \\
+ & & \underline{18500} & & 149925 & & 184600 & & \underline{18400} &  \\
+ & & 153609 & & \underline{89700} & & \underline{87800} & & 163784 &  \\
+ & & \underline{13300} & & 239625 & & 272400 & & \underline{18200} &  \\
+ & & 171909 & & \underline{84700} & & \underline{82800} & & 181984 &  \\
+* & & \underline{18100} & & 324325 & & 355200 & & \underline{18000} &  \\
+360009 & & 190009 & & \underline{79700} & & \underline{77800} & & 199984 &  \\
+\underline{15900} & & \underline{17900} & & 404025 & & \underline{433000} & & \underline{17800} &  \\
+375909 & & 207909 & & \underline{74700} & & & & 217784 & * \\
+\underline{15700} & & \underline{17700} & & 478725 & & & & \underline{17600} & 368984 \\
+391609 & & 225609 & & & & & & 235384 & \underline{15800} \\
+\underline{15500} & & \underline{17500} & & & & & & \underline{17400} & 384784 \\
+407109 & & 243109 & & & & & & 252784 & \underline{15600} \\
+\underline{15300} & & \underline{17300} & & & & & & \underline{17200} & 400384 \\
+422409 & & 260409 & & & & & & 269984 & \underline{15400} \\
+\underline{15100} & & \underline{17100} & & & & & & \underline{17000} & 415784 \\
+437509 & & 277509 & & & & & & 286984 & \underline{15200} \\
+\underline{14900} & & \underline{16900} & & & & & & \underline{16800} & 430984 \\
+452409 & & 294409 & & & & & & 303784 & \underline{15000} \\
+\underline{14700} & & \underline{16700} & & & & & & \underline{16600} & 445984 \\
+467109 & & 311109 & & & & & & 320384 & \underline{14800} \\
+\underline{14500} & & \underline{16500} & & & & & & \underline{16400} & 460784 \\
+481609 & & 327609 & & & & & & 336784 & \underline{14600} \\
+\underline{14300} & & \underline{16300} & & & & & & \underline{16200} & 475384 \\
+495909 & & 343909 & & & & & & 352984 & \underline{14400} \\
+ & & \underline{16100} & & & & & & \underline{16000} & 489784 \\
+ & & * & & & & & & * & 
+\end{array} \]
+\ednote{De buitenste kolommen links en rechts zetten, vanaf het sterretje, de kolommen voort die met respectievelijk $1000000$ en $990025$ beginnen. In de kolom voor $995$ staat de som na $19400$ gedrukt als $69784$ in plaats van $68784$ ($49384+19400=68784$), en de fout van $1000$ werkt door in alle latere sommen van die kolom en haar voortzetting. In de kolom die met $1000000$ begint, staat tussen $153609$ en $171909$ gedrukt $13300$ in plaats van $18300$; kennelijk een drukfout, want $153609+18300=171909$.}
+\origpage{38}
+Dit getal $1000009$ is dus op twee manieren in twee kwadraten te ontbinden, namelijk $=1000^{2}+3^{2}=235^{2}+972^{2}$, en
+daarom is het niet priem. Zijn factoren vindt men uit deze formule $\frac{1000\pm 972}{235\pm 3}$, tot de kleinste termen
+herleid, waaruit ontstaat:
+\[ \begin{aligned}
+\frac{1000+972}{235+3} &= \frac{1972}{238}\overset{\overset{2}{\smile}}{\Big|}\frac{986}{119}\overset{\overset{17}{\smile}}{\Big|}\frac{58}{7}\ \text{ dus de factor }=3413 \\
+\frac{1000+972}{235-3} &= \frac{1972}{232}\overset{\overset{4}{\smile}}{\Big|}\frac{493}{58}\overset{\overset{29}{\smile}}{\Big|}\frac{17}{2}\ \text{ dus de factor }=293
+\end{aligned} \]
+en deze factoren vindt men gemakkelijker uit de formule $\frac{1000-972}{235\pm 3}$:
+$\frac{28}{238}=\frac{14}{119}=\frac{2}{17}$ en $\frac{28}{232}=\frac{7}{58}$. Wij weten dus dat $1000009=293.\,3413$, en
+deze factoren waren met geen andere methode zo gemakkelijk gevonden.
+
+\subsection*{VOORBEELD 4.}
+
+\textbf{§.~49.} \emph{Onderzoeken of dit getal $233033$ priem is of niet.}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 233033 & & 233033 & & 233033 & & 233033 \\
+482^{2}= & 232324 & 477^{2}= & 227529 & 473^{2}= & 223729 & 478^{2}= & 228484 \\ \hline
+& 709 & & 5504 & & 9304 & & 4549 \\
+& 9540 & & 9440 & & 9360 & & 9460 \\ \hline
+& 10249 & & 14944 & & 18664 & & 14009 \\
+& 9340 & & 9240 & & 9160 & & 9260 \\ \hline
+& 19589 & & 24184 & & 27824 & & 23269 \\
+& 9140 & & 9040 & & 8960 & & 9060 \\ \hline
+& 28729 & & 33224 & & 36784 & & 32329 \\
+& 8940 & & 8840 & & 8760 & & 8860 \\ \hline
+& 37669 & & 42064 & & 45544 & & 41189 \\
+& 8740 & & 8640 & & 8560 & & 8660 \\ \hline
+& 46409 & & 50704 & & 54104 & & 49849 \\
+& 8540 & & 8440 & & 8360 & & 8460 \\ \hline
+& 54949 & & 59144 & & 62464 & & 58309 \\
+& 8340 & & 8240 & & 8160 & & 8260 \\ \hline
+& 63289 & & 67384 & & 70624 & & 66569 \\
+& 8140 & & 8040 & & 7960 & & 8060 \\ \hline
+& 71429 & & 75424 & & 78584 & & 74629 \\
+& 7940 & & 7840 & & 7760 & & 7860 \\ \hline
+& 79369 & & 83264 & & 86344 & & 82489 \\
+& 7740 & & 7640 & & 7560 & & 7660 \\ \hline
+& 87109 & & 90904 & & 93904 & & 90149 \\
+& 7540 & & 7440 & & 7360 & & 7460 \\ \hline
+& 94649 & & 98344 & & 101264 & & 97609 \\
+& 7340 & & 7240 & & 7160 & & 7260 \\ \hline
+& 101989 & & 105584 & & 108424 & & 104869 \\
+& 7140 & & 7040 & & 6960 & & 7060 \\ \hline
+& 109129 & & 112624 & & 115384 & & 111929 \\
+& 6940 & & 6840 & & 6760 & & 6860 \\ \hline
+& 116069 & & *\ 119464 & & *\ 122144 & & *\ 118789
+\end{array} \]
+\origpage{39}
+Omdat dus dit getal, al is het van de vorm $4n+1$, geen som van twee kwadraten is, besluiten wij krachtens \emph{Prop.\ V.}
+dat het geen priemgetal is. Zijn factoren kan men hieruit weliswaar niet aanwijzen, maar wij besluiten toch dat het ten
+minste twee factoren van de vorm $4m-1$ heeft; en deze zullen, als men het onderzoek instelt, $467.\,499$ blijken te zijn.
+
+\subsection*{VOORBEELD 5.}
+
+\textbf{§.~50.} \emph{Onderzoeken of dit getal $262657$ priem is of niet.}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 262657 & & 262657 & & 262657 & & 262657 \\
+511^{2}= & 261121 & 509^{2}= & 259081 & 506^{2}= & 256036 & 504^{2}= & 254016 \\ \hline
+& 1536 & & 3576 & & 6621 & & 8641 \\
+& 10120 & & 10080 & & 10020 & & 9980 \\ \hline
+& 11656 & & 13656 & 129^{2}= & 16641 & & 18621 \\
+& 9920 & & 9880 & & 9820 & & 9780 \\ \hline
+& 21576 & & 23536 & & 26461 & & 28401 \\
+& 9720 & & 9680 & & 9620 & & 9580 \\ \hline
+& 31296 & & 33216 & & 36081 & & 37981 \\
+& 9520 & & 9480 & & 9420 & & 9380 \\ \hline
+& 40816 & & 42696 & & 45501 & & 47361 \\
+& 9320 & & 9280 & & 9220 & & 9180 \\ \hline
+& 50136 & & 51976 & & 54721 & & 56541 \\
+& 9120 & & 9080 & & 9020 & & 8980 \\ \hline
+& 59256 & & 61056 & & 63741 & & 65521 \\
+& 8920 & & 8880 & & 8820 & & 8780 \\ \hline
+& 68176 & & 69936 & & 72561 & & 74301 \\
+& 8720 & & 8680 & & 8620 & & 8580 \\ \hline
+& 76896 & & 78616 & & 81181 & & 82881 \\
+& 8520 & & 8480 & & 8420 & & 8380 \\ \hline
+& 85416 & & 87096 & & 89601 & & 91261 \\
+& 8320 & & 8280 & & 8220 & & 8180 \\ \hline
+& 93736 & & 95376 & & 97821 & & 99441 \\
+& 8120 & & 8080 & & 8020 & & 7980 \\ \hline
+& 101856 & & 103456 & & 105841 & & 107421 \\
+& 7920 & & 7880 & & 7820 & & 7780 \\ \hline
+& 109776 & & 111336 & & 113661 & & 115201 \\
+& 7720 & & 7680 & & 7620 & & 7580 \\ \hline
+& 117496 & & 119016 & & 121281 & & 122781 \\
+& 7520 & & 7480 & & 7420 & & 7380 \\ \hline
+& 125016 & & 126496 & & 128701 & & 130161 \\
+& 7320 & & 7280 & & 7220 & & 7180 \\ \hline
+& *\ 132336 & & *\ 133776 & & *\ 135921 & & *\ 137341
+\end{array} \]
+Omdat hier dus één enkel kwadraat voorkomt, $16641=129^{2}$, zodat op slechts één manier $262657=129^{2}+496^{2}$, en deze
+\origpage{40}
+getallen $129$ en $496$ onderling ondeelbaar zijn, is het zeker dat het getal $262657$ priem is.
+
+\subsection*{VOORBEELD 6.}
+
+\textbf{§.~51.} \emph{Onderzoeken of dit getal $32129$ priem is of niet.}
+\[ \begin{array}{rr|rr|rr|rr}
+& 32129 & & 32129 & & 32129 & & 32129 \\
+152^{2}= & 23104 & 177^{2}= & 31329 & 175^{2}= & 30625 & 170^{2}= & 28900 \\ \hline
+95^{2}= & 9025 & & 800 & & 1504 & & 3229 \\
+& 12700 & & 15200 & & 3400 & & 3300 \\ \hline
+*\ & 21725 & & 16000 & & 4904 & & 6529 \\
+\underline{\hphantom{152^{2}=}} & \underline{\hphantom{23104}} & \underline{\hphantom{177^{2}=}} & \underline{\hphantom{31329}} & & 3200 & & 3100 \\ \hline
+& 32129 & & 32129 & & 8104 & & 9629 \\
+148^{2}= & 21904 & 173^{2}= & 29929 & & 3000 & & 2900 \\ \hline
+& 10225 & & 2200 & & 11104 & & 12529 \\
+& 12300 & & 14800 & & 2800 & & 2700 \\ \hline
+*\ & 22525 & *\ & 17000 & & 13904 & & 15229 \\
+& & & & & \underline{2600} & & \underline{2500} \\
+& & & & *\ & 16504 & *\ & 17729
+\end{array} \]
+Dit getal is dus ook op slechts één manier in twee kwadraten te ontbinden, $=95^{2}+152^{2}$; maar omdat deze getallen $95$
+en $152$ niet onderling ondeelbaar zijn, maar de gemeenschappelijke deler $19$ hebben, zal het gegeven getal niet priem
+zijn, maar de factor $19^{2}=361$ hebben; en er geldt $32129=19^{2}.\,89$.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~52.} Hoewel deze methode om te onderzoeken of getallen priem zijn of niet, zich alleen uitstrekt tot getallen die
+in deze vorm $4n+1$ vervat zijn, kan zij toch vaak een grote hulp zijn bij het beoordelen van getallen. Hoezeer zij andere
+regels die hetzelfde moeten doen overtreft, zal ieder die de proef wil nemen gemakkelijk ondervinden. Want wie een getal niet
+kleiner dan een miljoen op de gewone manier zou willen onderzoeken, moet de deling ervan door alle priemgetallen tot aan
+duizend beproeven, en dat werk zal hij niet in enkele uren voltooien; terwijl hij met behulp van deze regel nauwelijks een half
+uur nodig zal hebben.
+
+\end{document}

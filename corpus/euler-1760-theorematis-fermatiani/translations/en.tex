@@ -1,0 +1,247 @@
+% English translation, made from our own transcription (original.tex), not from any existing
+% translation. Every math expression, symbol and \origpage{N} marker is reproduced unchanged; only
+% the prose is translated, including words inside \text{...} (HOUSESTYLE R21). The flagged misprints
+% in formulas are kept exactly as printed, with their editorial notes.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{3}
+\section*{PROOF OF FERMAT'S THEOREM THAT EVERY PRIME NUMBER OF THE FORM $4n+1$ IS A SUM OF TWO SQUARES.}
+
+BY \emph{LEONHARD EULER}
+
+\textbf{§.~1.} When I recently considered the numbers which arise from the addition of two squares, I
+demonstrated several properties with which such numbers are endowed; yet I was not able to carry my
+meditations so far that I could solidly show the truth of this theorem, which Fermat once proposed to
+geometers to be demonstrated. Nevertheless I then set forth an attempt at a demonstration, from which the
+certainty of this theorem shines forth much more clearly, although it lacks the marks of a rigorous
+demonstration; nor did I doubt that, by continuing in the same footsteps, the desired demonstration could
+at last more easily be obtained; which indeed has since then befallen me, so that that attempt, if a certain
+other slight consideration is added, passes over into a rigorous demonstration. I cannot indeed boast of
+having accomplished anything new in this matter, since Fermat himself already professes to have found a
+demonstration of this theorem; but because he nowhere made it public, its loss, just like that of very many
+other excellent discoveries of this man, brings it about that what we now at last, as it were, recover of
+these lost things is not undeservedly held for new discoveries. For since no one has ever
+\origpage{4}
+penetrated so happily into the secrets of numbers as Fermat, all labour in cultivating this science further
+seems to be spent in vain, unless first the things which were already investigated by this excellent Man are,
+as it were, brought to light anew. For although after him several learned Men have exercised their powers in
+this kind of studies, they have nevertheless for the most part attained nothing that could be compared with
+the genius of this Man.
+
+\textbf{§.~2.} Now in order to set up the demonstration of the theorem which I consider here, two
+propositions must be called to aid, whose demonstration I have already given elsewhere. The first is that
+all numbers which are divisors of a sum of two squares prime to each other are themselves sums of two
+squares; thus if $a$ and $b$ are numbers prime to each other, and of the number $aa+bb$ formed from them $d$
+is a divisor, then $d$ too will be a sum of two squares: I gave the demonstration of this theorem in the
+aforementioned paper, in which I considered the numbers which are sums of two squares. The other
+proposition, which the following demonstration requires, is this: if $p$ is a prime number, and $a$ and $b$
+any numbers not divisible by $p$, then $a^{p-1}-b^{p-1}$ will always be divisible by the prime number $p$: I
+gave the demonstration of this long ago in the Comment.\ Acad.\ Petrop.\ Vol.\ VIII.
+
+\textbf{§.~3.} Now if $4n+1$ is a prime number, all numbers contained in the form $a^{4n}-b^{4n}$ will be
+divisible by it, provided that neither of the numbers $a$ and $b$ separately is divisible by $4n+1$.
+Wherefore if $a$ and $b$ are numbers less than $4n+1$ (zero
+\origpage{5}
+however excepted), the number formed from them $a^{4n}-b^{4n}$ will without any limitation be divisible by
+the proposed prime number $4n+1$. But since $a^{4n}+b^{4n}$\ednote{Printed $a^{4n}+b^{4n}$ instead of $a^{4n}-b^{4n}$; an apparent misprint, since the product of the two factors named next is $a^{4n}-b^{4n}$.}
+is the product of these factors $a^{2n}+b^{2n}$ and $a^{2n}-b^{2n}$, it is necessary that one of these
+factors be divisible by $4n+1$; for it cannot happen that either neither, or both at once, should have the
+divisor $4n+1$. Now if it could be demonstrated that there are cases in which the form $a^{2n}+b^{2n}$ is
+divisible by $4n+1$, then, since $a^{2n}+b^{2n}$, on account of the even exponent $2n$, is a sum of two
+squares, neither of which separately is divisible by $4n+1$, it would follow that this number $4n+1$ is a
+sum of two squares.
+
+\textbf{§.~4.} But the sum $a^{2n}+b^{2n}$ will be divisible by $4n+1$ as often as the difference
+$a^{2n}-b^{2n}$ is not divisible by the same number. Wherefore whoever denies that the prime number $4n+1$ is
+a sum of two squares is compelled to deny that any number of this form $a^{2n}+b^{2n}$ is divisible by
+$4n+1$: he must accordingly affirm that all numbers\ednote{Printed ``nnmeros'' (a turned u) instead of ``numeros''; an apparent misprint.}
+contained in this form $a^{2n}-b^{2n}$ are divisible by $4n+1$, provided that neither $a$ nor $b$ is
+divisible by $4n+1$. For this reason I have here to demonstrate that not all numbers contained in the form
+$a^{2n}-b^{2n}$ are divisible by $4n+1$; for if I accomplish this, it will be certain that there are cases,
+or numbers to be substituted for $a$ and $b$, in which the form $a^{2n}-b^{2n}$ is not divisible by $4n+1$;
+in those cases, then, the other form $a^{2n}+b^{2n}$ will necessarily be divisible by $4n+1$: whence, since
+$a^{2n}$ and $b^{2n}$ are square numbers, that which is proposed will be established,
+\origpage{6}
+namely that the number $4n+1$ is a sum of two squares.
+
+\textbf{§.~5.} In order then to demonstrate that not all numbers contained in this form $a^{2n}-b^{2n}$, or
+not all differences between any two powers of the degree $2n$, are divisible by $4n+1$, I shall consider the
+series of these powers from unity up to that which is formed from the root $4n$.
+\[ 1,\ 2^{2n},\ 3^{2n},\ 4^{2n},\ 5^{2n},\ 6^{2n}.\ \ldots\ (4n)^{2n} \]
+and now I say that not all differences between any two terms of this series are divisible by $4n+1$. For if
+each of the first differences
+\[ 2^{2n}-1;\ 3^{2n}-2^{2n};\ 4^{2n}-3^{2n};\ 5^{2n}-4^{2n};\ \ldots\ (4n)^{2n}-(4n-1)^{2n} \]
+were divisible by $4n+1$, then also the differences of this progression, which are the second differences of
+the former series, would be divisible by $4n+1$: and for the same reason the third, fourth, fifth
+differences etc.\ would all be divisible by $4n+1$; and finally also the differences of order $2n$, which, as
+is well known, are all equal to one another. But the differences of order $2n$ are
+$= 1.\,2.\,3.\,4.\,\ldots\,2n$, which therefore are not divisible by the prime number $4n+1$, from which it
+follows in turn that not even all the first differences are divisible by $4n+1$.
+
+\textbf{§.~6.} That the force of this demonstration may be better perceived, it is to be noted that the
+difference of order $2n$ is produced from $2n+1$ terms of the proposed series, which, if they are taken from
+the beginning, are all so constituted that the differences of any two of them would have to be divisible by
+$4n+1$, if the truth of the theorem is denied. But if
+\origpage{7}
+more terms were to concur in constituting this last difference, and these went on beyond the term
+$(4n)^{2n}$, then, since the differences arising from the following term $(4n+1)^{2n}$ do not pertain to the
+statement of the theorem, the demonstration would retain no force. But because the last difference, which we
+have considered, depends only on $2n+1$ terms, the conclusion which we have drawn from it is altogether
+legitimate; and from it follows that there are first differences, such as $a^{2n}-(a-1)^{2n}$, which are not
+divisible by $4n+1$, and this in such a way that $a$ is not greater than $2n+1$. Hence further it is rightly
+inferred that the sum $a^{2n}+(a-1)^{2n}$, and therefore a sum of two squares, is necessarily divisible by
+$4n+1$: and therefore that the prime number $4n+1$ is a sum of two squares.
+
+\textbf{§.~7.} Since the difference of order $2n$ depends on $2n+1$ terms of the series of powers, let us
+consider only so many, taken from the beginning
+\[ 1;\ 2^{2n};\ 3^{2n};\ 4^{2n};\ 5^{2n};\ 6^{2n}\ \ldots\ (2n)^{2n};\ (2n+1)^{2n} \]
+whence the first differences will be:
+\[ 2^{2n}-1;\ 3^{2n}-2^{2n};\ 4^{2n}-3^{2n};\ 5^{2n}-4^{2n};\ \ldots\ (2n+1)^{2n}-(2n)^{2n} \]
+the number of terms of which progression is $=2n$. From the preceding demonstration it is therefore clear
+that not all terms of this progression of differences are divisible by the prime number $4n+1$; yet we do
+not understand from it how many and which those terms are that are not divisible by $4n+1$. For the
+demonstration it suffices if even a single term, whichever it be, is not divisible by $4n+1$. But if we work
+out special cases, in which $4n+1$ is a prime
+\origpage{8}
+number, we shall find that of those differences, the number of which is $=2n$, always one half is divisible
+by $4n+1$, while the other half is not divisible: which observation, although it has no bearing on the force
+of the demonstration, nevertheless contributes not a little to illustrating it, wherefore it will be useful
+to have examined some special cases.
+
+\textbf{§.~8.} The smallest prime number of the form $4n+1$ is $=5$, which arises if $n=1$; whence there will
+be two differences $2^{2}-1$ and $3^{2}-2^{2}$, of which the former is not divisible by $5$, but the other is
+divisible. For the remaining cases let us use the sign $d$ to indicate those differences which are
+divisible, and let us mark with the sign $0$ those which are not divisible, which signs we shall write below
+the differences in each case
+\[ \begin{array}{r|cccccccc}
+4n+1 & & & \text{Differences} & & & & & \\
+13 & 2^{6}-1; & 3^{6}-2^{6}; & 4^{6}-3^{6}; & 5^{6}-4^{6}; & 6^{6}-5^{6}; & 7^{6}-6^{6}: & & \\
+ & 0 & 0 & d & 0 & d & d & & \\ \hline
+17 & 2^{8}-1; & 3^{8}-2^{8}; & 4^{8}-3^{8}; & 5^{8}-4^{8}; & 6^{8}-5^{8}; & 7^{8}-6^{8}; & 8^{8}-7^{8}; & 9^{8}-8^{8} \\
+ & d & 0 & 0 & 0 & d & d & 0 & d \\ \hline
+29 & 2^{14}-1; & 3^{14}-2^{14}; & 4^{14}-3^{14}; & 5^{14}-4^{14}; & 6^{14}-5^{14}; & 7^{14}-6^{14}; & 8^{14}-7^{14}; & 9^{14}-8^{14}; \\
+ & 0 & d & 0 & d & d & d & 0 & 0 \\
+ & 10^{14}-9^{14}; & 11^{14}-10^{14}; & 12^{14}-11^{14}; & 13^{14}-12^{14}; & 14^{14}-13^{14}; & 15^{14}-14^{14} & & \\
+ & 0 & d & d & 0 & 0 & d & & \\ \hline
+\end{array} \]
+Hence it is clear that the divisible and non-divisible terms are governed by no fixed law, although both are
+equal in multitude: still it is evident of itself that the last term
+$(2n+1)^{2n}-2n^{2n}$\ednote{Printed $2n^{2n}$ without parentheses, instead of $(2n)^{2n}$ as in §. 7; an apparent misprint.}
+is always divisible by $4n+1$, because it has the factor $(2n+1)^{2}-4nn=4n+1$: but about the rest nothing
+certain can be established.
+
+\origpage{9}
+\textbf{§.~9.} For the more thorough perception of the force of the demonstration it must further be noted
+that the demonstration holds only if the number $4n+1$ is prime; exactly as the nature of the theorem
+demands. For if $4n+1$ were not a prime number, neither could it be affirmed of it that it is a sum of two
+squares, nor would the form $a^{4n}-b^{4n}$ necessarily be divisible by it. Indeed even the last conclusion
+would be false, in which we declared that those differences of order $2n$, which are
+$= 1.\,2.\,3.\,4.\,\ldots\,2n$, are not divisible by $4n+1$. For if $4n+1$ were not a prime number, but had
+factors which were less than $2n$, then the product $1.\,2.\,3.\,4.\,\ldots\,2n$ would certainly contain
+these factors, and would on that account be divisible by $4n+1$. But if $4n+1$ is a prime number, then only
+is it permitted to affirm that the product $1.\,2.\,3.\,4.\,\ldots\,2n$ is plainly not divisible by $4n+1$:
+because this product can be divided by no other numbers than those which enter into it as factors.
+
+\textbf{§.~10.} Since finally the demonstration given rests on this foundation, that of the series of powers
+$1$, $2^{2n}$, $3^{2n}$, $4^{2n}$, etc.\ the differences of order $2n$ are constant, and all
+$= 1.\,2.\,3.\,4.\,\ldots\,2n$, it seems that this should be explained more fully, although it is found
+solidly expounded here and there in the books of the analysts. First then it is to be noted that, if the
+general term of any series, or that which corresponds to the indefinite exponent $x$, is
+$= Ax^{m}+Bx^{m-1}+Cx^{m-2}+Dx^{m-3}+Ex^{m-4}+\text{etc.}$ this series is referred to the degree $m$, because
+$m$ is the exponent of the greatest power of $x$. Next, if this general term is subtracted from the
+following one $A(x+1)^{m}+B(x+1)^{m-1}+C(x+1)^{m-2}+{}$
+\origpage{10}
+etc., there will result the general term of the series of differences, in which the exponent of the highest
+power of $x$ will be $=m-1$, and therefore the series of differences will belong to the lower degree $m-1$.
+In like manner, from the general term of the series of first differences is gathered the general term of the
+series of second differences, which therefore will again belong to a lower degree $m-2$.
+
+\textbf{§.~11.} Thus if the proposed series is referred to the degree $m$, the series of first differences
+will be referred to the degree $m-1$; further the series of second differences to the degree $m-2$; the
+series of third differences to the degree $m-3$; the series of fourth differences to the degree $m-4$; and in
+general the series of differences of order $n$ will belong to the degree $m-n$. Whence the series of
+differences of order $m$ will arrive at the degree $m-m=0$, and its general term, because the highest power of
+$x$ is $=x^{0}=1$, will therefore be a constant quantity, and thus all differences of order $m$ will be equal
+to one another. Hence of the series of the first degree, whose general term is $=Ax+B$, already the first
+differences are equal to one another: and of the series of the second degree, which are contained in this
+general term $Ax^{2}+Bx+C$, the second differences are equal, and so on.
+
+\textbf{§.~12.} If therefore we consider any series of powers
+\[ 1,\ 2^{m},\ 3^{m},\ 4^{m},\ 5^{m},\ 6^{m},\ 7^{m},\ 8^{m},\ \text{etc.} \]
+whose general term is $=x^{m}$, or that which corresponds to the index $x$, the series of differences of order
+$m$ will consist of terms equal to one another. But the general term of the series of first differences will
+be $=(x+1)^{m}-x^{m}$; which, subtracted from
+\origpage{11}
+the following one $(x+2)^{m}-(x+1)^{m}$, will give the general term of the series of second differences, which
+will be $=(x+2)^{m}-2(x+1)^{m}+x^{m}$. Hence further the general term of the series of third differences will
+be $=(x+3)^{m}-3(x+2)^{m}+3(x+1)^{m}-x^{m}$; and finally the general term of the series of differences of order
+$m$ is concluded to be
+\[ =(x+m)^{m}-m(x+m-1)^{m}+\frac{m(m-1)}{1.\,2}(x+m-2)^{m}-\frac{m(m-1)(m-2)}{1.\,2.\,3}(x+m-3)^{m}+\text{etc.} \]
+which, since it is a constant quantity, will be the same whatever number is substituted for $x$; it will
+therefore be
+\[ \begin{aligned}
+&\text{either } =m^{m}-m(m-1)^{m}+\frac{m(m-1)}{1.\,2}(m-2)^{m}-\frac{m(m-1)(m-2)}{1.\,2.\,3}(m-3)^{m}+\text{etc.} \\
+&\text{or } =(m+1)^{m}-m.\,m^{m}+\frac{m(m-1)}{1.\,2}(m-1)^{m}-\frac{m(m-1)(m-2)}{1.\,2.\,3}(m-2)^{m}+\text{etc.}
+\end{aligned} \]
+where in the former form we have put $x=0$, in the latter $x=1$.
+
+\textbf{§.~13.} Let us now work out special cases of this series and ascend from the smallest powers to higher
+ones: and putting first $m=1$, of the series $1$, $2$, $3$, $4$, $5$, $6$, etc.\ the general term of the first
+differences will be $=1^{1}-1.\,0^{1}=1$; or $=2^{1}-1.\,1^{1}=1$. If $m=2$, of the series $1$; $2^{2}$;
+$3^{2}$; $4^{2}$; $5^{2}$; etc.\ the second differences are either $2^{2}-2.\,1^{2}$, or
+$3^{2}-2.\,2^{2}+1.\,1^{2}$; but $2^{2}-2.\,1^{2}=2(2^{1}-1.\,1^{1})$, whence these second differences are
+$=2.\,1$. Let $m=3$, and of the series $1$, $2^{3}$, $3^{3}$, $4^{3}$, $5^{3}$, etc.\ the third differences
+will be either $=3^{3}-3.\,2^{3}+3.\,1^{3}$, or $4^{3}-3.\,3^{3}+3.\,2^{3}-1.\,1^{3}$; but
+$3^{3}-3.\,2^{3}+3.\,1^{3}=3(3^{2}-2.\,2^{2}+1.\,1^{2})=3.\,2.\,1$, because from the preceding case
+$3^{2}-2.\,2^{2}+1.\,1^{2}=2.\,1$. In a similar way, if $m=4$, of the series $1$, $2^{4}$, $3^{4}$, $4^{4}$,
+$5^{4}$,
+\origpage{12}
+etc.\ the fourth differences will be either $4^{4}-4.\,3^{4}+6.\,2^{4}-4.\,1^{4}$; or
+$5^{4}-4.\,4^{4}+6.\,3^{4}-4.\,2^{4}+1.\,1^{4}$. But
+$4^{4}-4.\,3^{4}+6.\,2^{4}-4.\,1^{4}=4(4^{3}-3.\,3^{3}+3.\,2^{3}-1.\,1^{3})=4\ 3.\,2.\,1$.\ednote{Printed $4\ 3.\,2.\,1$ with no point between $4$ and $3$, instead of $4.\,3.\,2.\,1$; an apparent misprint or a point that failed to print.}
+
+\textbf{§.~14.} That this progression may be better perceived, let of the series $1$, $2^{m}$, $3^{m}$,
+$4^{m}$, $5^{m}$ etc.\ the differences of order $m=P$; of the series $1$; $2^{m+1}$; $3^{m+1}$; $4^{m+1}$;
+$5^{m+1}$ etc.\ the differences of order $m+1=Q$. There will be\ednote{In the second display line the last factor is printed $(m-1)^{m+1}$ instead of $(m-2)^{m+1}$; an apparent misprint, compare the fourth of the proportions below.}
+\[ \begin{aligned}
+P &= (m+1)^{m}-m.\,m^{m}+\frac{m(m-1)}{1.\,2}(m-1)^{m}-\frac{m(m-2)(m-1)}{1.\,2.\,3}(m-2)^{m}+\text{etc.} \\
+Q &= (m+1)^{m+1}-(m+1)m^{m+1}+\frac{(m+1)m}{1.\,2}(m-1)^{m+1}-\frac{(m+1)m(m-1)}{1.\,2.\,3}(m-1)^{m+1}+\text{etc.}
+\end{aligned} \]
+Where we have expressed $P$ from the latter form, but $Q$ from the former. Here it is clear first that the
+number of terms in both expressions is equal, and that the single terms of the expression $P$ are to the
+single terms of the expression $Q$ as $1$ to $m+1$. For there is
+\[ \begin{gathered}
+(m+1)^{m}:(m+1)^{m+1}=1:m+1; \\
+m.\,m^{m}:(m+1)m^{m+1}=1:m+1; \\
+\frac{m(m-1)}{1.\,2}(m-1)^{m}:\frac{(m+1)m}{1.\,2}(m-1)^{m+1}=1:m+1; \\
+\frac{m(m-1)(m-2)}{1.\,2.\,3}(m-2)^{m}:\frac{(m+1)m(m-1)}{1.\,2.\,3}(m-2)^{m+1}=1:m+1; \\
+\text{etc.}
+\end{gathered} \]
+Therefore there will be $P:Q=1:m+1$, and thus $Q=(m+1)P$.
+
+\textbf{§.~15.} Hence then it is clear that there will be
+\[ \begin{array}{ll}
+\qquad\text{of the series} & \text{the differences} \\
+1;\ 2;\ 3;\ 4;\ 5;\ \text{etc.} & \text{first } =1 \\
+1;\ 2^{2};\ 3^{2};\ 4^{2};\ 5^{2};\ \text{etc.} & \text{second } =1.\,2
+\end{array} \]
+\origpage{13}
+\[ \begin{gathered}
+\begin{array}{ll}
+1;\ 2^{3};\ 3^{3};\ 4^{3};\ 5^{3};\ \text{etc.} & \text{third } =1.\,2.\,3 \\
+1:\ 2^{4};\ 3^{4};\ 4^{4};\ 5^{4};\ \text{etc.} & \text{fourth } =1.\,2.\,3.\,4 \\[1.5em]
+1;\ 2^{m};\ 3^{m};\ 4^{m};\ 5^{m};\ \text{etc.} & \text{of order } m=1.\,2.\,3\,\ldots\,m,
+\end{array} \\
+\text{therefore} \\
+\begin{array}{ll}
+1;\ 2^{2n};\ 3^{2n};\ 4^{2n}\ \ 5^{2n};\ \text{etc.} & \text{of order } 2n=1.\,2.\,3\,\ldots\,2n.
+\end{array}
+\end{gathered} \]
+\ednote{In the second line of this display a colon is printed after the first $1$, and in the last line no mark is printed between $4^{2n}$ and $5^{2n}$; in both places a semicolon is expected.}
+And thus we have also demonstrated that of the series of powers $1$; $2^{2n}$; $3^{2n}$; $4^{2n}$; $5^{2n}$
+etc.\ the differences of order $2n$ are not only constant, but also equal to the product
+$1.\,2.\,3\,\ldots\,2n$, as we assumed in the demonstration of the proposed theorem.
+
+\end{document}

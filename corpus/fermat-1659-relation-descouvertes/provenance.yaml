@@ -1,0 +1,45 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 737–740 of the Bullettino, vol. XII (1879).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: [738, 739]
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full text of the letter from its first printing. The 1880 offprint was transcribed first and then
+    collated: where the two prints differ, the journal of 1879 is followed, and readings that matter for the
+    sense are given in editorial notes (p. 739: "1. 27" for "1 et 7", and $3x+5$ where the offprint has
+    $2x+5$). Huygens's Latin remarks are part of the manuscript copy and are kept, each marked as his.
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex. Latin phrases quoted by Fermat are kept with a rendering in square brackets.
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex. Latin phrases quoted by Fermat are kept with a rendering in square brackets.

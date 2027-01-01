@@ -1,0 +1,47 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 3–40 of Novi Commentarii IV (1758).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: [4, 11, 13, 19, 22, 26, 29, 30, 31, 32, 34, 36, 37]
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full Latin text of E228, §§ 1–52 (number 28 is printed twice), from the first printing. Every page
+    was compared with the scan by a second, independent pass; the figures in the calculation tables were
+    read from the scan before comparison and also checked by recomputation. Misprints stand as printed,
+    each with an editorial note. In the p. 37 table these are 13300 for 18300 and 69784 for 68784, the
+    latter error running through the rest of its column. Several worn figures on pp. 37 and 38 were read
+    with the help of the sums, among them the fourth figure of 235384.
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex. Mathematics, calculation tables and page markers are unchanged; the words inside displays are translated (R21).
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex. Mathematics, calculation tables and page markers are unchanged; the words inside displays are translated (R21).
