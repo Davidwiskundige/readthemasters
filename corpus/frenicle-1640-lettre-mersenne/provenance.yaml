@@ -1,0 +1,42 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 182–185 of the Œuvres de Fermat, vol. II (1894).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: []
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full text of the letter from its first printing, with both figures. The heading and footnotes of the editors are omitted; their section numbers are kept.
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex.
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex.

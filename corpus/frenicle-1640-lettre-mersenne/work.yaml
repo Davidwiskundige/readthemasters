@@ -1,0 +1,74 @@
+id: frenicle-1640-lettre-mersenne
+title: Lettre de Frenicle à Mersenne (mars 1640)
+title_en: Letter to Mersenne on Fermat's magic squares and perfect numbers (March
+  1640)
+authors:
+- name: Bernard Frénicle de Bessy
+  birth_year: 1604
+  death_year: 1674
+  mactutor: Frenicle_de_Bessy
+publication:
+  year: 1894
+  venue: collected-works
+  pages: 182–185
+  title_full: 'Œuvres de Fermat, publiées par MM. Paul Tannery et Charles Henry, tome
+    II, Correspondance (Paris: Gauthier-Villars, 1894), no. XXXVIII, pp. 182–185.'
+edition:
+  year: 1894
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing (1894). Its editors, Paul Tannery
+    and Charles Henry, died in 1904 and 1926; their heading and footnotes are not
+    transcribed.
+discipline: mathematics
+tags:
+- number-theory
+language: fr
+type: letter
+significance: 'This is the challenge that led Fermat to his work on the divisors of
+  $2^{n}-1$. Frenicle, unimpressed by what Fermat had sent on magic squares, sets
+  harder problems through Mersenne: squares of side $22$ that stay magic when chosen
+  borders are removed, squares with empty cells, and numbers arranged on a tetrahedron
+  and in a hexagon. At the end comes the demand for a perfect number of $20$ digits,
+  or the next one following. Mersenne passed the letter on to Fermat, who by about
+  June 1640 had found that $2^{37}-1$ does not give such a number, and with it the
+  base-$2$ case of his little theorem.[1] The letter is undated; March 1640 is the
+  dating of the editors.'
+significance_sources:
+- citation: Fermat's reply on perfect numbers, in this corpus (letter to Mersenne,
+    June 1640).
+  url: /works/fermat-1640-lettre-mersenne-nombres-parfaits/
+source:
+  scan_url: https://archive.org/details/oeuvresdefermat942ferm
+  scan_id: archive.org:oeuvresdefermat942ferm (Œuvres de Fermat II, 1894, pp. 182–185)
+sources:
+  death_date: Bernard Frénicle de Bessy, about 1604–1674 (MacTutor archive, https://mathshistory.st-andrews.ac.uk/Biographies/Frenicle_de_Bessy/).
+    The Dictionary of Scientific Biography gives 17 January 1675.
+  publication_date: Title page of Œuvres de Fermat II, dated 1894; the editors call
+    the letter "inédite" (p. 182, note 1).
+  edition: First printing, Œuvres de Fermat II (1894), pp. 182–185, Internet Archive
+    scan oeuvresdefermat942ferm, made from the manuscript Paris, Bibliothèque nationale,
+    Fr. n. a. 6204, f. 129.
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1674
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1894
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'
