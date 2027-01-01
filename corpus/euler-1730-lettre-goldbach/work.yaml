@@ -1,0 +1,89 @@
+id: euler-1730-lettre-goldbach
+title: Lettre d'Euler à Goldbach (8 janvier 1730)
+title_en: Letter to Goldbach on the integral for factorials and Fermat's observation
+  (8 January 1730)
+authors:
+- name: Leonhard Euler
+  wikidata_id: Q7604
+  birth_year: 1707
+  death_year: 1783
+  mactutor: Euler
+  portrait:
+    file: portrait.jpg
+    alt: Portrait of Leonhard Euler
+    credit: Emanuel Handmann, pastel, 1753 (Kunstmuseum Basel)
+    source: https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg
+publication:
+  year: 1843
+  venue: collected-works
+  pages: 11–18
+  title_full: Correspondance mathématique et physique de quelques célèbres géomètres
+    du XVIIIème siècle, publiée par P. H. Fuss, tome I (St. Petersburg, 1843), Lettre
+    III, pp. 11–18.
+edition:
+  year: 1843
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing (1843). Its editor, Paul Heinrich
+    Fuss, died in 1855; his heading and summary are not transcribed.
+discipline: mathematics
+tags:
+- analysis
+- number-theory
+language: la
+type: letter
+significance: 'In this reply to Goldbach''s letter of 1 December 1729, Euler gives
+  the integral for the factorials: the term of index $n$ in the series $1$, $1.2$,
+  $1.2.3$, and so on is $\displaystyle \int dx(-lx)^{n}$, taken from $x=0$ to $x=1$,
+  where $l$ is the natural logarithm. The formula still makes sense when $n$ is a
+  fraction, and it defines what is now called the gamma function. Euler finds that
+  the term of index $\frac{1}{2}$ is the square root of the area of a circle of diameter
+  $1$, that is $\frac{1}{2}\sqrt{\pi}$. He also explains to Goldbach what hyperbolic
+  logarithms are. At the end comes his first answer on Fermat''s claim that all numbers
+  $2^{2^{x}}+1$ are prime: he has found nothing, but doubts that Fermat could infer
+  it from examples, believing that Fermat had not even got as far as six. In fact
+  Fermat had written down seven of these numbers in 1640, the sixth and seventh included.[1]
+  The sixth, $2^{32}+1$, is the first that is not prime, as Euler himself later found.'
+significance_sources:
+- citation: Fermat to Frenicle, about August 1640, in Œuvres de Fermat, vol. II (1894),
+    no. XLIII, p. 206.
+  url: https://archive.org/details/oeuvresdefermat942ferm
+source:
+  scan_url: https://archive.org/details/bub_gb_ZT6u1fau4zUC
+  scan_id: archive.org:bub_gb_ZT6u1fau4zUC (Fuss, Correspondance, tome I, 1843, pp.
+    11–18)
+relations:
+- to: goldbach-1729-lettre-euler
+  kind: cites
+  recommended: primary
+  note: 'The letter answers Goldbach''s of 1 December 1729: his question about hyperbolic
+    logarithms and his postscript on Fermat''s observation.'
+sources:
+  death_date: Leonhard Euler, died 18 September 1783 (wikidata:Q7604; MacTutor archive,
+    https://mathshistory.st-andrews.ac.uk/Biographies/Euler/).
+  publication_date: Title page of Fuss's Correspondance, tome I, St. Petersburg 1843.
+  edition: First printing, Fuss, Correspondance mathématique et physique, tome I (1843),
+    pp. 11–18, Internet Archive scan bub_gb_ZT6u1fau4zUC.
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1783
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1843
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'

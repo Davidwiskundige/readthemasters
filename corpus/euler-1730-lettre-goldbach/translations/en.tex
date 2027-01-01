@@ -1,0 +1,163 @@
+% English translation, made from our own transcription (original.tex), not from any existing
+% translation. Every math expression and \origpage marker is unchanged; only the prose, the words inside
+% \text{...} and the editorial notes are translated.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{11}
+Most celebrated Sir,
+
+St. Petersburg, $8$ January $1730$.
+
+What I lately wrote about my method of finding the intermediate terms of progressions from quadratures, I do not carry out by
+means of infinite series expressing those terms, for I think it extremely difficult to pronounce, of any infinite series,
+to which quadrature it belongs; although I would not deny that I first concluded, from the series giving the general term
+of the progression $1 + 2 + 6 + 24 + \text{etc.}$ which I wrote out for you, most celebrated Sir, that the term of order $\frac{1}{2}$ depends on the quadrature
+of the circle. But then, having no confidence in dealing with other progressions in the same way, I considered how I might
+reach the same goal by another
+\origpage{12}
+way, one that does not consist in recognizing series. I have thus come upon another and new manner of denoting progressions
+by general terms. It consists in this, that I admit integral formulas into general terms. I was led to this by considering
+that, for what cannot be accomplished by common algebra, the analysis of infinites mostly offers an easy approach. But
+general terms of this kind take on the usual form whenever those integral formulas can be expressed algebraically, and in
+these cases all the terms of the progression, whether the exponents are fractional numbers or integers, are given
+algebraically. But when those formulas do not admit integration universally, not all the terms can be set out algebraically,
+but some will depend on quadratures of curves, which become known from this. Since, then, I had observed in some series that
+certain intermediate terms depend on the quadrature of the circle, it seemed that integral formulas must necessarily be present in
+their general terms. I use integral formulas of this kind in the following manner. When I say that the general term of some
+series is $\displaystyle \int Pdx$, it must be understood that any term of index $n$ can be found from it. Here $P$ indicates some function
+composed of $x$ and constant quantities, together with the index $n$; that is, I count $n$ among the constants, so that $x$
+is the only variable present. Now $\displaystyle \int Pdx$ gives the $n^{\text{th}}$ term in this manner. Let $\displaystyle \int Pdx$ be integrated, either actually,
+if this can be done, or let it be referred to the quadrature of a suitable curve; and let such a constant be added that the
+whole vanishes on putting $x = 0$. Then let there be put $x =$ some constant quantity (in what follows I always put $x = 1$);
+there will be obtained a certain function of constant quantities and of the index $n$, which will be the $n^{\text{th}}$ term
+itself. Now it can happen, especially if $n$ enters into
+\origpage{13}
+the exponents, that the formula can be integrated when certain numbers are put in place of $n$, but not when others are
+substituted. So it comes about that some terms can be expressed algebraically or in numbers, while others depend on
+quadratures. Thus I found this general term $\displaystyle \frac{2n+3}{2}\int dx(1-x)^{n}\sqrt{x}$ of the progression $\frac{2}{3} + \frac{2.4}{3.5} + \frac{2.4.6}{3.5.7} + \text{etc.}$ To make it appear how this agrees, let $n = 2$;
+there will be obtained $\displaystyle \frac{7}{2}\int dx(1-x)^{2}\sqrt{x} = \frac{7}{3}x^{\frac{3}{2}} - \frac{14}{5}x^{\frac{5}{2}} + x^{\frac{7}{2}}$; let $x = 1$ be put, and the second term will arise $= \frac{7}{3} - \frac{14}{5} + 1 = \frac{8}{15}$. This same general term supplies all
+the intermediate terms; thus let $n = \frac{1}{2}$, and $\displaystyle 2\int dx\sqrt{(x-xx)}$ will be the term sought. But $\displaystyle 2\int dx\sqrt{(x-xx)}$ gives the segment of a circle whose
+sagitta is $x$, the radius being $\frac{1}{2}$, or the diameter $1$. Let $x = 1$ be put; the term of order $\frac{1}{2}$ will be equal to the
+area of the circle whose diameter $= 1$. Other intermediate terms are determined similarly. I can give general terms of this kind
+for all the progressions that I mentioned, and for infinitely many other similar ones. But so that you may see, most
+celebrated Sir, how far this method extends, I add here some more general things. This progression $1 + 1.2 + 1.2.3 + \text{etc.}$ served me more or
+less as the foundation, and its general term I found to be $\displaystyle \int dx(-lx)^{n}$. Namely, on taking the integral and putting $x = 1$, there
+comes out the term whose index is $\frac{1}{2}$.\ednote{So printed. The sense requires index $n$: the integral gives the term of any index, and the value for $\frac{1}{2}$ is found only later in the letter.} Here $lx$ denotes the hyperbolic logarithm of $x$. But before I show how
+this formula satisfies the progression, I shall explain what you indicate that you do not see sufficiently: how hyperbolic
+logarithms differ from ordinary ones. If a geometric progression is set up
+
+\origpage{14}
+\[ A\,..\,1,\quad a,\quad a^{2},\quad a^{3},\quad a^{4},\quad a^{5},\quad \text{etc.} \]
+
+and beneath it is written an arithmetic one
+
+\[ B\ldots b,\ b+c,\ b+2c,\ b+3c,\ b+4c,\ b+5c,\ \text{etc.} \]
+
+any term of the progression $A$, whether of those that are present or of those interpolated, will have a corresponding one in
+the progression $B$. These terms of the progression $B$ are called the logarithms of the corresponding terms in the
+progression $A$. Now since innumerable arithmetic progressions can be written beneath, it is clear that there are innumerable
+systems of logarithms. In the common system, of which we have the tables computed by Briggs and Vlacq, for the geometric series $A$ they put
+$1, 10, 100, 1000$ etc., and for the arithmetic one they took this, $0, 1, 2, 3, 4$ etc., so that the
+logarithm of unity is $0$, that of ten $1$, etc. From this it is understood that, to establish any system of logarithms, the
+logarithms of some two numbers can be taken at pleasure, from which the logarithms of all numbers are then determined. Thus in
+the system of hyperbolic logarithms also, $0$ is put for the logarithm of unity, and for the number that exceeds unity by an
+infinitely small quantity, such as $1 + dz$, this very $dz$ is taken as logarithm. In other words, the series $A$ is
+
+\[ 1,\ (1+dz),\ (1+dz)^{2},\ (1+dz)^{3}\ \text{etc.} \]
+
+and the series $B$ containing the logarithms is
+
+\[ 0,\quad dz,\quad 2dz,\quad 3dz\quad \text{etc.} \]
+
+The logarithms deduced from this supposition are those that are called hyperbolic, because they are the same as those that are
+derived from the quadrature of the hyperbola. In this system the logarithm of two is $0,693147180559945$ and the logarithm of
+ten is $2,302585092994045$, as I myself have found by a calculation repeated several times. But if it happens that one must use
+hyperbolic logarithms,
+\origpage{15}
+it is not indeed necessary to have a table of them at hand, but those of Vlacq can be called into use, provided that each
+logarithm is multiplied by $2,302585$ etc. And always, when logarithms are spoken of in the infinitesimal calculus, hyperbolic
+ones are understood. For this reason, in the general term $\displaystyle \int dx(-lx)^{n}$, $l$ designates the hyperbolic logarithm. To make it appear now
+how this formula furnishes any term whatever, let $n = 3$; there will be obtained $\displaystyle \int dx(-lx)^{3} = -x(lx)^{3} + 3x(lx)^{2} - 6xlx + 6x$; the addition of a constant is not
+needed. Let therefore $x = 1$ be put: the third term $= 6$ will come out. For all the terms in which there is $lx$ vanish,
+because $l1 = 0$. In like manner all the terms having integral numbers as indices are derived. But what the value is of those whose indices
+are fractional numbers is derived with more difficulty. For it leads to quadratures of transcendental curves; thus the term of
+order $\frac{1}{2}$ is determined by the quadrature of the curve for which $yy + lx = 0$, although I had earlier found that this same term
+depends on the quadrature of the circle. However, I have besides another method of reducing these same terms to quadratures of
+algebraic curves, which is contained in this theorem: The term whose index is $p : q$ is equal to
+
+\[ \sqrt[q]{\begin{array}{l}
+(1.2.3\ldots p)\left[\left(\frac{2p}{q}+1\right)\left(\frac{3p}{q}+1\right)\left(\frac{4p}{q}+1\right)\cdots\left(\frac{qp}{q}+1\right)\right]\cdot \\
+\left[\left(\int dx(x-xx)^{\frac{p}{q}}\right)\left(\int dx(xx-x^{3})^{\frac{p}{q}}\right)\cdots\left(\int dx(x^{q-1}-x^{q})^{\frac{p}{q}}\right)\right]
+\end{array}} \]
+
+which expression is equivalent to this, $\displaystyle \int dx(-lx)^{\frac{p}{q}}$. Let there be put, for example, $p = 1$ and $q = 2$, so
+that the term of order $\frac{1}{2}$ may be found; the general form will become $\displaystyle \sqrt[2]{1.2\int dx\sqrt{(x-xx)}}$; but it has already been shown
+\origpage{16}
+that $\displaystyle 2\int dx\sqrt{(x-xx)}$ gives the area of the circle of diameter $1$; hence in the series $1 + 1.2 + 1.2.3 + 1.2.3.4 + \text{etc.}$ the term whose index is $\frac{1}{2}$ is equal to the
+square root of the circle whose diameter is $1$. Since, then, $\displaystyle \int dx(-lx)^{n}$ is the general term, or the term of order $n$, of this series,
+I have $\displaystyle \int dx(-lx)^{n} = 1.2.3\ldots n$, which is of great importance in finding the general terms of series that include this one. And no less important is this
+
+\[ m.\overline{m+1}.\overline{m+2}\ldots\overline{m+n} = \frac{\int dx(-lx)^{m+n}}{\int dx(-lx)^{m-1}}. \]
+
+Most universal and of the widest scope is this theorem
+
+\[ (f+g)(f+2g)(f+3g)\ldots(f+ng) = \frac{g^{n+1}\int dx(-lx)^{n}}{(f+(n+1)g)\int x^{f:g}dx(1-x)^{n}} \]
+
+from which this easily flows:
+
+\[ \frac{(f+g)(f+2g)\ldots(f+ng)}{(h+k)(h+2k)\ldots(h+nk)} = \frac{g^{n+1}(h+(n+1)k)\int x^{h:k}dx(1-x)^{n}}{k^{n+1}(f+(n+1)g)\int x^{f:g}dx(1-x)^{n}} \]
+
+From this theorem it is easy to find the general terms of all series of this kind, whose terms are products into which there
+enter quantities proceeding in arithmetic progression. Thus let there be proposed this progression, which I lately mentioned,
+$\frac{1}{2} + \frac{2.4}{3.5} + \frac{3.6.9}{4.7.10} + \text{etc.}$
+
+Its term of order $n$ is
+
+\[ \frac{n.2n.3n\ldots nn}{(n+1)(2n+1)(3n+1)\ldots(nn+1)}. \]
+
+This I compare with
+
+\[ \frac{(f+g)(f+2g)(f+3g)\ldots(f+ng)}{(h+k)(h+2k)(h+3k)\ldots(h+nk)} \]
+
+and for this formula to be transformed into that one, it must be that $f = 0$, $g = n$ and $h = 1$, $k = n$. On substituting
+these values there comes out\ednote{In the denominator of the second fraction the print has ``$\displaystyle d\int x$'' for ``$\displaystyle \int dx$'', an evident transposition; the next page has it right.}
+
+\[ \frac{n.2n.3n\ldots nn}{(n+1)(2n+1)(3n+1)\ldots(nn+1)} = \frac{(1+n+nn)\int x^{\frac{1}{n}}dx(1-x)^{n}}{(nn+n)d\int x(1-x)^{n}} \]
+
+\origpage{17}
+which is the general term of the proposed progression. Now $dx(1-x)^{n}$ is integrable, for its integral is $C - \frac{(1-x)^{n+1}}{n+1}$. The constant
+$C$ must be $= \frac{1}{n+1}$, so that on putting $x = 0$ the whole vanishes. Let now $x = 1$ be put, as I advised at the
+beginning; there will come out $C$ or $\frac{1}{n+1}$; therefore $\displaystyle (nn+n)\int dx(1-x)^{n} = n$, and so the general term of the proposed series has this
+form
+
+\[ \left(\frac{1+n+nn}{n}\right)\int x^{\frac{1}{n}}dx(1-x)^{n}. \]
+
+Let $n = 3$, so that the third term $\frac{3.6.9}{4.7.10}$ may come out; there will be obtained
+
+\[ \frac{13}{3}\int x^{\frac{1}{3}}dx(1-x)^{3} = \frac{13}{4}x^{\frac{4}{3}} - \frac{39}{7}x^{\frac{7}{3}} + \frac{39}{10}x^{\frac{10}{3}} - x^{\frac{13}{3}}, \]
+
+let $x = 1$ be put; there will be obtained $\frac{13}{4} - \frac{39}{7} + \frac{39}{10} - 1 = \frac{162}{280} =$ the third term. I seek the term of order $\frac{1}{2}$; let therefore $n = \frac{1}{2}$;
+there will be obtained\ednote{The coefficient $\frac{3}{7}$ is a misprint for $\frac{7}{3}$, as the value of $C$ in the next line shows.}
+
+\[ \frac{7}{2}\int xxdx(1-x)^{\frac{1}{2}} = C - \frac{3}{7}(1-x)^{\frac{3}{2}} + \frac{14}{5}(1-x)^{\frac{5}{2}} - (1-x)^{\frac{7}{2}}. \]
+
+Therefore $C$ is $= \frac{7}{3} - \frac{14}{5} + 1$. Let $x = 1$ be put; only $C$ will remain, or $\frac{7}{3} - \frac{14}{5} + 1 = \frac{8}{15}$. This term of order $\frac{1}{2}$ can therefore be given
+algebraically, and likewise those whose indices are $\frac{1}{3}, \frac{1}{4}, \frac{1}{5}$ etc. can all be expressed in numbers;
+but how great they are could perhaps hardly be found in another way. And here I observe that this term of order $\frac{1}{2}$ is equal to
+the term of order $2$, and generally the term of order $\frac{1}{n}$ is equal to the term of order $n$. These things make up more
+or less one class of progressions to which my method has led; with its help I have also discovered many things in the summing of
+series, and especially in finding
+\origpage{18}
+the summatory terms of all those progressions in whose general terms the exponent or index enters into the denominator, as in the
+harmonic progression. But of these I shall write at another time, if it pleases you.
+
+I have been able to find nothing at all that bears on Fermat's observation. But I am not yet fully satisfied as to how he could
+legitimately have inferred it by induction alone, since I am certain that, in substituting numbers in the formula
+$2^{2^{x}}$ in place of $x$, he did not get even as far as six.\ednote{Here ``induction'' means inference from examples. Euler is mistaken about Fermat, who in a letter to Frenicle of 1640 (Œuvres de Fermat II, 1894, p. 206) gave $3, 5, 17, 257, 65537, 4294967297$ and also the seventh number, of $20$ digits, as primes. The sixth, $2^{32} + 1$, is not prime: Euler later found that it is divisible by $641$.} --- I earnestly beg you, then, to receive these
+things kindly and to continue your favour, most celebrated Sir, to your most obliged
+
+Euler.
+
+\end{document}
