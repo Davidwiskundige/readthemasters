@@ -1,0 +1,831 @@
+% English translation, made from our own transcription (original.tex), not from any existing
+% translation. Every math expression, calculation table and \origpage{N} marker is reproduced
+% unchanged; only the prose, the words inside \text{...} (HOUSESTYLE R21) and the editorial notes are
+% translated. Flagged misprints in formulas and tables stand as printed.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{3}
+\section*{ON THE NUMBERS WHICH ARE SUMS OF TWO SQUARES.}
+
+BY L.\ EULER.
+
+\textbf{§.~1.} Arithmeticians are wont to examine the nature of numbers in several ways, when they represent their
+origin either by addition or by multiplication. Of the former kind the simplest is without doubt the composition from
+unities, by which all whole numbers are conceived to arise through the aggregation of unities. Then numbers can also be
+so considered, according as they are born of the addition of two or more other whole numbers, to which belongs the
+problem of the partition of numbers, whose solution I set forth some years ago, and in which it is asked in how many
+different ways any proposed number can result from the addition of two or more smaller numbers. Here, however, I have
+resolved to weigh that composition of numbers by which they come forth from the addition of two squares; and since not
+all numbers arise in this way, for immense is the multitude of those which cannot be produced by the addition of two
+squares, I shall here inquire into the nature and properties of those which are sums of two squares. Although most of
+these properties
+\origpage{4}
+are already known, and as it were drawn out by induction, yet for the greatest part they lack firm demonstrations: and
+since on their truth rests a not contemptible part of the Diophantine Analysis, I shall in this dissertation furnish the
+demonstrations of several propositions of this kind, which up to now have been admitted without demonstrations; but at the
+same time I shall also mention those which I for my part have even now not been able to demonstrate, although we can in no
+way doubt of their truth.
+
+\textbf{§.~2.} First then, since the square numbers are: $0$, $1$, $4$, $9$, $16$, $25$, $36$, $49$,
+$64$, $81$, $100$, $121$, $144$, $169$, $196$, etc.\ it will help to have inspected those numbers which arise from the
+combination of two squares at a time, which I therefore set down here up to $200$:
+\[ \begin{array}{l}
+0, 1, 2, 4, 5, 8, 9, 10, 13, 16, 17, 18, 20, 25, 26, 29, \\
+32, 34, 36, 37, 40, 41, 45, 49, 50, 52, 53, 58, 61, 64, \\
+65, 68, 72, 73, 74, 80, 81, 82, 85, 89, 90, 97, 98, 100, \\
+101, 104, 106, 109, 113, 116, 117, 121, 122, 125, \\
+128, 130, 136, 137, 144, 145, 146, 148, 149, 153, \\
+157, 160, 162, 164, 169, 170, 173, 178, 180, 181, 185, \\
+193, 194, 169, 197, 200\ \text{etc.}
+\end{array} \]
+\ednote{In the last row, between $194$ and $197$, printed $169$ instead of $196$; an apparent misprint (transposed figures), since $169$ already stands in the row above and $196=14^{2}+0$ is otherwise missing.}
+These namely are all the numbers up to $200$ which come forth from the addition of two squares: and these numbers, with all
+that follow to infinity, I call sums of two squares, which it is therefore manifest are comprehended in this general formula
+$xx+yy$, when for $x$ and $y$ all whole numbers $0$, $1$, $2$, $3$, $4$, $5$, $6$ etc.\ are successively substituted. The
+numbers then which are not found among these are not sums of two squares, and these
+\origpage{5}
+up to $200$ are therefore:
+\[ \begin{array}{l}
+3, 6, 7, 11, 12, 14, 15, 19, 21, 22, 23, 24, 27, 28, 30, \\
+31, 33, 35, 38, 39, 42, 43, 44, 46, 47, 48, 51, 54, 55, \\
+56, 57, 59, 60, 62, 63, 66, 67, 69, 70, 71, 75, 76, 77, \\
+78, 79, 83, 84, 86, 87, 88, 91, 92, 93, 94, 95, 96, 99, \\
+102, 103, 105, 107, 108, 110, 111, 112, 114, 115, \\
+118, 119, 120, 123, 124, 126, 127, 129, 131, 132, 133, \\
+134, 135, 138, 139, 140, 141, 142, 143, 147, 150, \\
+151, 152, 154, 155, 156, 158, 159, 161, 163, 165, \\
+166, 167, 168, 171, 172, 174, 175, 176, 177, 179, \\
+182, 183, 184, 186, 187, 188, 189, 190, 191, 192, \\
+195, 198, 199, \text{etc.}
+\end{array} \]
+Whence it is clear that, at least up to $200$, the multitude of numbers which are not sums of two squares is greater than that
+of those which are sums of two squares. Moreover it will at once be clear to one who inspects them that neither series of these
+numbers is contained in a fixed and assignable law; and for this very reason it will be more difficult to investigate the nature
+of each.
+
+\textbf{§.~3.} Since every square number is either even, and in this case divisible by $4$ and contained in this form $4a$, or
+odd, and in this case contained in this form $8b+1$: every number composed of two squares will be either $1^{\text{st}}$. a sum
+of two even squares, and will belong to this form $4a+4b$; and it will therefore be divisible by $4$.
+
+Or $2^{\text{nd}}$. A sum of two squares, the one even, the other odd, and therefore it will be contained in a form of this kind
+\origpage{6}
+$4a+8b+1$ or in this $4a+1$: it will therefore exceed a multiple of four by unity.
+
+Or $3^{\text{rd}}$. A sum of two odd squares, and it will accordingly be of this form $8a+1+8b+1$ or will be contained in this
+$8a+2$. It will namely be an oddly even number [twice an odd number] and will exceed a multiple of eight by two.
+
+Since therefore all odd numbers either exceed a multiple of four by unity, or are of this form $4n+1$, or fall short of a multiple
+of four by unity, or are of this form $4n-1$; it is clear that no odd numbers of this latter form $4n-1$ are sums of two squares, or
+from the series of numbers which are sums of two squares, all numbers contained in this form $4n-1$ are excluded.
+
+Next, since all oddly even numbers either exceed a multiple of eight by two, so that they are $8n+2$, or fall short of a multiple of
+eight by two, so that they are $8n-2$, it is clear that no numbers of this latter form are sums of two squares, and thus from the
+series of numbers which are sums of two squares the numbers of this form $8n-2$ are excluded.
+
+Meanwhile, however, it is well to be observed that neither all numbers contained in this form $4n+1$, nor all in this $8n+2$, are sums
+of two squares. For from the former form these numbers are excluded: $21$, $33$, $57$, $69$, $77$, $93$, $105$, $129$, etc.\ and from
+the latter these: $42$, $66$, $114$, $138$, $154$, etc.\ the reason of which will be investigated hereafter.
+
+\origpage{7}
+\textbf{§.~4.} Meanwhile, however, the numbers which are sums of two squares are so joined to one another by a certain bond that from
+one number of this nature infinitely many others of the same nature can be assigned. That this may be more easily perceived, I shall add
+the following lemmas, which are indeed commonly well enough known.
+
+I. If the number $p$ is a sum of two squares, the numbers $4p$, $9p$, $16p$ and generally $nnp$ will also be sums of two squares.
+
+For since $p=aa+bb$, there will be $4p=4aa+4bb$; $9p=9aa+9bb$: $16p=16aa+16bb$ and $nnp=nnaa+nnbb$, which formulas are likewise sums of two
+squares.
+
+II. If the number $p$ is a sum of two squares, $2p$ also, and generally $2nnp$, will be a sum of two squares.
+
+For let $p=aa+bb$; there will be $2p=2aa+2bb$. But $2aa+2bb=(a+b)^{2}+(a-b)^{2}$, whence there will be $2p=(a+b)^{2}+(a-b)^{2}$, and
+therefore a sum of two squares. Hence in turn there will further be $2nnp=nn(a+b)^{2}+nn(a-b)^{2}$.
+
+III. If the even number $2p$ is a sum of two squares, its half $p$ will also be a sum of two squares.
+
+For let $2p=aa+bb$; the numbers $a$ and $b$ will be either both even, or both odd: whence in each case both $\frac{a+b}{2}$ and
+$\frac{a-b}{2}$ will be a whole number. But $aa+bb=2\left(\frac{a+b}{2}\right)^{2}+2\left(\frac{a-b}{2}\right)^{2}$,
+\origpage{8}
+which value being substituted there results $p=\left(\frac{a+b}{2}\right)^{2}+\left(\frac{a-b}{2}\right)^{2}$.
+
+Hence therefore all even numbers which are sums of two squares are by continued bisection at last brought back to odd numbers of the same
+nature. Wherefore in turn, if only the odd numbers which are sums of two squares are known, from them all the even ones too will be derived
+by continued duplication.
+
+\textbf{§.~5.} Next, the following theorem is worthy of note, by which the nature of the numbers which are sums of two squares is illustrated
+in no small degree.
+
+THEOR. \emph{If $p$ and $q$ are two numbers, each of which is a sum of two squares, their product $pq$ will also be a sum of two squares.}
+
+DEM. Let $p=aa+bb$ and $q=cc+dd$; there will be $pq=(aa+bb)(cc+dd)=aacc+aadd+bbcc+bbdd$: which expression can be represented in this way, that
+\[ pq=aacc+2abcd+bbdd+aadd-2abcd+bbcc, \]
+and therefore $pq=(ac+bd)^{2}+(ad-bc)^{2}$: whence the product $pq$ will be a sum of two squares. Q.\ E.\ D.
+
+From this proposition it follows that, however many numbers, each of which is a sum of two squares, are multiplied together, the products are
+always sums of two squares. And from the general form given it is clear that a product of two numbers of this kind can in two ways
+\origpage{9}
+be resolved into two squares: for if $p=aa+bb$, and $q=cc+dd$, there will be both $pq=(ac+bd)^{2}+(ad-bc)^{2}$, and
+$pq=(ac-bd)^{2}+(ad+bc)^{2}$, which formulas will be different, unless either $a=b$, or $c=d$. Thus since $5=1+4$, and $13=4+9$, the product
+$5.\,13=65$ will in two ways be a sum of two squares, namely $65=(1.\,3+2.\,2)^{2}+(2.\,3-1.\,2)^{2}=49+16$, and
+$65=(2.\,2-1.\,3)^{2}+(2.\,3+1.\,2)^{2}=1+64$. And if a product is had from several numbers, each of which is a sum of two squares, it can be
+resolved into two squares in several ways. As if the number $1105=5.\,13.\,17$ is proposed, its resolutions into two squares will be these:
+$1105=33^{2}+4^{2}=32^{2}+9^{2}=31^{2}+12^{2}=24^{2}+23^{2}$. Here, namely, four resolutions have place.
+
+\textbf{§.~6.} But although it is thus established that, if the factors $p$ and $q$ are sums of two squares, the product $pq$ will also be a sum
+of two squares; yet the converse of this proposition does not follow from it, that, if the product is a sum of two squares, its factors also are
+numbers of the same nature; for neither the rules of Logic nor the very nature of the matter would approve this conclusion. For the number
+$45=36+9$ is a sum of two squares, while yet of these factors of it $3.\,15$ neither is a sum of two squares. But firmer might seem this
+conclusion: if the product $pq$, and one of its factors $p$, are sums of two squares, the other factor $q$ will also be a sum of two squares.
+Yet although this conclusion is perhaps true, it is nevertheless not confirmed by the rules of reasoning; for
+\origpage{10}
+although it has been demonstrated that, if of the product $pq$ the two factors $p$ and $q$ are sums of two squares, $pq$ itself will be a sum of
+two squares, it cannot hence be inferred by legitimate consequence that, if both the product $pq$ and one factor $p$ are sums of two squares, the
+other factor $q$ also will be a sum of two squares. For that a consequence of this kind is not legitimate, even this example plainly proves: it is
+certain that if the two factors $p$ and $q$ are even numbers, the product $pq$ also will be an even number; but if anyone should wish hence to
+conclude that, if the product $pq$ and one factor $p$ are even numbers, the other factor $q$ also will be even, he would be vehemently deceived.
+
+\textbf{§.~7.} Wherefore if it is true that, when the product $pq$ and one of its factors $p$ are sums of two squares, the other factor $q$ also is a
+sum of two squares; this proposition cannot be inferred from the one demonstrated before, but must be fortified by a demonstration of its own. But
+this demonstration is not so plain as the preceding one, and cannot be put together except by several windings, and the demonstration which I have
+found seems so constituted that it requires no ordinary force of reasoning. For this reason I shall here set forth in order, with their
+demonstrations, the propositions from which at last not only this truth is established, but also other notable properties of such numbers, which are
+sums of two squares, become known, and I shall take care that nothing whatever can be found wanting in the rigour of demonstrating. But the things
+which I have thus far premised about these numbers, since they are trivial and commonly known, I shall use as lemmas in the following demonstrations.
+
+\origpage{11}
+\subsection*{PROPOSITION I.}
+
+\textbf{§.~8.} \emph{If the product $pq$ is a sum of two squares, and one factor $p$ is a prime number, and likewise a sum of two squares, the other
+factor $q$ will also be a sum of two squares.}
+
+\subsection*{DEMONSTRATION.}
+
+Let $pq=aa+bb$, and $p=cc+dd$; since $p$ is a prime number, $c$ and $d$ will be numbers prime to each other. There will therefore be
+$q=\frac{aa+bb}{cc+dd}$, and hence, on account of $q$ being a whole number, the numerator $aa+bb$ will be divisible by the denominator $cc+dd$. Hence
+also the number $cc(aa+bb)=aacc+bbcc$ will be divisible by $cc+dd$; but since this number too $aa(cc+dd)=aacc+aadd$ is divisible by $cc+dd$, it is
+necessary that the difference of these numbers $aacc+bbcc-aacc-aadd$ or $bbcc-aadd$ be divisible by $cc+dd$. But since $cc+dd$ is a prime number, and
+$bbcc-aadd$ has the factors $bc+ad$ and $bc-ad$, one of these factors, namely
+$bc+ad$\ednote{Printed $bc+ad$; the sense requires $bc\pm ad$, as in the next sentence.}
+will be divisible by $cc+dd$. Let then $bc\pm ad=mcc+mdd$: but whatever numbers $a$ and $b$ may be, they can be so expressed that $b=mc+x$, and
+$a=\pm md+y$, $x$ and $y$ being whole numbers either affirmative or negative. These values being substituted for $b$ and $a$, the equation
+$bc\pm ad=mcc+mdd$ will put on this form: $mcc+cx+mdd\pm dy=mcc+mdd$ or $cx\pm dy=0$. Hence there will be $\frac{x}{y}=\mp\frac{d}{c}$, and because $d$
+and $c$ are numbers prime to each other, it is necessary that $x=nd$ and $y=\mp nc$, whence will be had $a=\pm md\mp nc$ and $b=mc+nd$,
+\origpage{12}
+values of this kind, namely, the numbers $a$ and $b$ must have, in order that the number $pq=aa+bb$ be divisible by the prime number $p=cc+dd$. But these
+values being substituted for $a$ and $b$ there will result:
+\[ pq=mmdd-2mncd+nncc+mmcc+2mncd+nndd, \]
+or $pq=(mm+nn)(cc+dd)$. Now on account of $p=cc+dd$ there will be $q=mm+nn$; and therefore if the product $pq$ is a sum of two squares $aa+bb$, and one
+factor $p$ is a prime number and likewise a sum of two squares $cc+dd$, it necessarily follows that the other factor $q$ also will be a sum of two squares.
+Q.\ E.\ D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~9.} If therefore a sum of two squares is divisible by a prime number which is itself a sum of two squares, the quotient resulting from the division
+will also be a sum of two squares. Thus if a sum of two squares is divisible by any of these prime numbers $2$, $5$, $13$, $17$, $29$, $37$, $41$, $53$,
+$61$, $73$, $89$, $97$ etc.\ the quotient will always be a sum of two squares.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~10.} If therefore the letters $\alpha$, $\beta$, $\gamma$, $\delta$, etc.\ denote prime numbers of this kind, which are sums of two squares; it is
+hence clear that, if the product $\alpha q$ is a sum of two squares, the factor $q$ also will be a sum of two squares.
+
+\origpage{13}
+\subsection*{COROLL. 3.}
+
+\textbf{§.~11.} Hence further it is easily gathered that, if the product $\alpha\beta q$ is a sum of two squares, the factor $q$ also will be a sum of two
+squares. For since $\alpha\beta q$ is a sum of two squares, by \emph{the preceding coroll.}\ $\beta q$ also will be a sum of two squares; and for the same
+reason $q$ also will be a sum of two squares.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~12.} In like manner it is evident that, if the product $\alpha\beta\gamma\delta\varepsilon q$ is a sum of two squares, then the factor $q$ also is a
+sum of two squares; hence if the product $pq$ is a sum of two squares, and its factor $p$ a product of however many prime numbers, each of which is a sum of two
+squares\ednote{Printed ``quadratornm'' (a turned u) instead of ``quadratorum''; an apparent misprint.},
+the other factor $q$ also will be a sum of two squares.
+
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~13.} The rules of Logic do not permit this proposition to be so converted, that, whenever one factor $q$ is a sum of two squares, the other factor $p$
+also could be pronounced to be either a sum of two squares, if it is prime, or a product of prime numbers each of which is a sum of two squares. For about this
+very thing it is not yet established whether a product of some prime numbers, which themselves are not sums of two squares, cannot be a sum of two squares: nay
+rather we already have a case to the contrary, in which the product
+\origpage{14}
+$45=3.\,3.\,5$ is a sum of two squares, although its factors $3$ and $3$ are not of this nature. But the proposition of \emph{the last coroll.}\ can be so
+converted, that from the negation of the consequent one rightly concludes to the negation of the antecedent, which conversion, as being of the greatest moment, I
+shall comprise in this proposition.
+
+\subsection*{PROPOSITION II.}
+
+\textbf{§.~14.} \emph{If the product $pq$ is a sum of two squares, but its factor $q$ is not a sum of two squares, then the other factor $p$, if it is a prime number,
+will not be a sum of two squares; but if it is not prime, it will at least certainly have a prime factor which is not a sum of two squares.}
+
+\subsection*{DEMONSTRATION.}
+
+Since the other factor $p$ is either a prime number, or a composite one, it is fitting to weigh each case separately. Let 1st $p$ be a prime number; since then, if it
+were a sum of two squares; the other factor $q$ also would be a sum of two squares; which being contrary to the hypothesis, it follows that the factor $p$ is not a sum
+of two squares. Let 2nd $p$ be a composite number; and from the preceding it is plain that, if all its prime factors were sums of two squares, the other factor $q$ also
+would be of the same nature. Wherefore since by hypothesis $q$ is not a sum of two squares, it follows that not all factors of $p$ are sums of two squares. Q.\ E.\ D.
+
+\origpage{15}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~15.} If therefore the product $pq$ is a sum of two squares, but one factor $q$ of it is irresoluble into two squares; the other factor $p$ either will itself not
+be a sum of two squares, or will at least have a prime factor irresoluble into two squares. As if $pq=45$ and $q=3$, there will be $p=15$, and it has the factor $3$, which
+is not a sum of two squares.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~16.} Hence, however, one may not yet conclude that the other factor $p$ is plainly not a sum of two squares; for although this is certain in the case in which $p$
+is a prime number, yet it is not yet established in the case in which $p$ is a composite number; because $p$ could have a factor irresoluble into two squares, even if the
+number $p$ itself were a sum of two squares.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~17.} But this one may gather; if $p$ were a sum of two squares, then it must have not only one, but at the least two prime factors irresoluble into two squares. For
+let $p=\alpha\beta\gamma\delta$, and $\delta$ that factor irresoluble into two squares; it is evident that, if $p$ were a sum of two squares, the factor $\delta$ being struck
+out, the residual factor $\alpha\beta\gamma$ must moreover have a factor irresoluble into two squares.
+
+\origpage{16}
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~18.} When the question is raised about the divisors of numbers which are sums of two squares, these cases concerning the sum of squares $aa+bb$ are well to be
+distinguished, whether these squares $aa$ and $bb$, or their roots $a$ and $b$, are numbers prime to each other or not. For if $a$ and $b$ are not numbers prime to each other,
+but have a common divisor $n$, so that $a=nc$ and $b=nd$, the sum of the squares will be $nncc+nndd=nn(cc+dd)$, and therefore will have the divisor $n$, that is, any number
+whatever. But if the roots $a$ and $b$ are numbers prime to each other, then the sum of the squares $aa+bb$ will not admit many numbers as divisors: for it is evident that a sum
+of two squares of this kind $aa+bb$ is never divisible by $3$. For since by hypothesis each square is not separately divisible by $3$, as otherwise they would not be prime to
+each other; if the sum $aa+bb$ were divisible by $3$, neither would be divisible by $3$. The roots of both would therefore be either of this form $3m+1$, or of this $3m-1$; but
+the sum of two squares of this kind, divided by $3$, always leaves the residue $2$, and therefore is never divisible by $3$. In the same way it is understood that a sum of two
+squares prime to each other $aa+bb$ is never divisible by $7$, or $11$, or $19$ etc. But which in general these numbers are, that can never be divisors of a sum of two squares
+prime to each other, is not easily defined in this way. It is fitting therefore to demonstrate a proposition otherwise well enough known, that a sum of two squares prime to each
+other admits no other
+\origpage{17}
+prime divisors than those which are themselves sums of two squares. But the following proposition must be premised.
+
+\subsection*{PROPOSITION III.}
+
+\textbf{§.~19.} \emph{If a sum of two squares prime to each other $aa+bb$ is divisible by the number $p$, there can always be exhibited a sum of two other squares $cc+dd$ divisible by
+the same number $p$, such that this sum $cc+dd$ is not greater than $\frac{1}{2}pp$.}
+
+\subsection*{DEMONSTRATION.}
+
+Let the sum of two squares prime to each other $aa+bb$ be divisible by the number $p$, and $a$ and $b$ numbers however great. Since therefore neither $a$ nor $b$ separately is
+divisible by $p$, the numbers $a$ and $b$ can be so expressed that $a=mp\pm c$ and $b=np\pm d$, where the numbers $m$ and $n$ may be so determined that $c$ and $d$ do not exceed
+half of $p$. There will therefore be $aa+bb=mmpp\pm 2mcp+cc+nnpp\pm 2ndp+dd$, and since this formula is both as a whole divisible by $p$ (by hyp.) and its part
+$mmpp\pm 2mcp+nnpp\pm 2ndp$ of itself has the divisor $p$, it is necessary that the other part $cc+dd$, which is a sum of two squares, be likewise divisible by $p$. But since the
+roots $c$ and $d$ do not exceed half of $p$, the sum of the squares $cc+dd$ will not exceed the square $\frac{1}{4}pp$ taken twice; and therefore there can be exhibited a sum of two
+squares $cc+dd$ not greater than $\frac{1}{2}pp$, which yet is divisible by $p$. Q.\ E.\ D.
+
+\origpage{18}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~20.} If therefore there is no sum of two squares prime to each other divisible by the number $p$ which does not exceed $\frac{1}{2}pp$, there are no sums at all of two
+squares prime to each other which are divisible by this number $p$.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~21.} Thus since there is no sum of two squares prime to each other below $\frac{1}{2}.\,3^{2}$ or below $4\frac{1}{2}$ which is divisible by $3$, it hence plainly follows
+that no sum at all of two squares prime to each other is divisible by $3$. And in like manner for the number $7$, since there is no sum of two squares below
+$\frac{1}{2}7^{2}=24\frac{1}{2}$ divisible by $7$, it follows that not even among the greatest numbers are there sums of two squares prime to each other divisible by $7$.
+
+\subsection*{PROPOSITION IV.}
+
+\textbf{§.~22.} \emph{A sum of two squares prime to each other cannot be divided by any number which is not itself a sum of two squares.}
+
+\subsection*{DEMONSTRATION.}
+
+To demonstrate this let us suppose that a sum of two squares prime to each other $aa+bb$ is divisible by a number $p$ which is not a sum of two squares. There could then be exhibited
+another sum of two squares
+\origpage{19}
+prime to each other $cc+dd$ not greater than $\frac{1}{2}pp$, which would be divisible by $p$. Let then $cc+dd=pq$, and since $p$ is not a sum of two squares, either the number $q$
+itself will not be such a sum, or it will at least have a factor $r$ which will not be a sum of two squares. But since $pq<\frac{1}{2}pp$, there will be $q<\frac{1}{2}p$ and much more
+$r<\frac{1}{2}p$. Wherefore since $cc+dd$ is also divisible by $r<\frac{1}{2}p$; by \emph{the preceding prop.}\ there could be exhibited a sum of two squares $ee+ff$ divisible by the
+same number $r$, which would not exceed $\frac{1}{2}rr$, and much less $\frac{1}{8}pp$. And since $r$ is not a sum of two squares, by proceeding in like manner one would continually come
+down to smaller sums of two squares, which would be divisible by a number not a sum of two squares. Since then among the smallest numbers there is no sum of two squares prime to each
+other which would be divisible by a number which is not a sum of two squares, neither among the greatest numbers will there be such sums of two squares as are divisible by numbers which
+are not themselves sums of two squares. Q.\ E\ednote{The point after E is missing in the print; an apparent misprint for ``Q. E. D.''.} D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~23.} If therefore a sum of two squares prime to each other is not a prime number, all its prime factors also will be sums of two squares. As therefore a product of however many
+prime numbers, which are themselves sums of two squares, is likewise a sum of two squares, so now the converse of this proposition has been demonstrated, that a sum
+\origpage{20}
+of two squares (prime to each other) cannot arise by multiplication except from numbers which are themselves sums of two squares.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~24.} All numbers therefore which are sums of two squares prime to each other are either themselves contained in this series of prime numbers:
+\[ \begin{array}{l}
+2, 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, 113, \text{etc.}
+\end{array} \]
+or are composed by multiplication from two or more numbers of this series. But all these prime numbers except $2$ exceed a multiple of four by unity, or are contained in this form $4n+1$.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~25.} If therefore a sum of two squares $aa+bb$ is divisible by a number which is not a sum of two squares; it will hence be understood that those squares $aa$ and $bb$ are not
+prime to each other, nor consequently their roots $a$ and $b$.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~26.} But since, if $a=nc$ and $b=nd$, the sum of two squares $aa+bb=nn(cc+dd)$ can be divided by any number $n$ which is not a sum of two squares, because it is divisible not
+only by $n$, but also by $nn$, it is evident that, if a sum of two squares is divisible by any number which is not a sum of two squares, then it will also be divisible by the square of
+this number. Thus since $45=36+9$ is divisible by $3$, it is at the same time also divisible by $9$.
+
+\origpage{21}
+\subsection*{COROLL. 5.}
+
+\textbf{§.~27.} Since none of the numbers contained in this form $4n-1$ is a sum of two squares, it is also manifest that no sum of squares prime to each other can be divided by any prime
+number contained in the form $4n-1$, which prime numbers are:
+\[ \begin{array}{l}
+3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107\ \text{etc.}
+\end{array} \]
+
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~28.} Since all prime numbers which are sums of two squares, two excepted, constitute this series:
+\[ \begin{array}{c}
+5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, \\
+113, 137, 149, \text{etc.}
+\end{array} \]
+which not only are contained in this form $4n+1$, but in which also, however far it be continued, we shall find absolutely all prime numbers of this form $4n+1$ to occur: whence by
+induction one may conclude probably enough that there is no prime number of the form $4n+1$ which is not at the same time a sum of two squares. Meanwhile, however, since an induction,
+however ample, cannot take the place of a demonstration; this truth, that every prime number of the form $4n+1$ is at the same time a sum of two squares, although no one hesitates to
+acknowledge it, may yet not so far be numbered among the demonstrated truths of mathematics. \emph{Fermat} indeed professed that he had found its demonstration; but because he nowhere
+published it, we rightly indeed give credence to the assertion of this most profound Man, and this property of numbers
+\origpage{22}
+we believe; but this knowledge of ours rests on mere faith without science. But although I have laboured much in vain in digging out a demonstration, yet I have found another argument for
+establishing this truth, which, even if it does not attain the highest rigour, nevertheless, joined with the induction, seems to be equivalent to an almost rigorous demonstration.
+
+\subsection*{PROPOSITION V.}
+
+\textbf{§.~28.}\ednote{The number 28 is printed a second time, after the Scholion on p. 21; an apparent misprint in the numbering, which the print then continues with 29.}
+\emph{Every prime number which exceeds a multiple of four by unity is a sum of two squares.}
+
+\subsection*{ATTEMPT AT A DEMONSTRATION.}
+
+The prime numbers of which there is question here are contained in this form $4n+1$. If then the number $4n+1$ is prime, I have demonstrated that this form $a^{4n}-b^{4n}$ is always
+divisible by it, whatever numbers are substituted for $a$ and $b$, provided that neither separately is divisible by $4n+1$. But since $a^{4n}-b^{4n}=(a^{2n}-b^{2n})(a^{2n}+b^{2n})$, it is
+necessary that one of the two factors, namely either $a^{2n}-b^{2n}$, or $a^{2n}+b^{2n}$, be divisible by the prime number $4n+1$. But according as one or other numbers are assumed for $a$
+and $b$, in some cases the formula $a^{2n}-b^{2n}$, in others the formula $a^{2n}+b^{2n}$ will be divisible by $4n+1$: whence one may assume, although I am not yet able to prove this by a
+firm demonstration, that such numbers can always be assigned for $a$ and $b$ that the formula $a^{2n}-b^{2n}$ is not divisible by $4n+1$: in those cases, then, the other formula
+$a^{2n}+b^{2n}$ will necessarily be divisible by $4n+1$. Let $a^{n}=p$ and $b^{n}=q$, and there will be had
+\origpage{23}
+a sum of two squares $pp+qq$ divisible by $4n+1$, such that neither square $pp$ nor $qq$ separately has the divisor $4n+1$. And therefore even if perhaps $pp$ and $qq$ have a common divisor
+$mm$, so that $pp+qq=mm(rr+ss)$, because the common factor $mm$ does not have the divisor $4n+1$, it is necessary that the sum of two squares prime to each other $rr+ss$ have the divisor
+$4n+1$; Consequently, since a sum of two squares of this kind admits no other divisors than those which are themselves sums of two squares, it is necessary that the prime number $4n+1$ be a
+sum of two squares.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~29.} This demonstration therefore would be perfect, if only it could be demonstrated that there always exist such values to be substituted for $a$ and $b$, by which the formula
+$a^{2n}-b^{2n}$ does not become divisible by the prime number $4n+1$; for in the same cases the formula $a^{2n}+b^{2n}$ is necessarily divisible by $4n+1$.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~30.} But if anyone should try this matter by calculation, he will find not only always several, nay infinitely many cases of the formula $a^{2n}-b^{2n}$ in which it is not
+divisible by the prime number $4n+1$, but one may also put unity for $b$, so that this simpler formula $a^{2n}-1$ too is often not divisible by $4n+1$.
+
+\origpage{24}
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~31.} The cases or values of $a$ in which the formula $a^{2n}-1$ certainly becomes divisible by the prime number $4n+1$ can easily be assigned. For first, if $a=pp$, the formula
+$a^{2n}-1=p^{4n}-1$ is always divisible by $4n+1$, provided that $p$ is not $=4n+1$ or a multiple of it. Next if $a=pp\pm(4n+1)q$, the formula $a^{2n}-1$ also has the divisor $4n+1$, for
+$a^{2n}=(pp\pm(4n+1)q)^{2n}$ is resolved into a series of terms, of which the first is $p^{4n}$, while all the following are of their own accord divisible by $4n+1$. Whence it is clear that
+suitable values for $a$ are all the residues which remain if the square numbers $p^{2}$ are divided by $4n+1$. But these residues come out the same, whether for $a$ is put $r$, or $4n+1+r$,
+or $(4n+1)q+r$, whence all possible residues are obtained if for $p$ are successively set the numbers $1$, $2$, $3$, $4$, $5$, $\ldots.$ up to $4n$, but the value $4n$ put for $p$ gives the
+same residue as the value $1$, and in like manner the values $2$ and $4n-1$, likewise $3$ and $4n-2$, likewise $4$ and $4n-3$ etc.\ give the same residues. Whence since always two of the
+residues which come forth from the numbers $1$, $2$, $3$, $..$ up to $4n$, taken as roots of the squares, are equal, the number of different residues resulting will be only $2n$, and therefore
+there will be just as many numbers less than $4n+1$ which cannot be residues emerging from the division of square numbers by $4n+1$; and these numbers, substituted for $a$, will always render
+the formula $a^{2n}-1$ not divisible by $4n+1$. This indeed likewise cannot be demonstrated; but yet because in making trial, however many numbers are explored in this way, not even a single
+case will occur in which this rule
+\origpage{25}
+fails, one must acknowledge its truth. That these things may be seen more clearly, I shall subjoin some examples; let first $4n+1=5$, and the cases in which the formula $a^{2}-1$ will be
+divisible by $5$ will be had, if for $a$ are put the residues arising from the division of squares by $5$, which residues are $1$, $4$. But if for $a$ is put either $2$, or $3$, the formula
+$a^{2}-1$ will not be divisible by $5$; in these cases therefore the formula $a^{2}+1$ will have the divisor $5$. Next if $4n+1=13$, or $n=3$, the residues which remain from the division of
+square numbers by $13$ are $1$, $4$, $9$, $3$, $12$, $10$. whence if any of the remaining numbers, $2$, $5$, $6$, $7$, $8$, $11$, is substituted for $a$, not the formula $a^{6}-1$, but
+$a^{6}+1$ will be divisible by $13$. Further if $4n+1=17$, or $n=4$, because the residues of squares divided by $17$ are $1$, $4$, $9$, $16$, $8$, $2$, $15$, $13$, if for $a$ is set any of the
+remaining numbers $3$, $5$, $6$, $7$, $10$, $11$, $12$, $14$, not the formula $a^{8}-1$, but this one $a^{8}+1$ will be divisible by $17$. Since therefore this law is perpetually observed, this
+induction will have to be judged to put on almost the force of a demonstration; and hence the proposition seems so far confirmed that one may no longer call its truth into doubt. Meanwhile it
+would be the more worth while if someone could exhibit a rigorous demonstration of this proposition, the more certain we are of its truth: for there is no doubt that such a demonstration, so
+long sought in vain, would lead us by the hand to very many other notable properties of numbers. But although the truth of this proposition is placed beyond doubt, yet I shall diligently mark
+those consequences which rest upon it, and shall distinguish them from the others, which by rigid demonstrations
+\origpage{26}
+are fortified: from this proposition, then, not yet demonstrated, follow these corollaries, which I should wish to be marked by this name.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~32.} If therefore a number of the form $4n+1$ can in no way be resolved into two squares, this will be a certain sign that that number is not prime: for if that number $4n+1$ were
+prime, it could certainly be resolved into two squares. Thus since the numbers $21$, $33$, $57$, $69$, $77$, $93$ etc.\ which are contained in the form $4n+1$ are not sums of two squares, from
+this very thing it is clear that they are not prime.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~33.} In the series therefore of numbers which are sums of two squares are contained first all prime numbers of this form $4n+1$, next all
+products\ednote{Printed ``propucta'' instead of ``producta''; an apparent misprint.}
+of two or more prime numbers of this kind;
+then\ednote{Printed ``tam''; probably a misprint for ``tum''.}
+the products of each of these numbers by two and by any square numbers whatever.
+
+\subsection*{COROLL. 5.}
+
+\textbf{§.~34.} All numbers $n$ for which the formula $4n+1$ turns out a prime number are sums of two triangular numbers. For since $4n+1$ is a sum of two squares, its double $8n+2$ will be a sum
+of two odd squares: let then $8n+2=(2x+1)^{2}+(2y+1)^{2}$, and there will result $n=\frac{xx+x}{2}+\frac{yy+y}{2}$. Wherefore if $n$ is not a sum of two triangular numbers, the number $4n+1$ will
+certainly not be prime.
+
+\origpage{27}
+\subsection*{PROPOSITION VI.}
+
+\textbf{§.~35.} \emph{If a number of the form $4n+1$ can be resolved in only one way into two squares prime to each other, then it is certainly a prime number.}
+
+\subsection*{DEMONSTRATION.}
+
+For since this number is a sum of two squares prime to each other, if it is not prime, each of its factors will be a sum of two squares. Wherefore if this number were not prime, it could be
+resolved into at least two factors of this kind, so that $4n+1=(aa+bb)(cc+dd)$, and in this case a double resolution into two squares has place; namely:
+\[ \begin{array}{rl}
+\text{I.} & 4n+1=(ac+bd)^{2}+(ad-bc)^{2} \\
+\text{II.} & 4n+1=(ad+bc)^{2}+(ac-bd)^{2}
+\end{array} \]
+And these resolutions are always different, unless either $ac+bd=ad+bc$ or $ac+bd=ac-bd$. In the former case there would be $ac+bd-ad-bc=0$, or $(a-b)(c-d)=0$, and therefore either $a=b$ or $c=d$;
+and hence either $aa+bb$ or $cc+dd$ an even number, neither of which can be a divisor of $4n+1$, as being an odd number. In the latter case there would be either $b=0$ or $d=0$, and therefore $4n+1$
+either $=aa(cc+dd)$ or $=cc(aa+bb)$; whence these two squares would not be prime to each other, contrary to the hypothesis. These cases being noted, it follows that a composite number $4n+1$, if it
+is resoluble into two squares prime to each other, is resoluble into two squares in at the least two ways. Wherefore if only
+\origpage{28}
+in a single way the number $4n+1$ is a sum of two squares, it will certainly not be composite, and consequently will be prime. Q.\ E.\ D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~36.} If therefore, any number of the form $4n+1$ being proposed, it is found after examination that it can be resolved in only one way into two squares prime to each other, we shall thence
+safely gather that that number is prime; even if we have not tried its divisibility by prime numbers in the accustomed manner. Thus since the number $73$ is in only one way a sum of two squares, namely
+$64+9$, we know for certain that it is prime.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~37.} If therefore an expeditious method were had, by whose aid one could easily inquire whether, and in how many ways, a proposed number contained in the form $4n+1$ can be resolved into two
+squares, we shall thence be able to judge promptly whether it is prime; for if it is resoluble in only one way into two squares, and those squares are prime to each other, it will certainly have to be
+held for prime.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~38.} But it is manifest that, if the two squares into which some number is resolved are not prime to each other, that number is not prime. For if the proposed number is found to be
+$=nnaa+nnbb$, then it will have the divisors $n$ and $nn$: and the same is to be understood, if
+\origpage{29}
+the proposed number is itself a square, or $=aa+0$, for then it will have the divisor $a$.
+
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~39.} This rule for exploring prime numbers is restricted to odd numbers of the form $4n+1$, for even numbers can sometimes be resolved in only one way into two squares, although they are
+nevertheless not prime; thus $10$ is in only one way a sum of two squares, although it is not prime, the reason of which is that in the product $(aa+bb)(cc+dd)$, to which numbers of this kind are equal,
+there is either $a=b$ or $c=d$, in which case the double resolution, which seems to be indicated in general, comes back to one, as was remarked in the demonstration. Nor indeed is the rule given
+weakened by this exception, since of even numbers the judgment is of itself easy. But the odd numbers of the other form $4n-1$ are hence of their own accord excluded, since they are plainly not
+resoluble\ednote{Printed ``resolubilis'' instead of ``resolubiles''; an apparent misprint.}
+into two squares. For the rest, if the number $4n+1$ either is plainly not resoluble into two squares, or this resolution succeeds in several ways, for the former case we have already noted that that
+number is certainly not prime, although this rests on \emph{the preceding Prop.}, not rigidly enough demonstrated. But for the latter case the judgment will be given in the following proposition.
+
+\subsection*{PROPOSITION. VII.}
+
+\textbf{§.~40.} \emph{A number which can be resolved in two or more different ways into two squares is not prime, but composed of at the least two factors.}
+
+\origpage{30}
+\subsection*{DEMONSTRATION.}
+
+Let the proposed number be $N$, which is resoluble in two ways into two squares; namely $N=aa+bb=cc+dd$. Since these squares are not equal, for otherwise the number $N$ would of itself not be prime, let
+$a>b$ and $c>d$, and because these two resolutions are different, there will be neither $a=c$ nor $b=d$. Let then $a>c$; there will be $b<d$; whence let there be put $a=c+x$ and $d=b+y$. Wherefore on
+account of $aa+bb=cc+dd$ there will result: $2cx+xx=2by+yy$. Let each form be $=xyz$, because the one is divisible by $x$, the other by $y$; there will result
+$x=\frac{yz-x}{2}$;\ednote{Printed $x=\frac{yz-x}{2}$ instead of $c=\frac{yz-x}{2}$; an apparent misprint, since $2cx+xx=xyz$.}
+$b=\frac{xz-y}{2}$; $a=\frac{yz+x}{2}$; $d=\frac{xz+y}{2}$ and hence there will be $N=aa+bb=\frac{xxzz+yy+yyzz+xx}{4}$ or $N=\frac{(yy+xx)(1+zz)}{4}$. Unless therefore $xx+yy$ is divisible by $4$,
+$xx+yy$ will be a divisor of $N$; but if $xx+yy$ is divisible by $4$, or a number composite in any way whatever, some factor of it will certainly be a divisor of $N$. Since therefore $x=a-c$ and $y=d-b$,
+the proposed number $N=aa+bb=cc+dd$ will have as divisor either the number $(a-c)^{2}+(d-b)^{2}$ itself, or its half or fourth part, and because the numbers $a$, $b$ and $c$, $d$ may be permuted among
+themselves in any way, factors of $N$ will also be $(a-d)^{2}+(c-b)^{2}$, or also, because the roots $a$, $b$, $c$, $d$ may be taken negatively, $(a\pm c)^{2}+(d\pm b)^{2}$ or
+$(a\pm d)^{2}+(c\pm b)^{2}$, or the halves or other aliquot parts of these formulas. Wherefore since of a number resoluble in more than one way into two squares even the factors can be assigned, that
+number will certainly not be prime, but composite. Q.\ E.\ D.
+
+\origpage{31}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~41.} Since therefore the number $N=aa+bb=cc+dd$ is composite, it will be of this kind $N=(pp+qq)(rr+ss)$. But hence in turn a double resolution into two squares results, there will namely be:
+\[ \begin{array}{l}
+a=pr+qs \\
+b=ps-qr
+\end{array} \quad\text{and}\quad \begin{array}{l}
+c=ps+qr \\
+d=pr-qs.
+\end{array} \]
+And hence further is obtained $a-d=2qs$ and $c-b=2qr$, whence there results $\frac{r}{s}=\frac{c-b}{a-d}$. Wherefore if the fraction $\frac{c-b}{a-d}$ is reduced to least terms, so that
+$\frac{c-b}{a-d}=\frac{r}{s}$, from this fraction $\frac{r}{s}$ will arise a divisor of the number $N$, $=rr+ss$, unless it is even, for if it is even, its half must be taken.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~42.} In like manner, since the numbers $a$, $b$ and $c$, $d$ may be permuted among themselves and even be put negative, if one of these fractions $\frac{a\pm c}{b\pm d}$, or
+$\frac{a\pm d}{b\pm c}$ is reduced to least terms, so that it becomes $=\frac{r}{s}$, $rr+ss$ will always be a divisor of the proposed number $N$.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~43.} But although hence more than two divisors seem to be born, yet the different formulas so lead to the same divisor that no more than two are drawn out, if indeed the proposed number is
+resoluble into two squares in only two ways.
+Thus,\ednote{Printed ``Sit''; probably a misprint for ``Sic''.}
+if $N=85=9^{2}+2^{2}=7^{2}+6^{2}$; the formulas $\frac{9\pm 7}{6\pm 2}$; $\frac{9\pm 6}{7\pm 2}$ supply only these
+\origpage{32}
+four fractions in least terms, namely: $\frac{2}{1}$; $\frac{4}{1}$; $\frac{5}{3}$; $\frac{3}{1}$; of which the latter two for the formula $rr+ss$
+exhibit\ednote{Printed ``exhiberit''; probably a misprint for ``exhibent''.}
+only the double of the value which arises from the first: whence it will be clear that the factors are two, $2^{2}+1=5$ and $4^{2}+1=17$. Most briefly therefore are these factors found, if only the even
+and the odd roots of the squares are separately combined with one another, and the combination of even with odd is wholly omitted, because from it would arise fractions having numerator and denominator
+odd.
+
+\subsection*{PROBLEM.}
+
+\textbf{§.~44.} \emph{Any number of the form $4n+1$ being proposed, to explore whether it is prime or not?}
+
+\subsection*{SOLUTION.}
+
+By the operation to be explained hereafter let it be investigated whether the proposed number could be resolved into two squares or not? and, if it can, whether the resolution succeeds in more than one
+way? For if it plainly does not admit a resolution into two squares, this by §.~32 will be a certain sign that the proposed number is not prime, although this conclusion follows from \emph{Prop.\ V.}, not
+sufficiently demonstrated. In this case indeed nothing is established about its divisors; meanwhile, however, we certainly gather that it has prime divisors of the form $4m-1$, because if all its factors
+were of the form $4m+1$, it would certainly be resoluble into two squares. But if the proposed number is resoluble in only one way into two squares, then it will infallibly have to be held for prime. But if
+\origpage{33}
+the resolution succeeds in more than one way, then not only will it be established that it is not prime, but its divisors also can be assigned by §.~43. These things being weighed, I shall give the rule by
+whose aid the resolubility into two squares can be explored without difficulty.
+
+The proposed number will end either in $1$, or in $3$, or in $7$ or in $9$; the case in which it ends in $5$ I here omit, because the divisor $5$ is then manifest, and indicates that the number is not
+prime. Next let the square numbers, beginning from the greatest that are less than the proposed number, be successively subtracted from it, that it may be clear whether a square number ever remains, for as
+often as this happens, so often the resolution into two squares succeeds.
+
+But since square numbers can end in none of these figures $2$, $3$, $7$, $8$, the subtraction of those square numbers which give residues ending in these figures can be omitted. Hence it is only needful that
+from the proposed number those squares be subtracted which furnish residues ending in $0$, $1$, $4$, $5$, $6$, $9$; namely
+\[ \begin{array}{r|l|l}
+\text{If the proposed} & \text{the squares to be} & \text{and the roots of these} \\
+\text{number ends in} & \text{subtracted will} & \quad\text{squares will end in} \\
+& \text{end in} & \\
+1 & 0,\ 1,\ 5,\ 6, & 0,\ 1,\ 4,\ 5,\ 6,\ 9 \\
+3 & 4,\ 9 & 2,\ 3,\ 7,\ 8 \\
+7 & 1,\ 6 & 1,\ 4,\ 6,\ 9 \\
+9 & 0,\ 4,\ 5,\ 9 & 0,\ 2,\ 3,\ 5,\ 7,\ 8
+\end{array} \]
+For any proposed number therefore $4n+1=N$ let as many operations be separately instituted as there are suitable endings of the roots. Let then $pp$ be the greatest square
+\origpage{34}
+of this kind which must be subtracted from the proposed number $N$: and then let there be successively subtracted the squares $(p-10)^{2}$, $(p-20)^{2}$, $(p-30)^{2}$, $(p-40)^{2}$, etc. But the residues
+emerging hence can be expeditiously found by continued addition; In this way
+\[ \begin{array}{rlr}
+\text{Proposed number} & & N\qquad \\
+\text{from which subtract} & & \underline{\qquad pp\qquad} \\
+& & N-pp\quad \\
+\text{Add} & \ldots & \underline{\quad 20p-100} \\
+& & N-(p-10)^{2} \\
+\text{Add} & \ldots & \underline{\quad 20p-300} \\
+& & N-(p-20)^{2} \\
+\text{Add} & \ldots & \underline{\quad 20p-500} \\
+& & N-(p-30)^{2}
+\end{array} \]
+The numbers successively to be added are therefore: $20p-100$, $20p-300$, $20p-500$, $20p-700$, etc.\ which decrease in Arithmetical ratio by the difference $=200$. Let an operation of this kind be
+instituted for each of the numbers $p$ whose squares are next below the proposed number, and which end in any of the figures indicated above, and let it be continued no further than until one arrives at half
+of the proposed number $N$. For if the number $N$ is a sum of two squares, it is necessary that one of them certainly be less than half of
+it.\ednote{Printed ``psius'' instead of ``ipsius''; an apparent misprint. In the next lines too the first letters are disturbed: each stands at the head of the line above.}
+This being observed, in as many ways will the proposed number be resoluble into two squares as squares come forth by this operation. But that this operation is
+not\ednote{Printed ``nnon'' instead of ``non''; the extra n at the head of the line belongs to ``numeros'' in the next line.}
+very troublesome, and is far to be preferred to all other methods of exploring prime
+numbers\ednote{Printed ``eumeros'' instead of ``numeros''; the e at the head of the line belongs to ``exempla'' in the next line.},
+the following
+examples\ednote{Printed ``xempla'' instead of ``exempla''; its first letter stands at the head of the line above.}
+will declare.
+
+\origpage{35}
+\subsection*{EXAMPLE 1.}
+
+\textbf{§.~45.} \emph{To explore whether this number $82421$ is prime or not?}
+
+The operation will be instituted in the following six columns.
+\[ \begin{array}{rr|rr|rr|rr|rr|rr|}
+p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 \\
+286. & 81796 & 285. & 81225 & 284. & 80656 & 281. & 78961 & 280. & 78400 & 279. & 77841 \\ \hline
+\square & 625 & & 1196 & & 1765 & & 3460 & & 4021 & & 4580 \\
+& 5620 & & 5600 & & 5580 & & 5520 & & 5500 & & 5480 \\ \hline
+& 6245 & & 6796 & & 7345 & & 8980 & & 9521 & & 10060 \\
+& 5420 & & 5400 & & 5380 & & 5320 & & 5300 & & 5280 \\ \hline
+& 11665 & & 12196 & & 12725 & & 14300 & & 14821 & & 15340 \\
+& 5220 & & 5200 & & 5180 & & 5120 & & 5100 & & 5080 \\ \hline
+& 16885 & & 17396 & & 17905 & & 19420 & & 19921 & & 20420 \\
+& 5020 & & 5000 & & 4980 & & 4920 & & 4900 & & 4880 \\ \hline
+& 21905 & & 22396 & & 22885 & & 24340 & & 24821 & & 25300 \\
+& 4820 & & 4800 & & 4780 & & 4720 & & 4700 & & 4680 \\ \hline
+& 26725 & & 27196 & & 27665 & & 29060 & & 29521 & & 29980 \\
+& 4620 & & 4600 & & 4580 & & 4520 & & 4500 & & 4480 \\ \hline
+& 31345 & & 31796 & & 32245 & & 33580 & & 34021 & & 34460 \\
+& 4420 & & 4400 & & 4380 & & 4320 & & 4300 & & 4280 \\ \hline
+& 35765 & & 36196 & & 36625 & & 37900 & & 38321 & & 38740 \\
+& 4220 & & 4200 & & 4180 & & 4120 & & 4100 & & 4080 \\ \hline
+& 39985 & & 40396 & & 40805 & & 42020 & & 42421 & & 42820
+\end{array} \]
+Since therefore here a single square $625$ occurs, and therefore the proposed number $82421$ is resoluble in only one way into two squares, namely $=25^{2}+286^{2}$, it will be prime.
+
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~46.} In this computation the four columns in which the residual numbers end either in $5$ or in $0$ can be notably contracted, by omitting all those which do not end either in $25$ or in $00$.
+Wherefore in the columns in which the residues end either in $5$ or in $0$, let there first be subtracted
+\origpage{36}
+the nearest square which furnishes a residue ending either in $25$ or in $00$, and let this square be called $pp$, so that the residue is $=N-pp$: then the squares whence arise residues ending in like manner
+will be $(p-50)^{2}$, $(p-100)^{2}$, $(p-150)^{2}$ etc.\ and therefore these residues will be obtained if to $N-pp$ are continually added these numbers $100p-2500$;
+$100p-17500$;\ednote{Printed $100p-17500$ instead of $100p-7500$; an apparent misprint, since the numbers decrease by $5000$.}
+$100p-125000$\ednote{Printed $100p-125000$ instead of $100p-12500$; an apparent misprint, since the numbers decrease by $5000$.}
+which decrease arithmetically by the constant difference $5000$; whence these columns will soon be brought to an end, since it is not needful to continue them beyond half of the proposed number. This
+abridgment therefore will have place in numbers ending either in $1$ or in $9$, which for that reason, although they require six columns, while for the rest four suffice, will be more easily dispatched.
+
+\subsection*{EXAMPLE 2.}
+
+\textbf{§.~47.} \emph{To explore whether this number $100981$ is prime or
+not?}\ednote{Printed ``nec?'' instead of ``nec ne?'', as in the other examples; an apparent misprint.}
+\[ \begin{array}{rr|rr|rr|rr|}
+p & 100981 & p & 100981 & p & 100981 & p & 100981 \\
+316. & \underline{99856} & 315. & \underline{99225} & 309. & \underline{95481} & 310. & \underline{96100} \\
+& 1125 & & 1756 & & 5500 & & 4881 \\
+& \underline{29100} & & \underline{6200} & & \underline{28400} & & \underline{6100} \\
+& 30225 & & 7956 & & 33900 & & 10981 \\
+& \underline{24100} & & \underline{6000} & & \underline{23400} & & \underline{5900} \\
+& *\ \underline{54325} & & 13956 & & *\ \underline{\underline{57300}} & & 16881 \\
+p & 100981 & & \underline{5800} & & 100981 & & \underline{5700} \\
+284 & \underline{80656} & & 19756 & 291.. & \underline{84681} & & 22581 \\
+& 20326 & & \underline{5600} & & 16300 & & \underline{5500} \\
+& \underline{25900} & & 25356 & & \underline{26600} & & 28081 \\
+215^{2}= & 46225 & & \underline{5400} & & 42900 & & \underline{5300} \\
+& & & 30756 & & \underline{21600} & & 33381 \\
+& & & \underline{5200} & & *\ 64500 & & \underline{5100} \\
+& & & 35956 & & & & 38481 \\
+& & & \underline{5000} & & & & \underline{4900} \\
+& & & 40956 & & & & 43381 \\
+& & & \underline{4800} & & & & \underline{4700} \\
+& & & 45756 & & & & 48081 \\
+& & & \underline{4600} & & & & \\
+& & & 50356 & & & &
+\end{array} \]
+\ednote{In the first column, below $80656$, printed $20326$ instead of $20325$; an apparent misprint, since $100981-80656=20325$ and $20325+25900=46225$.}
+\origpage{37}
+Since therefore a single square occurs, $46225=215^{2}$, whence there results $100981=215^{2}+234^{2}$, this number will be prime.
+
+\subsection*{EXAMPLE 3.}
+
+\textbf{§.~48.} \emph{To explore whether this number $1000009$ is prime or not?}
+\[ \begin{array}{r|rr|rr|rr|rr|r|}
+ & p & 1000009 & p & 1000009 & p & 1000009 & & 1000009 &  \\
+ & 1000 & \underline{1000000} & 978.. & \underline{956484} & 997.. & \underline{994009} & 995. & \underline{990025} &  \\
+ & 3^{2}= & 9 & & 43525 & & 6000 & & 9984 &  \\
+ & & \underline{19900} & & \underline{95300} & & \underline{97200} & & \underline{19800} &  \\
+ & & 19909 & & 138825 & & 103200 & & 29784 &  \\
+ & & \underline{19700} & & \underline{90300} & & \underline{92200} & & \underline{19600} &  \\
+ & & 39609 & & 229125 & & 195400 & & 49384 &  \\
+ & & \underline{19500} & & \underline{85300} & & \underline{87200} & & \underline{19400} &  \\
+ & & 59109 & & 314425 & & 282600 & & 69784 &  \\
+ & & \underline{19300} & & \underline{80300} & & \underline{82200} & & \underline{19200} &  \\
+ & & 78409 & & 394725 & & 364800 & & 88984 &  \\
+ & & \underline{19100} & & \underline{75300} & & \underline{77200} & & \underline{19000} &  \\
+ & & 97509 & & \underline{\underline{470025}} & & \underline{\underline{442000}} & & 107984 &  \\
+ & & \underline{18900} & p & 1000009 & & 1000009 & & \underline{18800} &  \\
+ & & 116409 & 972 & \underline{944784} & 953.. & \underline{908209} & & 126784 &  \\
+ & & \underline{18700} & 235^{2}= & 55225 & & 91800 & & \underline{18600} &  \\
+ & & 135109 & & \underline{94700} & & \underline{92800} & & 145384 &  \\
+ & & \underline{18500} & & 149925 & & 184600 & & \underline{18400} &  \\
+ & & 153609 & & \underline{89700} & & \underline{87800} & & 163784 &  \\
+ & & \underline{13300} & & 239625 & & 272400 & & \underline{18200} &  \\
+ & & 171909 & & \underline{84700} & & \underline{82800} & & 181984 &  \\
+* & & \underline{18100} & & 324325 & & 355200 & & \underline{18000} &  \\
+360009 & & 190009 & & \underline{79700} & & \underline{77800} & & 199984 &  \\
+\underline{15900} & & \underline{17900} & & 404025 & & \underline{433000} & & \underline{17800} &  \\
+375909 & & 207909 & & \underline{74700} & & & & 217784 & * \\
+\underline{15700} & & \underline{17700} & & 478725 & & & & \underline{17600} & 368984 \\
+391609 & & 225609 & & & & & & 235384 & \underline{15800} \\
+\underline{15500} & & \underline{17500} & & & & & & \underline{17400} & 384784 \\
+407109 & & 243109 & & & & & & 252784 & \underline{15600} \\
+\underline{15300} & & \underline{17300} & & & & & & \underline{17200} & 400384 \\
+422409 & & 260409 & & & & & & 269984 & \underline{15400} \\
+\underline{15100} & & \underline{17100} & & & & & & \underline{17000} & 415784 \\
+437509 & & 277509 & & & & & & 286984 & \underline{15200} \\
+\underline{14900} & & \underline{16900} & & & & & & \underline{16800} & 430984 \\
+452409 & & 294409 & & & & & & 303784 & \underline{15000} \\
+\underline{14700} & & \underline{16700} & & & & & & \underline{16600} & 445984 \\
+467109 & & 311109 & & & & & & 320384 & \underline{14800} \\
+\underline{14500} & & \underline{16500} & & & & & & \underline{16400} & 460784 \\
+481609 & & 327609 & & & & & & 336784 & \underline{14600} \\
+\underline{14300} & & \underline{16300} & & & & & & \underline{16200} & 475384 \\
+495909 & & 343909 & & & & & & 352984 & \underline{14400} \\
+ & & \underline{16100} & & & & & & \underline{16000} & 489784 \\
+ & & * & & & & & & * & 
+\end{array} \]
+\ednote{The outermost columns on the left and right continue, from the asterisk on, the columns that begin with $1000000$ and $990025$ respectively. In the column for $995$ the sum after $19400$ is printed $69784$ instead of $68784$ ($49384+19400=68784$), and the error of $1000$ is carried through all the later sums of that column and of its continuation. In the column that begins with $1000000$, $13300$ is printed between $153609$ and $171909$ instead of $18300$; an apparent misprint, since $153609+18300=171909$.}
+\origpage{38}
+This number $1000009$ is therefore resoluble in two ways into two squares, namely $=1000^{2}+3^{2}=235^{2}+972^{2}$, whence it will not be prime: but its factors will be found from this formula
+$\frac{1000\pm 972}{235\pm 3}$ reduced to least terms, whence arises:
+\[ \begin{aligned}
+\frac{1000+972}{235+3} &= \frac{1972}{238}\overset{\overset{2}{\smile}}{\Big|}\frac{986}{119}\overset{\overset{17}{\smile}}{\Big|}\frac{58}{7}\ \text{ therefore the factor }=3413 \\
+\frac{1000+972}{235-3} &= \frac{1972}{232}\overset{\overset{4}{\smile}}{\Big|}\frac{493}{58}\overset{\overset{29}{\smile}}{\Big|}\frac{17}{2}\ \text{ therefore the factor }=293
+\end{aligned} \]
+which factors will be more easily found from the formula $\frac{1000-972}{235\pm 3}$ $\frac{28}{238}=\frac{14}{119}=\frac{2}{17}$ and $\frac{28}{232}=\frac{7}{58}$. We know therefore that
+$1000009=293.\,3413$, which factors would have been found so easily by no other method.
+
+\subsection*{EXAMPLE 4.}
+
+\textbf{§.~49.} \emph{To explore whether this number $233033$ is prime or not?}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 233033 & & 233033 & & 233033 & & 233033 \\
+482^{2}= & 232324 & 477^{2}= & 227529 & 473^{2}= & 223729 & 478^{2}= & 228484 \\ \hline
+& 709 & & 5504 & & 9304 & & 4549 \\
+& 9540 & & 9440 & & 9360 & & 9460 \\ \hline
+& 10249 & & 14944 & & 18664 & & 14009 \\
+& 9340 & & 9240 & & 9160 & & 9260 \\ \hline
+& 19589 & & 24184 & & 27824 & & 23269 \\
+& 9140 & & 9040 & & 8960 & & 9060 \\ \hline
+& 28729 & & 33224 & & 36784 & & 32329 \\
+& 8940 & & 8840 & & 8760 & & 8860 \\ \hline
+& 37669 & & 42064 & & 45544 & & 41189 \\
+& 8740 & & 8640 & & 8560 & & 8660 \\ \hline
+& 46409 & & 50704 & & 54104 & & 49849 \\
+& 8540 & & 8440 & & 8360 & & 8460 \\ \hline
+& 54949 & & 59144 & & 62464 & & 58309 \\
+& 8340 & & 8240 & & 8160 & & 8260 \\ \hline
+& 63289 & & 67384 & & 70624 & & 66569 \\
+& 8140 & & 8040 & & 7960 & & 8060 \\ \hline
+& 71429 & & 75424 & & 78584 & & 74629 \\
+& 7940 & & 7840 & & 7760 & & 7860 \\ \hline
+& 79369 & & 83264 & & 86344 & & 82489 \\
+& 7740 & & 7640 & & 7560 & & 7660 \\ \hline
+& 87109 & & 90904 & & 93904 & & 90149 \\
+& 7540 & & 7440 & & 7360 & & 7460 \\ \hline
+& 94649 & & 98344 & & 101264 & & 97609 \\
+& 7340 & & 7240 & & 7160 & & 7260 \\ \hline
+& 101989 & & 105584 & & 108424 & & 104869 \\
+& 7140 & & 7040 & & 6960 & & 7060 \\ \hline
+& 109129 & & 112624 & & 115384 & & 111929 \\
+& 6940 & & 6840 & & 6760 & & 6860 \\ \hline
+& 116069 & & *\ 119464 & & *\ 122144 & & *\ 118789
+\end{array} \]
+\origpage{39}
+Since therefore this number, although it is of the form $4n+1$, is not a sum of two squares, by virtue of \emph{Prop.\ V.}\ we gather that it is not a prime number. Its factors indeed one may not hence
+assign, yet we conclude that it has at least two factors of the form $4m-1$: which, the investigation being instituted, will be found to be $467.\,499$.
+
+\subsection*{EXAMPLE 5.}
+
+\textbf{§.~50.} \emph{To explore whether this number $262657$ is prime or not?}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 262657 & & 262657 & & 262657 & & 262657 \\
+511^{2}= & 261121 & 509^{2}= & 259081 & 506^{2}= & 256036 & 504^{2}= & 254016 \\ \hline
+& 1536 & & 3576 & & 6621 & & 8641 \\
+& 10120 & & 10080 & & 10020 & & 9980 \\ \hline
+& 11656 & & 13656 & 129^{2}= & 16641 & & 18621 \\
+& 9920 & & 9880 & & 9820 & & 9780 \\ \hline
+& 21576 & & 23536 & & 26461 & & 28401 \\
+& 9720 & & 9680 & & 9620 & & 9580 \\ \hline
+& 31296 & & 33216 & & 36081 & & 37981 \\
+& 9520 & & 9480 & & 9420 & & 9380 \\ \hline
+& 40816 & & 42696 & & 45501 & & 47361 \\
+& 9320 & & 9280 & & 9220 & & 9180 \\ \hline
+& 50136 & & 51976 & & 54721 & & 56541 \\
+& 9120 & & 9080 & & 9020 & & 8980 \\ \hline
+& 59256 & & 61056 & & 63741 & & 65521 \\
+& 8920 & & 8880 & & 8820 & & 8780 \\ \hline
+& 68176 & & 69936 & & 72561 & & 74301 \\
+& 8720 & & 8680 & & 8620 & & 8580 \\ \hline
+& 76896 & & 78616 & & 81181 & & 82881 \\
+& 8520 & & 8480 & & 8420 & & 8380 \\ \hline
+& 85416 & & 87096 & & 89601 & & 91261 \\
+& 8320 & & 8280 & & 8220 & & 8180 \\ \hline
+& 93736 & & 95376 & & 97821 & & 99441 \\
+& 8120 & & 8080 & & 8020 & & 7980 \\ \hline
+& 101856 & & 103456 & & 105841 & & 107421 \\
+& 7920 & & 7880 & & 7820 & & 7780 \\ \hline
+& 109776 & & 111336 & & 113661 & & 115201 \\
+& 7720 & & 7680 & & 7620 & & 7580 \\ \hline
+& 117496 & & 119016 & & 121281 & & 122781 \\
+& 7520 & & 7480 & & 7420 & & 7380 \\ \hline
+& 125016 & & 126496 & & 128701 & & 130161 \\
+& 7320 & & 7280 & & 7220 & & 7180 \\ \hline
+& *\ 132336 & & *\ 133776 & & *\ 135921 & & *\ 137341
+\end{array} \]
+Since therefore here a single square occurs $16641=129^{2}$, so that in only one way $262657=129^{2}+496^{2}$, and these
+\origpage{40}
+numbers $129$ and $496$ are prime to each other, it is certain that the number $262657$ is prime.
+
+\subsection*{EXAMPLE 6.}
+
+\textbf{§.~51.} \emph{To explore whether this number $32129$ is prime or not?}
+\[ \begin{array}{rr|rr|rr|rr}
+& 32129 & & 32129 & & 32129 & & 32129 \\
+152^{2}= & 23104 & 177^{2}= & 31329 & 175^{2}= & 30625 & 170^{2}= & 28900 \\ \hline
+95^{2}= & 9025 & & 800 & & 1504 & & 3229 \\
+& 12700 & & 15200 & & 3400 & & 3300 \\ \hline
+*\ & 21725 & & 16000 & & 4904 & & 6529 \\
+\underline{\hphantom{152^{2}=}} & \underline{\hphantom{23104}} & \underline{\hphantom{177^{2}=}} & \underline{\hphantom{31329}} & & 3200 & & 3100 \\ \hline
+& 32129 & & 32129 & & 8104 & & 9629 \\
+148^{2}= & 21904 & 173^{2}= & 29929 & & 3000 & & 2900 \\ \hline
+& 10225 & & 2200 & & 11104 & & 12529 \\
+& 12300 & & 14800 & & 2800 & & 2700 \\ \hline
+*\ & 22525 & *\ & 17000 & & 13904 & & 15229 \\
+& & & & & \underline{2600} & & \underline{2500} \\
+& & & & *\ & 16504 & *\ & 17729
+\end{array} \]
+This number therefore is also resoluble in only one way into two squares $=95^{2}+152^{2}$, but because these numbers $95$ and $152$ are not prime to each other, but have the common divisor $19$, the proposed
+number will not be prime, but has the factor $19^{2}=361$, and there is $32129=19^{2}.\,89$.
+
+\subsection*{SCHOLIUM.}
+
+\textbf{§.~52.} Although this method of exploring whether numbers are prime or not extends only to numbers contained in this form $4n+1$, yet it can often bring great help in judging of numbers. But how far it
+surpasses other rules for accomplishing this same thing, anyone who wishes to make trial of it will easily experience. For whoever should wish to examine by the usual way a number not less than a million must
+try its division by all prime numbers up to a thousand, a work which he will not complete within several hours: whereas by the aid of this rule he will have need of scarcely half an hour.
+
+\end{document}

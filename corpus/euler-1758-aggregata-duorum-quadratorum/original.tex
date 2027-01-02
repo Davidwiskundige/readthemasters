@@ -1,0 +1,1012 @@
+% Faithful transcription — original Latin. Leonhard Euler, "De numeris qui sunt aggregata duorum
+% quadratorum" (E228), Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, tomus IV
+% (for 1752/3), St Petersburg 1758, pp. 3–40, §§ 1–52.
+% Scan: Internet Archive novicommentar417521753imp. \origpage uses the journal's printed page numbers.
+% The 18th-century orthography is kept (u/v as printed, aa for squares); long s is set as s.
+% Decisions that hold for the whole work are recorded in notation.md. The volume numbers two
+% paragraphs 28; the second is kept and flagged.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{3}
+\section*{DE NVMERIS QVI SVNT AGGREGATA DVORVM QVADRATORVM.}
+
+AVCT.\ L.\ EVLERO.
+
+\textbf{§.~1.} Naturam numerorum pluribus modis scrutari solent Arithmetici, dum eorum originem vel
+per additionem vel per multiplicationem repraesentant. Prioris generis sine dubio simplicissima est
+compositio ex vnitatibus, qua omnes numeri integri per aggregationem vnitatum oriri concipiuntur.
+Tum numeri quoque ita considerari possunt, prouti ex additione duorum pluriumue aliorum numerorum
+integrorum nascuntur, quo pertinet problema de partitione numerorum, cuius solutionem aliquot abhinc
+annis exposui, in quo quaeritur, quot variis modis quilibet numerus propositus per additionem duorum
+pluriumue numerorum minorum resultare possit. Hic autem constitui eam numerorum compositionem
+perpendere, qua per additionem duorum quadratorum prodeunt; et cum hoc modo non omnes numeri
+oriantur, quoniam ingens est eorum multitudo, qui per additionem duorum quadratorum produci
+nequeunt, in eorum naturam et proprietates, qui sunt summae duorum quadratorum, hic inquiram. Quarum
+proprietatum etiamsi pleraeque
+\origpage{4}
+iam sint cognitae, et quasi per inductionem erutae, tamen firmis demonstrationibus maximam partem
+destituuntur: quarum veritati cum haud contemnenda pars Analyseos Diophanteae innitatur, in hac
+dissertatione plurium huiusmodi propositionum, quae adhuc sine demonstrationibus sunt admissae,
+demonstrationes adornabo, simul vero etiam eas commemorabo, quas mihi quidem etiamnunc demonstrare
+non licuit, etiamsi de earum veritate nullo modo dubitare queamus.
+
+\textbf{§.~2.} Primum igitur cum numeri quadrati sint: $0$, $1$, $4$, $9$, $16$, $25$, $36$, $49$,
+$64$, $81$, $100$, $121$, $144$, $169$, $196$, etc.\ istos numeros qui ex combinatione binorum
+quadratorum oriuntur, inspexisse iuuabit, quos propterea vsque ad $200$ hic apponam:
+\[ \begin{array}{l}
+0, 1, 2, 4, 5, 8, 9, 10, 13, 16, 17, 18, 20, 25, 26, 29, \\
+32, 34, 36, 37, 40, 41, 45, 49, 50, 52, 53, 58, 61, 64, \\
+65, 68, 72, 73, 74, 80, 81, 82, 85, 89, 90, 97, 98, 100, \\
+101, 104, 106, 109, 113, 116, 117, 121, 122, 125, \\
+128, 130, 136, 137, 144, 145, 146, 148, 149, 153, \\
+157, 160, 162, 164, 169, 170, 173, 178, 180, 181, 185, \\
+193, 194, 169, 197, 200\ \text{etc.}
+\end{array} \]
+\ednote{In the last row, between $194$ and $197$, printed $169$ instead of $196$; an apparent misprint (transposed figures), since $169$ already stands in the row above and $196=14^{2}+0$ is otherwise missing.}
+Hi nempe omnes sunt numeri vsque ad $200$, qui ex additione duorum quadratorum proueniunt: hosque
+numeros cum omnibus in infinitum sequentibus vocabo summas duorum quadratorum, quos idcirco in hac
+formula generali $xx+yy$ comprehendi manifestum est, dum pro $x$ et $y$ successiue omnes numeri
+integri $0$, $1$, $2$, $3$, $4$, $5$, $6$ etc.\ substituuntur. Qui igitur numeri in his non
+reperiuntur, ii non sunt summae duorum quadratorum, qui ergo
+\origpage{5}
+sunt vsque ad $200$:
+\[ \begin{array}{l}
+3, 6, 7, 11, 12, 14, 15, 19, 21, 22, 23, 24, 27, 28, 30, \\
+31, 33, 35, 38, 39, 42, 43, 44, 46, 47, 48, 51, 54, 55, \\
+56, 57, 59, 60, 62, 63, 66, 67, 69, 70, 71, 75, 76, 77, \\
+78, 79, 83, 84, 86, 87, 88, 91, 92, 93, 94, 95, 96, 99, \\
+102, 103, 105, 107, 108, 110, 111, 112, 114, 115, \\
+118, 119, 120, 123, 124, 126, 127, 129, 131, 132, 133, \\
+134, 135, 138, 139, 140, 141, 142, 143, 147, 150, \\
+151, 152, 154, 155, 156, 158, 159, 161, 163, 165, \\
+166, 167, 168, 171, 172, 174, 175, 176, 177, 179, \\
+182, 183, 184, 186, 187, 188, 189, 190, 191, 192, \\
+195, 198, 199, \text{etc.}
+\end{array} \]
+Vnde patet saltem vsque ad $200$ multitudinem numerorum qui non sunt summae duorum quadratorum,
+maiorem esse quam eorum qui sunt summae duorum quadratorum. Ceterum inspicienti statim patebit
+neutram istorum numerorum seriem certa et assignabili lege contineri; atque ob hoc ipsum difficilius
+erit vtriusque indolem inuestigare.
+
+\textbf{§.~3.} Cum omnis numerus quadratus sit vel par, hocque casu per $4$ diuisibilis et in hac
+forma $4a$ contentus, vel impar, hocque casu in hac forma $8b+1$ contineatur: omnis numerus ex
+duobus quadratis compositus erit vel $1^{\text{mo}}$. summa duorum quadratorum parium, et ad hanc
+formam $4a+4b$ pertinebit; eritque ergo per $4$ diuisibilis.
+
+Vel $2^{\text{do}}$. Summa duorum quadratorum alterius paris alterius imparis, et propterea in
+huiusmodi forma
+\origpage{6}
+$4a+8b+1$ seu in hac $4a+1$ continebitur: vnitate ergo excedet multiplum quaternarii.
+
+Vel $3^{\text{tio}}$. Summa duorum quadratorum imparium, eritque idcirco huius formae $8a+1+8b+1$
+seu in hac $8a+2$ continebitur. Erit scilicet numerus impariter par et binario excedet multiplum
+octonarii.
+
+Quia ergo omnes numeri impares vel vnitate excedunt multiplum quaternarii seu huius sunt formae
+$4n+1$ vel vnitate deficiunt a multiplo quaternarii seu huius sunt formae $4n-1$; patet nullos
+numeros impares huius posterioris formae $4n-1$ esse summas duorum quadratorum, seu ex serie
+numerorum qui sunt summae duorum quadratorum, excluduntur omnes numeri in hac forma contenti $4n-1$.
+
+Deinde quia omnes numeri impariter pares vel binario superant multiplum octonarii, vt sint $8n+2$,
+vel binario deficiunt a multiplo octonarii vt sint $8n-2$, patet nullos numeros huius posterioris
+formae esse summas duorum quadratorum, sicque ex serie numerorum qui sunt summae duorum quadratorum
+excluduntur numeri huius formae $8n-2$.
+
+Interim tamen probe obseruandum est neque omnes numeros in hac forma $4n+1$, neque in hac $8n+2$
+contentos esse summas duorum quadratorum. Illius enim formae excluduntur numeri: $21$, $33$, $57$,
+$69$, $77$, $93$, $105$, $129$, etc.\ huius vero isti: $42$, $66$, $114$, $138$, $154$, etc.\ quorum
+ratio deinceps inuestigabitur.
+
+\origpage{7}
+\textbf{§.~4.} Interim tamen numeri, qui sunt summae duorum quadratorum ita nexu quodam inter se
+coniunguntur, vt ex vno huius indolis numero infiniti alii eiusdem naturae assignari queant. Quod
+quo facilius perspiciatur, sequentia lemmata, quae quidem vulgo satis sunt nota, adiungam.
+
+I. Si numerus $p$ sit summa duorum quadratorum, erunt quoque numeri $4p$, $9p$, $16p$ et generatim
+$nnp$ summae duorum quadratorum.
+
+Cum enim sit $p=aa+bb$, erit $4p=4aa+4bb$; $9p=9aa+9bb$: $16p=16aa+16bb$ et $nnp=nnaa+nnbb$, quae
+formulae sunt pariter summae duorum quadratorum.
+
+II. Si numerus $p$ sit summa duorum quadratorum, erit quoque $2p$, et generatim $2nnp$ summa duorum
+quadratorum.
+
+Sit enim $p=aa+bb$ erit $2p=2aa+2bb$. Sed est $2aa+2bb=(a+b)^{2}+(a-b)^{2}$, vnde erit
+$2p=(a+b)^{2}+(a-b)^{2}$, ac propterea summa duorum quadratorum. Hinc vero porro erit
+$2nnp=nn(a+b)^{2}+nn(a-b)^{2}$.
+
+III. Si numerus par $2p$ fuerit summa duorum quadratorum, erit etiam eius semissis $p$ summa duorum
+quadratorum.
+
+Sit enim $2p=aa+bb$, erit numerorum $a$ et $b$ vterque vel par, vel impar: vnde vtroque casu erit
+tam $\frac{a+b}{2}$ quam $\frac{a-b}{2}$ numerus integer. Est vero
+$aa+bb=2\left(\frac{a+b}{2}\right)^{2}+2\left(\frac{a-b}{2}\right)^{2}$,
+\origpage{8}
+quo valore substituto fit $p=\left(\frac{a+b}{2}\right)^{2}+\left(\frac{a-b}{2}\right)^{2}$.
+
+Hinc ergo omnes numeri pares, qui sunt summae duorum quadratorum, per continuam bisectionem tandem
+reuocantur ad numeros impares eiusdem indolis. Quare vicissim si soli numeri impares, qui sunt summae
+duorum quadratorum cognoscantur, ex iis omnes quoque pares per continuam duplicationem deriuabuntur.
+
+\textbf{§.~5.} Deinde notatu dignum est sequens theorema, quo natura numerorum, qui sunt summae
+duorum quadratorum non mediocriter illustratur.
+
+THEOR. \emph{Si $p$ et $q$ sint duo numeri, quorum vterque est summa duorum quadratorum, erit etiam
+eorum productum $pq$ summa duorum quadratorum.}
+
+DEM. Sit $p=aa+bb$ et $q=cc+dd$ erit $pq=(aa+bb)(cc+dd)=aacc+aadd+bbcc+bbdd$: quae expressio hoc modo
+repraesentari potest vt sit:
+\[ pq=aacc+2abcd+bbdd+aadd-2abcd+bbcc, \]
+ideoque $pq=(ac+bd)^{2}+(ad-bc)^{2}$: vnde productum $pq$ erit summa duorum quadratorum. Q.\ E.\ D.
+
+Ex hac propositione sequitur, quomodocunque plures numeri, qui singuli sint summae duorum quadratorum
+inuicem multiplicentur, producta semper esse summas duorum quadratorum. Atque ex forma generali
+tradita patet, productum ex duobus huiusmodi numeris duplici modo
+\origpage{9}
+in duo quadrata resolui posse: si enim sit $p=aa+bb$, et $q=cc+dd$, erit tam
+$pq=(ac+bd)^{2}+(ad-bc)^{2}$, quam $pq=(ac-bd)^{2}+(ad+bc)^{2}$, quae formulae erunt diuersae, nisi
+sit, vel $a=b$, vel $c=d$. Sic cum sit $5=1+4$, et $13=4+9$, productum $5.\,13=65$ duplici modo erit
+summa duorum quadratorum, scilicet erit $65=(1.\,3+2.\,2)^{2}+(2.\,3-1.\,2)^{2}=49+16$, et
+$65=(2.\,2-1.\,3)^{2}+(2.\,3+1.\,2)^{2}=1+64$, Atque si productum habeatur ex pluribus numeris, qui
+singuli sint summae duorum quadratorum, id pluribus modis in duo quadrata resolui poterit. Vti si
+proponatur numerus $1105=5.\,13.\,17$, eius resolutiones in duo quadrata erunt hae:
+$1105=33^{2}+4^{2}=32^{2}+9^{2}=31^{2}+12^{2}=24^{2}+23^{2}$. Quatuor scilicet hic resolutiones locum
+habent.
+
+\textbf{§.~6.} Quanquam autem ita euictum est, si factores $p$ et $q$ sint summae duorum quadratorum,
+etiam fore productum $pq$ summam duorum quadratorum; tamen huius propositionis conuersa hinc non
+sequitur, vt, si productum sit duorum quadratorum summa, etiam eius factores sint numeri eiusdem
+naturae, neque enim hanc conclusionem regulae Logicae, neque ipsa rei natura probarent. Nam numerus
+$45=36+9$ est summa duorum quadratorum, interim tamen horum factorum eius $3.\,15$ neuter est summa
+duorum quadratorum. Magis autem firma videatur haec conclusio: si productum $pq$, et alteruter eius
+factor $p$ fuerint duorum quadratorum summae, alterum quoque factorem $q$ fore summam duorum
+quadratorum. Tametsi autem haec conclusio forte sit vera, regulis tamen ratiocinandi non confirmatur,
+neque enim
+\origpage{10}
+cum demonstratum sit, si producti $pq$, bini factores $p$ et $q$, sint duorum quadratorum summae,
+ipsum $pq$ fore summam duorum quadratorum, hinc legitima consequentia inferri potest; si et productum
+$pq$, et alter factor $p$, sint summae duorum quadratorum, etiam alterum factorem $q$ fore summam
+duorum quadratorum. Huiusmodi enim consequentiam non esse legitimam, vel hoc exemplum euidenter
+euincet: certum est si bini factores $p$ et $q$ sint numeri pares, etiam productum $pq$ fore numerum
+parem, si quis autem hinc concludere velit, si productum $pq$ et alter factor $p$ sint numeri pares,
+etiam alterum factorem $q$ fore parem, is vehementer falleretur.
+
+\textbf{§.~7.} Quare si verum sit, vt, cum productum $pq$ et alter eius factor $p$ fuerint summae
+duorum quadratorum, alter quoque factor $q$ sit summa duorum quadratorum; haec propositio non ex ante
+demonstrata potest inferri, sed peculiari demonstratione muniri debet. Haec autem demonstratio non
+tam plana est, quam praecedens, et non nisi per plures ambages concinnari potest, ac demonstratio
+quidem, quam inueni, ita comparata videtur, vt non mediocrem vim ratiocinii requirat. Hanc ob rem
+propositiones, ex quibus tandem non solum haec veritas conficitur, sed etiam aliae insignes
+proprietates huiusmodi numerorum, qui sunt summae duorum quadratorum, cognoscuntur, cum suis
+demonstrationibus hic ordine proponam, operamque dabo, vt nihil quicquam in rigore demonstrandi
+desiderari queat. Iis autem, quae hactenus de his numeris praemisi, vti sunt triuia et in vulgus nota,
+ita instar lemmatum in sequentibus demonstrationibus vtar.
+
+\origpage{11}
+\subsection*{PROPOSITIO I.}
+
+\textbf{§.~8.} \emph{Si productum $pq$ sit summa duorum quadratorum, et alter factor $p$ sit numerus
+primus, pariterque duorum quadratorum summa, erit quoque alter factor $q$ summa duorum quadratorum.}
+
+\subsection*{DEMONSTRATIO.}
+
+Sit $pq=aa+bb$, et $p=cc+dd$; quia $p$ est numerus primus, erunt $c$ et $d$ numeri inter se primi.
+Erit itaque $q=\frac{aa+bb}{cc+dd}$, et propterea, ob $q$ numerum integrum, numerator $aa+bb$ per
+denominatorem $cc+dd$ erit diuisibilis. Hinc quoque per $cc+dd$ diuisibilis erit numerus
+$cc(aa+bb)=aacc+bbcc$; at cum etiam hic numerus $aa(cc+dd)=aacc+aadd$ per $cc+dd$ sit diuisibilis,
+horum numerorum differentia $aacc+bbcc-aacc-aadd$ seu $bbcc-aadd$ per $cc+dd$ diuisibilis sit necesse
+est. Cum autem sit $cc+dd$ numerus primus, et $bbcc-aadd$ factores habeat $bc+ad$ et $bc-ad$,
+alteruter horum factorum, nempe
+$bc+ad$\ednote{Printed $bc+ad$; the sense requires $bc\pm ad$, as in the next sentence.}
+per $cc+dd$ erit diuisibilis. Sit itaque $bc\pm ad=mcc+mdd$: quicunque autem numeri sint $a$ et $b$,
+ii ita exprimi possunt, vt sit $b=mc+x$, et $a=\pm md+y$, existentibus $x$ et $y$ numeris integris
+siue affirmatiuis siue negatiuis. His vero valoribus pro $b$ et $a$ substitutis aequatio
+$bc\pm ad=mcc+mdd$ induet hanc formam: $mcc+cx+mdd\pm dy=mcc+mdd$ seu $cx\pm dy=0$. Hinc erit
+$\frac{x}{y}=\mp\frac{d}{c}$, et quia $d$ et $c$ sunt numeri primi inter se, necesse est, vt sit
+$x=nd$ et $y=\mp nc$, vnde habebitur $a=\pm md\mp nc$ et $b=mc+nd$,
+\origpage{12}
+huiusmodi scilicet valores habere debebunt numeri $a$ et $b$, vt numerus $pq=aa+bb$ sit diuisibilis
+per numerum primum $p=cc+dd$. Verum istis valoribus pro $a$ et $b$ substitutis fiet:
+\[ pq=mmdd-2mncd+nncc+mmcc+2mncd+nndd, \]
+seu $pq=(mm+nn)(cc+dd)$. Iam ob $p=cc+dd$ erit $q=mm+nn$; ideoque si productum $pq$ fuerit summa
+duorum quadratorum $aa+bb$, et alter factor $p$ sit numerus primus pariterque duorum quadratorum
+summa $cc+dd$, necessario sequitur etiam alterum factorem $q$ fore summam duorum quadratorum.
+Q.\ E.\ D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~9.} Si ergo summa duorum quadratorum diuisibilis sit per numerum primum, qui ipse sit
+summa duorum quadratorum, etiam quotus ex diuisione resultans erit summa duorum quadratorum. Ita si
+summa duorum quadratorum fuerit diuisibilis per quempiam ex his numeris primis $2$, $5$, $13$, $17$,
+$29$, $37$, $41$, $53$, $61$, $73$, $89$, $97$ etc.\ quotus semper erit summa duorum quadratorum.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~10.} Si ergo litterae $\alpha$, $\beta$, $\gamma$, $\delta$, etc.\ denotent huiusmodi
+numeros primos, qui sunt summae duorum quadratorum; hinc patet, si productum $\alpha q$ sit summa
+duorum quadratorum, fore etiam factorem $q$ summam duorum quadratorum.
+
+\origpage{13}
+\subsection*{COROLL. 3.}
+
+\textbf{§.~11.} Hinc autem porro facile colligitur, si productum $\alpha\beta q$ fuerit summa duorum
+quadratorum, fore etiam factorem $q$ summam duorum quadratorum. Cum enim sit $\alpha\beta q$ summa
+duorum quadratorum, per \emph{coroll.\ praec.} erit quoque $\beta q$ summa duorum quadratorum; et ob
+eandem rationem erit quoque $q$ summa duorum quadratorum.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~12.} Simili modo euidens est, si productum $\alpha\beta\gamma\delta\varepsilon q$ fuerit
+summa duorum quadratorum, tum quoque factorem $q$ esse summam duorum quadratorum; hinc si productum
+$pq$ sit summa duorum quadratorum, eiusque factor $p$ productum ex quotcunque numeris primis, quorum
+singuli sint summae duorum
+quadratornm\ednote{Printed ``quadratornm'' (a turned u) instead of ``quadratorum''; an apparent misprint.},
+fore etiam alterum factorem $q$ summam duorum quadratorum.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~13.} Regulae Logicae non permittunt, vt haec propositio ita conuertatur, vt, quoties alter
+factor $q$ sit summa duorum quadratorum, etiam alter factor $p$ pronunciari possit, vel summa duorum
+quadratorum, si est primus, vel productum ex numeris primis, qui singuli sint summae duorum
+quadratorum. De hoc ipso enim nondum constat, vtrum productum ex aliquot numeris primis, qui ipsi non
+sint summae duorum quadratorum, nequeat esse summa duorum quadratorum: quin potius contrario iam
+habemus casum, quo productum
+\origpage{14}
+$45=3.\,3.\,5$ est summa duorum quadratorum, cum tamen eius factores $3$ et $3$ non sint huius
+indolis. Verum propositio \emph{coroll.\ vlt.} ita conuerti potest, vt a negatione consequentis recte
+ad negationem antecedentis concludatur, quam conuersionem vtpote maximi momenti in hac propositione
+complectar.
+
+\subsection*{PROPOSITIO II.}
+
+\textbf{§.~14.} \emph{Si productum $pq$ sit summa duorum quadratorum, eius factor autem $q$ non sit
+summa duorum quadratorum, tum alter factor $p$, si sit numerus primus, non erit summa duorum
+quadratorum, sin autem non sit primus, saltem factorem certe habebit primum, qui non sit summa duorum
+quadratorum.}
+
+\subsection*{DEMONSTRATIO.}
+
+Cum alter factor $p$ sit, vel numerus primus, vel compositus, vtrumque casum seorsim perpendere
+conuenit. Sit 1mo $p$ numerus primus; cum igitur si esset summa duorum quadratorum; quoque alter
+factor $q$ foret summa duorum quadratorum; quod cum hypothesi aduersetur, sequitur, factorem $p$ non
+esse summam duorum quadratorum. Sit 2do $p$ numerus compositus; et ex praec.\ liquet, si omnes eius
+factores primi essent summae duorum quadratorum, etiam alterum factorem $q$ eiusdem fore indolis.
+Quare cum per hypothesin $q$ non sit summa duorum quadratorum, sequitur, non omnes factores ipsius
+$p$ esse summas duorum quadratorum. Q.\ E.\ D.
+
+\origpage{15}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~15.} Si igitur productum $pq$ sit summa duorum quadratorum, eius tamen alter factor $q$
+in duo quadrata sit irresolubilis; alter factor $p$, vel ipse non erit summa duorum quadratorum, vel
+saltem factorem habebit primum in duo quadrata irresolubilem. Vti si sit $pq=45$ et $q=3$, erit
+$p=15$ et factorem habet $3$, qui non est summa duorum quadratorum.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~16.} Hinc autem nondum concludere licet, alterum factorem $p$ plane non esse summam duorum
+quadratorum, quamuis enim hoc certum sit casu, quo $p$ est numerus primus, tamen id nondum constat
+casu, quo $p$ est numerus compositus; quia $p$ habere posset factorem in duo quadrata irresolubilem,
+etiamsi ipse numerus $p$ esset summa duorum quadratorum.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~17.} Hoc autem colligere licet; si $p$ esset summa duorum quadratorum, tum non solum vnum,
+sed ad minimum duos habere debere factores primos in duo quadrata irresolubiles. Sit enim
+$p=\alpha\beta\gamma\delta$, et $\delta$ factor ille in duo quadrata irresolubilis; perspicuum est,
+si $p$ esset summa duorum quadratorum, deleto factore $\delta$, insuper factorem residuum
+$\alpha\beta\gamma$ factorem in duo quadrata irresolubilem habere debere.
+
+\origpage{16}
+\subsection*{SCHOLION.}
+
+\textbf{§.~18.} Cum de diuisoribus numerorum, qui sunt summae duorum quadratorum, quaestio
+instituitur, circa quadratorum summam $aa+bb$, casus hi probe sunt distinguendi, vtrum haec quadrata
+$aa$ et $bb$, seu eorum radices $a$ et $b$ sint numeri primi inter se nec ne? Si enim $a$ et $b$ non
+sint numeri primi inter se, sed habeant communem diuisorem $n$, vt sit $a=nc$ et $b=nd$, summa
+quadratorum erit $nncc+nndd=nn(cc+dd)$, ac propterea diuisorem habebit $n$, hoc est, numerum
+quemcunque. Sin autem radices $a$ et $b$ fuerint numeri primi inter se, tum summa quadratorum
+$aa+bb$ plures numeros pro diuisoribus non admittet: euidens enim est huiusmodi summam duorum
+quadratorum $aa+bb$ nunquam per $3$ esse diuisibilem. Nam quia per hypothesin vtrumque quadratum
+seorsim non est per $3$ diuisibile, cum alioquin non forent prima inter se; si summa $aa+bb$ esset
+per $3$ diuisibilis, neutrum foret per $3$ diuisibile. Vtriusque ergo radices futurae essent, vel
+huius formae $3m+1$, vel huius $3m-1$; sed summa huiusmodi duorum quadratorum, per $3$ diuisa, semper
+residuum $2$ relinquit, ideoque per $3$ nunquam est diuisibilis. Eodem modo intelligitur, summam
+duorum quadratorum inter se primorum $aa+bb$ nunquam esse per $7$, vel $11$, vel $19$ etc.\
+diuisibilem. Quinam autem sint in genere hi numeri, qui nunquam summae duorum quadratorum inter se
+primorum diuisores existere queant, hoc modo non facile definitur. Demonstrari igitur convenit
+propositionem alias quidem satis notam, summam duorum quadratorum inter se primorum alios diuisores
+\origpage{17}
+primos non admittere, nisi qui ipsi sint summae duorum quadratorum. Praemitti autem debet sequens
+propositio.
+
+\subsection*{PROPOSITIO III.}
+
+\textbf{§.~19.} \emph{Si summa duorum quadratorum inter se primorum $aa+bb$ diuisibilis sit per
+numerum $p$, semper exhiberi poterit summa duorum aliorum quadratorum $cc+dd$ diuisibilis per eundem
+numerum $p$, ita vt ista summa $cc+dd$ non sit maior quam $\frac{1}{2}pp$.}
+
+\subsection*{DEMONSTRATIO.}
+
+Sit summa duorum quadratorum inter se primorum $aa+bb$ diuisibilis per numerum $p$, et $a$ et $b$
+numeri quantumuis magni. Quia ergo neque $a$ neque $b$ seorsim per $p$ diuisibilis est, numeri $a$ et
+$b$ ita exprimi poterunt, vt sit $a=mp\pm c$ et $b=np\pm d$, vbi numeros $m$ et $n$ ita determinare
+licet, vt $c$ et $d$ non excedant semissem ipsius $p$. Erit ergo
+$aa+bb=mmpp\pm 2mcp+cc+nnpp\pm 2ndp+dd$, quae formula cum et tota diuisibilis sit per $p$ (per hyp.)
+et eius pars $mmpp\pm 2mcp+nnpp\pm 2ndp$ per se diuisorem habeat $p$, necesse est, vt altera pars
+$cc+dd$, quae est summa duorum quadratorum, itidem per $p$ sit diuisibilis. At cum radices $c$ et $d$
+non excedant semissem ipsius $p$, summa quadratorum $cc+dd$ non excedet quadratum $\frac{1}{4}pp$ bis
+sumtum; ideoque summa duorum quadratorum $cc+dd$ exhiberi potest non maior quam $\frac{1}{2}pp$, quae
+tamen sit per $p$ diuisibilis. Q.\ E.\ D.
+
+\origpage{18}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~20.} Si igitur non detur summa duorum quadratorum inter se primorum diuisibilis per
+numerum $p$, quae non excedat $\frac{1}{2}pp$, nullae omnino dantur summae duorum quadratorum inter
+se primorum, quae per hunc numerum $p$ essent diuisibiles.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~21.} Sic cum nulla detur summa duorum quadratorum inter se primorum infra
+$\frac{1}{2}.\,3^{2}$ seu infra $4\frac{1}{2}$, quae sit per $3$ diuisibilis, hinc luculenter
+sequitur, nullam omnino summam duorum quadratorum inter se primorum per $3$ esse diuisibilem.
+Similique modo pro numero $7$, cum non detur summa duorum quadratorum infra
+$\frac{1}{2}7^{2}=24\frac{1}{2}$ per $7$ diuisibilis, sequitur ne in maximis quidem numeris dari
+summas duorum quadratorum inter se primorum per $7$ diuisibiles.
+
+\subsection*{PROPOSITIO IV.}
+
+\textbf{§.~22.} \emph{Summa duorum quadratorum inter se primorum diuidi nequit per vllum numerum, qui
+ipse non sit summa duorum quadratorum.}
+
+\subsection*{DEMONSTRATIO.}
+
+Ad hoc demonstrandum ponamus summam duorum quadratorum inter se primorum $aa+bb$ diuisibilem esse per
+numerum $p$, qui non sit summa duorum quadratorum. Exhiberi ergo posset alia summa duorum quadratorum
+\origpage{19}
+inter se primorum $cc+dd$ non maior quam $\frac{1}{2}pp$, quae esset diuisibilis per $p$. Sit igitur
+$cc+dd=pq$, et cum $p$ non sit summa duorum quadratorum, vel ipse numerus $q$ non erit eiusmodi
+summa, vel saltem factorem habebit $r$, qui non erit summa duorum quadratorum. Quia vero
+$pq<\frac{1}{2}pp$, erit $q<\frac{1}{2}p$ et multo magis $r<\frac{1}{2}p$. Quare cum $cc+dd$ quoque
+diuisibilis sit per $r<\frac{1}{2}p$; per \emph{prop.\ praec.}\ summa duorum quadratorum $ee+ff$ per
+eundem numerum $r$ diuisibilis exhiberi posset, quae non excederet $\frac{1}{2}rr$, neque multo magis
+$\frac{1}{8}pp$. Et cum $r$ non sit summa duorum quadratorum, simili modo procedendo continuo ad
+minores summas duorum quadratorum deueniretur, quae per numerum non summam duorum quadratorum essent
+diuisibiles. Quocirca cum in minimis numeris nulla detur summa duorum quadratorum inter se primorum,
+quae esset diuisibilis per numerum, qui non sit summa duorum quadratorum, ne in maximis quidem
+numeris eiusmodi erunt summae duorum quadratorum, quae diuisibiles sint per numeros, qui ipsi non
+essent summae duorum quadratorum. Q.\ E\ednote{The point after E is missing in the print; an apparent misprint for ``Q. E. D.''.} D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~23.} Si ergo summa duorum quadratorum inter se primorum non fuerit numerus primus, omnes
+eius factores primi quoque erunt summae duorum quadratorum. Quemadmodum igitur productum ex
+quotcunque numeris primis, qui ipsi sunt summae duorum quadratorum, pariter est summa duorum
+quadratorum, ita nunc huius propositionis conuersa est demonstrata, vt summa
+\origpage{20}
+duorum quadratorum (inter se primorum) per multiplicationem oriri nequeat, nisi ex numeris, qui ipsi
+sint summae duorum quadratorum.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~24.} Omnes ergo numeri, qui sunt summae duorum quadratorum inter se primorum, vel ipsi in
+hac serie numerorum primorum continentur:
+\[ \begin{array}{l}
+2, 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, 113, \text{etc.}
+\end{array} \]
+vel ex duobus pluribusue numeris huius seriei per multiplicationem componuntur. Omnes autem hi
+numeri primi praeter $2$ vnitate excedunt multiplum quaternarii seu in hac forma $4n+1$ continentur.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~25.} Si igitur summa duorum quadratorum $aa+bb$ diuisibilis sit per numerum, qui non
+fuerit summa duorum quadratorum; hinc intelligetur quadrata illa $aa$ et $bb$ non esse inter se
+prima, neque adeo eorum radices $a$ et $b$.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~26.} Cum autem si $a=nc$ et $b=nd$ summa duorum quadratorum $aa+bb=nn(cc+dd)$ per quemuis
+numerum $n$, qui non est summa duorum quadratorum, diuidi possit, quoniam non solum per $n$, sed
+etiam per $nn$ est diuisibilis, euidens est, si summa duorum quadratorum diuisibilis sit per
+quempiam numerum, qui non est summa duorum quadratorum, tum eam quoque per quadratum huius numeri
+fore diuisibilem. Sic cum $45=36+9$ sit diuisib.\ per $3$, simul quoque diuisibilis est per $9$.
+
+\origpage{21}
+\subsection*{COROLL. 5.}
+
+\textbf{§.~27.} Cum nullus numerorum in hac forma $4n-1$ contentorum sit summa duorum quadratorum,
+manifestum quoque est, nullam summam quadratorum inter se primorum diuidi posse per vllum numerum
+primum, in forma $4n-1$ contentum, qui numeri primi sunt:
+\[ \begin{array}{l}
+3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107\ \text{etc.}
+\end{array} \]
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~28.} Cum omnes numeri primi, qui sunt summae duorum quadratorum, excepto binario, hanc
+seriem constituant:
+\[ \begin{array}{c}
+5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101, 109, \\
+113, 137, 149, \text{etc.}
+\end{array} \]
+qui non solum in hac forma $4n+1$ continentur, sed etiam, quantumuis ea longe continuetur,
+deprehendemus in ea omnes omnino numeros primos huius formae $4n+1$ occurrere: vnde per inductionem
+satis probabiliter concludere licet, nullum dari numerum primum formae $4n+1$, qui non simul sit
+summa duorum quadratorum. Interim tamen cum inductio quantumuis ampla vicem demonstrationis sustinere
+nequeat; hanc veritatem, quod omnis numerus primus formae $4n+1$ simul sit summa duorum quadratorum,
+etiamsi nemo agnoscere dubitet, tamen adhuc demonstratis matheseos veritatibus annumerare non licet.
+\emph{Fermatius} quidem professus est, se eius demonstrationem inuenisse; quia autem eam nusquam
+publicauit, asserto quidem huius profundissimi Viri merito fidem adhibemus, istamque numerorum
+proprietatem
+\origpage{22}
+credimus; haecque cognitio nostra mera fide sine scientia nititur. Quanquam autem ego multum in
+demonstratione eruenda frustra laboraui, tamen aliud argumentum pro hac veritate adstruenda reperi,
+quod etiamsi non summum rigorem sustineat, tamen cum inductione coniunctum demonstrationi pene
+rigorosae aequiualere videtur.
+
+\subsection*{PROPOSITIO V.}
+
+\textbf{§.~28.}\ednote{The number 28 is printed a second time, after the Scholion on p. 21; an apparent misprint in the numbering, which the print then continues with 29.}
+\emph{Omnis numerus primus, qui vnitate excedit multiplum quaternarii, est summa duorum quadratorum.}
+
+\subsection*{TENTAMEN DEMONSTRATIONIS.}
+
+Numeri primi, de quibus hic sermo est, in hac forma $4n+1$ continentur. Quodsi ergo numerus $4n+1$
+fuerit primus, demonstraui per eum semper diuisibilem esse hanc formam $a^{4n}-b^{4n}$, quicunque
+numeri pro $a$ et $b$ substituantur, dummodo neuter seorsim fuerit per $4n+1$ diuisibilis. Cum autem
+sit $a^{4n}-b^{4n}=(a^{2n}-b^{2n})(a^{2n}+b^{2n})$, necesse est, vt alteruter factor, nempe vel
+$a^{2n}-b^{2n}$, vel $a^{2n}+b^{2n}$ sit diuisibilis per numerum primum $4n+1$. Prout autem pro $a$
+et $b$ alii atque alii numeri assumuntur, aliis casibus formula $a^{2n}-b^{2n}$, aliis vero formula
+$a^{2n}+b^{2n}$ erit per $4n+1$ diuisibilis: vnde assumere licet, etsi quidem hoc nondum firma
+demonstratione euincere valeo, semper eiusmodi numeros pro $a$ et $b$ assignari posse, vt formula
+$a^{2n}-b^{2n}$ non sit per $4n+1$ diuisibilis: iis ergo casibus altera formula $a^{2n}+b^{2n}$
+necessario per $4n+1$ erit diuisibilis. Sit $a^{n}=p$ et $b^{n}=q$, habebiturque
+\origpage{23}
+summa duorum quadratorum $pp+qq$ per $4n+1$ diuisibilis, ita vt neutrum quadratum $pp$ vel $qq$
+seorsim habeat diuisorem $4n+1$. Ideoque etiamsi fortasse $pp$ et $qq$ communem habeant diuisorem
+$mm$, vt sit $pp+qq=mm(rr+ss)$, quia factor communis $mm$ diuisorem non habet $4n+1$, necesse est, vt
+summa duorum quadratorum inter se primorum $rr+ss$ habeat diuisorem $4n+1$; Consequenter cum huiusmodi
+summa duorum quadratorum alios non admittat diuisores, nisi qui ipsi sint summae duorum quadratorum,
+necesse est, vt numerus primus $4n+1$ sit summa duorum quadratorum.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~29.} Demonstratio haec igitur esset perfecta, si modo demonstrari posset, semper eiusmodi
+existere valores pro $a$ et $b$ substituendos, quibus formula $a^{2n}-b^{2n}$ non fiat diuisibilis
+per numerum primum $4n+1$; iisdem enim casibus formula $a^{2n}+b^{2n}$ necessario est diuisibilis per
+$4n+1$.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~30.} Quod si quis autem hanc rem per calculum tentet, non modo semper plures casus, imo
+infinitos, formulae $a^{2n}-b^{2n}$ reperiet, quibus ea per numerum primum $4n+1$ non est
+diuisibilis, sed etiam pro $b$ vnitatem ponere licet, ita, vt etiam haec formula simplicior
+$a^{2n}-1$ saepe numero per $4n+1$ non sit divisibilis.
+
+\origpage{24}
+\subsection*{SCHOLION.}
+
+\textbf{§.~31.} Casus seu valores ipsius $a$, quibus formula $a^{2n}-1$ certe fit diuisibilis per
+numerum primum $4n+1$, facile assignari possunt. Primo enim si sit $a=pp$, formula
+$a^{2n}-1=p^{4n}-1$ semper est diuisibilis per $4n+1$, dummodo $p$ non sit $=4n+1$ vel eius multiplo.
+Deinde si $a=pp\pm(4n+1)q$, formula $a^{2n}-1$ quoque diuisorem habet $4n+1$, resoluitur enim
+$a^{2n}=(pp\pm(4n+1)q)^{2n}$ in seriem terminorum, quorum primus est $p^{4n}$, sequentes vero omnes
+sponte sunt per $4n+1$ diuisibiles. Vnde patet, valores idoneos pro $a$ esse omnia residua, quae
+restant, si numeri quadrati $p^{2}$ per $4n+1$ diuidantur. Haec autem residua siue pro $a$ ponatur
+$r$, siue $4n+1+r$, siue $(4n+1)q+r$ prodeunt eadem, vnde omnia possibilia residua obtinentur, si pro
+$p$ successiue statuantur numeri $1$, $2$, $3$, $4$, $5$, $\ldots.$ vsque ad $4n$, at valor $4n$ pro
+$p$ positus idem dat residuum, quod valor $1$, similique modo valores $2$ et $4n-1$, item $3$ et
+$4n-2$, item $4$ et $4n-3$ etc.\ eadem dant residua. Vnde cum bina semper residua, quae ex numeris
+$1$, $2$, $3$, $..$ vsque ad $4n$ pro radicibus quadratorum sumtis proueniunt, sint aequalia, numerus
+diuersorum residuorum resultantium tantum erit $2n$, ideoque totidem dabuntur numeri ipso $4n+1$
+minores, qui non esse possunt residua ex diuisione numerorum quadratorum per $4n+1$ emergentia;
+hique numeri pro $a$ substituti semper formulam $a^{2n}-1$ reddent non diuisibilem per $4n+1$. Hoc
+quidem pariter demonstrari nequit; verumtamen quia periculum faciendo, quotcunque etiam numeri hoc
+modo explorentur, ne unicus quidem casus occurret, quo haec regula
+\origpage{25}
+fallat, eius veritatem agnoscere oportet. Quo haec clarius perspiciantur, exempla aliquot subiungam,
+sit primo $4n+1=5$, et casus, quibus formula $a^{2}-1$ per $5$ erit diuisibilis, habebuntur, si pro
+$a$ residua ex diuisione quadratorum per $5$ oriunda ponantur, quae residua sunt $1$, $4$. At si pro
+$a$ ponatur vel $2$, vel $3$, formula $a^{2}-1$ non erit per $5$ diuisibilis; his ergo casibus
+formula $a^{2}+1$ diuisorem habebit $5$. Deinde si sit $4n+1=13$, seu $n=3$, residua, quae ex
+diuisione numerorum quadratorum per $13$ restant, sunt $1$, $4$, $9$, $3$, $12$, $10$. vnde si quis
+numerorum reliquorum, $2$, $5$, $6$, $7$, $8$, $11$, pro $a$ substituatur, non formula $a^{6}-1$, sed
+$a^{6}+1$ per $13$ erit diuisibilis. Porro si $4n+1=17$, seu $n=4$, quia residua quadratorum per $17$
+diuisorum sunt $1$, $4$, $9$, $16$, $8$, $2$, $15$, $13$, si pro $a$ statuatur quispiam ex reliquis
+numeris $3$, $5$, $6$, $7$, $10$, $11$, $12$, $14$, non formula $a^{8}-1$, sed haec $a^{8}+1$ erit
+per $17$ diuisibilis. Cum igitur haec lex perpetuo obseruetur, haec inductio vim demonstrationis fere
+induere censenda erit; hincque propositio tantopere confirmata videtur, vt eius veritatem non amplius
+in dubium vocare liceat. Interim tamen operae pretium esset eo maius, si quis rigorosam huius
+propositionis demonstrationem exhibere posset, quo magis de eius veritate sumus certi: nullum enim
+est dubium, quin eiusmodi demonstratio, tamdiu frustra quaesita, ad plurimas alias insignes numerorum
+proprietates sit manuductura. Quamquam autem huius propositionis veritas extra dubium est posita,
+tamen eas consequentias, quae ipsi innituntur, diligenter notabo, ab aliisque, quae rigidis
+demonstrationibus
+\origpage{26}
+muniuntur, distinguam: ex hac autem propositione nondum demonstrata sequuntur haec corollaria, quae
+hoc nomine notata velim.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~32.} Si igitur numerus formae $4n+1$ in duo quadrata nullo modo resolui nequeat, hoc certum
+erit signum, eum numerum non esse primum: si enim iste numerus $4n+1$ esset primus, certe in duo
+quadrata resolui posset. Sic cum numeri $21$, $33$, $57$, $69$, $77$, $93$ etc.\ qui in forma $4n+1$
+continentur, non sint summae duorum quadratorum, ex hoc ipso patet, eos non esse primos.
+
+\subsection*{COROLL. 4.}
+
+\textbf{§.~33.} In serie ergo numerorum, qui sunt summae duorum quadratorum, omnes primo continentur
+numeri primi huius formae $4n+1$, deinde omnia
+propucta\ednote{Printed ``propucta'' instead of ``producta''; an apparent misprint.}
+ex duobus pluribusue huiusmodi numeris primis;
+tam\ednote{Printed ``tam''; probably a misprint for ``tum''.}
+producta ex singulis hisce numeris in binarium et quosuis numeros quadratos.
+
+\subsection*{COROLL. 5.}
+
+\textbf{§.~34.} Omnes numeri $n$, ex quibus formula $4n+1$ euadit numerus primus, sunt summae duorum
+numerorum trigonalium. Cum enim $4n+1$ sit summa duorum quadratorum, erit eius duplum $8n+2$ summa
+duorum quadratorum imparium: sit ergo $8n+2=(2x+1)^{2}+(2y+1)^{2}$, fiet
+$n=\frac{xx+x}{2}+\frac{yy+y}{2}$. Quare si $n$ non sit summa duorum numerorum trigonalium, certe
+numerus $4n+1$ non erit primus.
+
+\origpage{27}
+\subsection*{PROPOSITIO VI.}
+
+\textbf{§.~35.} \emph{Si numerus formae $4n+1$ vnico modo in duo quadrata inter se prima resolui
+queat, tum certe est numerus primus.}
+
+\subsection*{DEMONSTRATIO.}
+
+Quoniam enim hic numerus est summa duorum quadratorum inter se primorum, si non sit prima, singuli
+eius factores erunt summae duorum quadratorum. Quare si hic numerus non esset primus, in huiusmodi
+saltem duos factores resolui posset, vt esset $4n+1=(aa+bb)(cc+dd)$, hoc autem casu duplex resolutio
+in duo quadrata locum habet; scilicet:
+\[ \begin{array}{rl}
+\text{I.} & 4n+1=(ac+bd)^{2}+(ad-bc)^{2} \\
+\text{II.} & 4n+1=(ad+bc)^{2}+(ac-bd)^{2}
+\end{array} \]
+Haeque resolutiones semper sunt diuersae, nisi sit vel $ac+bd=ad+bc$ vel $ac+bd=ac-bd$. Priori vero
+casu foret $ac+bd-ad-bc=0$, seu $(a-b)(c-d)=0$, ideoque vel $a=b$ vel $c=d$; atque hinc vel $aa+bb$
+vel $cc+dd$ numerus par, quorum neutrum esse potest diuisor ipsius $4n+1$ vtpote numeri imparis.
+Posteriori vero casu esset vel $b=0$ vel $d=0$, ideoque $4n+1$ vel $=aa(cc+dd)$ vel $=cc(aa+bb)$; vnde
+haec duo quadrata non forent prima inter se contra hypothesin. Quibus casibus notatis sequitur,
+numerum compositum $4n+1$, si in duo quadrata inter se prima fuerit resolubilis, eundem ad minimum
+duobus modis in duo quadrata esse resolubilem. Quo circa si tantum
+\origpage{28}
+vnico modo numerus $4n+1$ sit summa duorum quadratorum, certe non erit compositus, ac per consequens
+erit primus. Q.\ E.\ D.
+
+\subsection*{COROLL. 1.}
+
+\textbf{§.~36.} Si igitur proposito quopiam numero formae $4n+1$ post institutum examen comperiatur,
+eum vnico modo in duo quadrata inter se prima resolui posse, inde tuto colligemus, eum numerum esse
+primum; etiamsi eius diuisibilitatem per numeros primos more consueto non tentauerimus. Sic cum
+numerus $73$ vnico modo sit summa duorum quadratorum, nempe $64+9$, eum esse primum, certo nouimus.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~37.} Si ergo methodus expedita haberetur, cuius ope facile inquirere liceret, an et quot
+modis propositus numerus in forma $4n+1$ contentus in duo quadrata resolui possit exinde promte
+iudicare poterimus, vtrum sit primus; si enim vnico modo in duo quadrata sit resolubilis, eaque
+quadrata fuerint prima inter se, is certe pro primo erit habendus.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~38.} Manifestum autem est, si duo quadrata, in quae numerus quispiam resoluitur, non sint
+prima inter se, eum numerum non esse primum. Si enim numerus propositus inueniatur esse
+$=nnaa+nnbb$, tum diuisores habebit $n$ et $nn$: quod idem est intelligendum, si
+\origpage{29}
+numerus propositus ipse sit quadratum, seu $=aa+0$, tum enim diuisorem habebit $a$.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~39.} Haec regula numeros primos explorandi tantum ad numeros impares formae $4n+1$ est
+adstricta, numeri enim pares quandoque vnico modo in duo quadrata resolui possunt, cum tamen non sint
+primi; ita $10$ vnico modo est summa duorum quadratorum, etsi non est primus, cuius rei ratio est,
+quod in producto $(aa+bb)(cc+dd)$, cui huiusmodi numeri aequantur, est vel $a=b$ vel $c=d$, quo casu
+duplex resolutio, quae generatim innui videtur, ad vnam redit, vti in demonstratione est
+animaduersum. Neque vero hac exceptione regula data infringitur, cum numerorum parium per se facile
+sit iudicium. Numeri autem impares alterius formae $4n-1$ hinc sponte excluduntur, quoniam ii plane
+non in duo quadrata sunt
+resolubilis.\ednote{Printed ``resolubilis'' instead of ``resolubiles''; an apparent misprint.}
+De cetero si numerus $4n+1$ vel plane non resolubilis sit in duo quadrata, vel pluribus modis haec
+resolutio succedat, pro priori casu iam notauimus, eum numerum certe non esse primum, etsi hoc
+nititur \emph{Prop.\ praec.} non satis rigide demonstrata. Pro casu vero posteriori in sequenti
+propositione iudicium afferetur.
+
+\subsection*{PROPOSITIO. VII.}
+
+\textbf{§.~40.} \emph{Qui numerus duobus pluribusue diuersis modis in duo quadrata resolui potest, ille
+non est primus, sed ex duobus ad minimum factoribus compositus.}
+
+\origpage{30}
+\subsection*{DEMONSTRATIO.}
+
+Sit numerus propositus $N$, qui duplici modo in duo quadrata sit resolubilis; nempe
+$N=aa+bb=cc+dd$. Quoniam haec quadrata non sunt aequalia, alioquin enim numerus $N$ per se non esset
+primus, sit $a>b$ et $c>d$, et quia resolutiones hae duae sunt diuersae, neque erit $a=c$ neque
+$b=d$. Sit igitur $a>c$; erit $b<d$; vnde ponatur $a=c+x$ et $d=b+y$. Quare ob $aa+bb=cc+dd$ fiet:
+$2cx+xx=2by+yy$. Sit vtraque forma $=xyz$, quia altera per $x$, altera per $y$ est diuisibilis; fiet
+$x=\frac{yz-x}{2}$;\ednote{Printed $x=\frac{yz-x}{2}$ instead of $c=\frac{yz-x}{2}$; an apparent misprint, since $2cx+xx=xyz$.}
+$b=\frac{xz-y}{2}$; $a=\frac{yz+x}{2}$; $d=\frac{xz+y}{2}$ hincque erit
+$N=aa+bb=\frac{xxzz+yy+yyzz+xx}{4}$ seu $N=\frac{(yy+xx)(1+zz)}{4}$. Nisi ergo $xx+yy$ per $4$ sit
+diuisibile, erit $xx+yy$ diuisor ipsius $N$, sin autem $xx+yy$ sit per $4$ diuisibile, vel numerus
+vtcunque compositus, eius certe factor quidam erit diuisor ipsius $N$. Cum igitur sit $x=a-c$ et
+$y=d-b$, numerus propositus $N=aa+bb=cc+dd$ diuisorem habebit vel ipsum numerum
+$(a-c)^{2}+(d-b)^{2}$, vel eius semissem quadrantemue, et quia numeros $a$, $b$ et $c$, $d$, inter se
+vtcunque permutare licet, factores ipsius $N$ quoque erunt $(a-d)^{2}+(c-b)^{2}$, vel etiam quia
+radices $a$, $b$, $c$, $d$ negatiue assumere licet $(a\pm c)^{2}+(d\pm b)^{2}$ vel
+$(a\pm d)^{2}+(c\pm b)^{2}$, seu harum formularum semisses aliaeue partes aliquotae. Quare cum
+numeri plus vno modo in duo quadrata resolubilis factores adeo assignari possint, ille numerus certe
+non erit primus, sed compositus. Q.\ E.\ D.
+
+\origpage{31}
+\subsection*{COROLL. 1.}
+
+\textbf{§.~41.} Cum igitur numerus $N=aa+bb=cc+dd$ sit compositus, erit huiusmodi
+$N=(pp+qq)(rr+ss)$. Hinc autem vicissim duplex resolutio in duo quadrata resultat, erit nempe:
+\[ \begin{array}{l}
+a=pr+qs \\
+b=ps-qr
+\end{array} \quad\text{et}\quad \begin{array}{l}
+c=ps+qr \\
+d=pr-qs.
+\end{array} \]
+Hincque vlterius obtinetur $a-d=2qs$ et $c-b=2qr$, vnde fit $\frac{r}{s}=\frac{c-b}{a-d}$. Quare si
+fractio $\frac{c-b}{a-d}$ ad minimos terminos reducatur, vt sit $\frac{c-b}{a-d}=\frac{r}{s}$, ex hac
+fractione $\frac{r}{s}$ orietur numeri $N$ diuisor $=rr+ss$, nisi sit par, nam si fuerit par, eius
+dimidium sumi debet.
+
+\subsection*{COROLL. 2.}
+
+\textbf{§.~42.} Simili modo cum numeros $a$, $b$ et $c$, $d$ inter se permutare atque adeo negatiuos
+ponere liceat, si fractionum harum $\frac{a\pm c}{b\pm d}$, vel $\frac{a\pm d}{b\pm c}$ altera ad
+minimos terminos reducatur, vt fiat $=\frac{r}{s}$, erit $rr+ss$ semper diuisor numeri propositi $N$.
+
+\subsection*{COROLL. 3.}
+
+\textbf{§.~43.} Quanquam autem hinc plures duobus diuisores nasci videntur, tamen diuersae formulae
+ita ad eundem diuisorem deducunt, vt non plures quam duo eliciantur, si quidem numerus propositus
+duobus tantum modis in duo quadrata fuerit resolubilis.
+Sit,\ednote{Printed ``Sit''; probably a misprint for ``Sic''.}
+si $N=85=9^{2}+2^{2}=7^{2}+6^{2}$; formulae $\frac{9\pm 7}{6\pm 2}$; $\frac{9\pm 6}{7\pm 2}$ has
+\origpage{32}
+quatuor tantum fractiones in minimis terminis suppeditant nempe: $\frac{2}{1}$; $\frac{4}{1}$;
+$\frac{5}{3}$; $\frac{3}{1}$; quarum binae posteriores pro formula $rr+ss$ duplum valorem tantum
+exhiberit,\ednote{Printed ``exhiberit''; probably a misprint for ``exhibent''.}
+eius qui ex primis oritur: vnde patebit, factores esse binos $2^{2}+1=5$ et $4^{2}+1=17$. Breuissime
+ergo hi factores inueniuntur, si tantum radices quadratorum pares et impares seorsim inuicem
+combinentur, et combinatio parium cum imparibus penitus omittatur, quia hinc fractiones orirentur,
+numeratorem et denominatorem impares habentes.
+
+\subsection*{PROBLEMA.}
+
+\textbf{§.~44.} \emph{Proposito numero quocunque formae $4n+1$ explorare vtrum primus sit nec ne?}
+
+\subsection*{SOLVTIO.}
+
+Per operationem deinceps explicandam inuestigetur numerus propositus, vtrum in duo quadrata resolui
+posset nec ne? et, si possit, an plus vno modo resolutio succedat? Si enim resolutionem in duo
+quadrata plane non admittat, id per §.~32 certum erit signum, numerum propositum non esse primum,
+etiamsi haec conclusio ex \emph{Prop.\ V.} non satis demonstrata sequatur. Hoc quidem casu de eius
+diuisoribus nihil constat; interim tamen certo colligimus, eum diuisores primos habere formae $4m-1$,
+quia si omnes eius factores essent formae $4m+1$, is certe in duo quadrata foret resolubilis. At si
+numerus propositus vnico modo sit in duo quadrata resolubilis, tum infallibiliter pro primo erit
+habendus. Sin
+\origpage{33}
+autem resolutio plus vno modo succedat, tum non solum constabit, eum non esse primum, sed etiam eius
+diuisores assignari poterunt per §.~43. His perpensis regulam tradam, cuius ope resolubilitas in duo
+quadrata non difficulter explorari poterit.
+
+Numerus propositus desinet vel in $1$, vel in $3$, vel in $7$ vel in $9$; casum quo in $5$ desinit
+hic omitto, quia diuisor $5$ tum est manifestus, et indicat numerum non esse primum. Deinde numeri
+quadrati incipiendo a maximis ipso numero proposito minoribus successiue ab eo subtrahantur, vt
+pateat, vtrum vnquam numerus quadratus restet, quoties enim hoc euenit, toties resolutio in duo
+quadrata succedit.
+
+At cum numeri quadrati in nullum horum numerorum $2$, $3$, $7$, $8$, desinere queant, subtractio
+eorum numerorum quadratorum, qui residua dant in hos numeros desinentia omitti poterit. Hinc tantum
+opus est vt a numero proposito ea quadrata subtrahantur, quae residua in $0$, $1$, $4$, $5$, $6$,
+$9$, desinentia praebent; nempe
+\[ \begin{array}{r|l|l}
+\text{Si numerus pro-} & \text{Quadrata sub-} & \text{Et horum quadratorum} \\
+\text{positus desinat in} & \text{trahenda desi-} & \quad\text{radices desinent in} \\
+& \text{nent in} & \\
+1 & 0,\ 1,\ 5,\ 6, & 0,\ 1,\ 4,\ 5,\ 6,\ 9 \\
+3 & 4,\ 9 & 2,\ 3,\ 7,\ 8 \\
+7 & 1,\ 6 & 1,\ 4,\ 6,\ 9 \\
+9 & 0,\ 4,\ 5,\ 9 & 0,\ 2,\ 3,\ 5,\ 7,\ 8
+\end{array} \]
+Pro quolibet igitur numero proposito $4n+1=N$ tot operationes seorsim instituantur, quot radicum
+idoneae sunt terminationes. Sit igitur $pp$ maximum quadratum
+\origpage{34}
+huius indolis, quod a numero proposito $N$ subtrahi debet: ac tum successiue subtrahantur quadrata
+$(p-10)^{2}$, $(p-20)^{2}$, $(p-30)^{2}$, $(p-40)^{2}$, etc. Verum residua hinc emergentia expedite
+per continuam additionem inueniri poterunt; Hoc modo
+\[ \begin{array}{rlr}
+\text{Numerus propositus} & & N\qquad \\
+\text{a quo subtrahatur} & & \underline{\qquad pp\qquad} \\
+& & N-pp\quad \\
+\text{Addatur} & \ldots & \underline{\quad 20p-100} \\
+& & N-(p-10)^{2} \\
+\text{Addatur} & \ldots & \underline{\quad 20p-300} \\
+& & N-(p-20)^{2} \\
+\text{Addatur} & \ldots & \underline{\quad 20p-500} \\
+& & N-(p-30)^{2}
+\end{array} \]
+Numeri igitur successiue addendi sunt: $20p-100$, $20p-300$, $20p-500$, $20p-700$, etc.\ qui
+decrescunt in ratione Arithmetica per differ. $=200$. Huiusmodi operatio pro singulis numeris $p$,
+quorum quadrata numero proposito proxime sunt minora, et qui desinunt in aliquem figurarum supra
+indicatarum, instituatur, neque vlterius continuetur, quam donec ad semissem numeri propositi $N$
+perueniatur. Si enim numerus $N$ fuerit summa duorum quadratorum, alterum certe semissi
+psius\ednote{Printed ``psius'' instead of ``ipsius''; an apparent misprint. In the next lines too the first letters are disturbed: each stands at the head of the line above.}
+minus sit necesse est. Quo obseruato, quot hac operatione prodibunt quadrata, tot modis numerus
+propositus in duo quadrata erit resolubilis. Hanc autem operationem
+nnon\ednote{Printed ``nnon'' instead of ``non''; the extra n at the head of the line belongs to ``numeros'' in the next line.}
+admodum esse molestam, omnibusque aliis methodis
+eumeros\ednote{Printed ``eumeros'' instead of ``numeros''; the e at the head of the line belongs to ``exempla'' in the next line.}
+primos explorandi longe anteferendam, sequentia
+xempla\ednote{Printed ``xempla'' instead of ``exempla''; its first letter stands at the head of the line above.}
+declarabunt.
+
+\origpage{35}
+\subsection*{EXEMPLVM 1.}
+
+\textbf{§.~45.} \emph{Explorare vtrum hic numerus $82421$ primus sit nec ne?}
+
+Operatio per sex columnas sequentes instituetur.
+\[ \begin{array}{rr|rr|rr|rr|rr|rr|}
+p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 & p & 82421 \\
+286. & 81796 & 285. & 81225 & 284. & 80656 & 281. & 78961 & 280. & 78400 & 279. & 77841 \\ \hline
+\square & 625 & & 1196 & & 1765 & & 3460 & & 4021 & & 4580 \\
+& 5620 & & 5600 & & 5580 & & 5520 & & 5500 & & 5480 \\ \hline
+& 6245 & & 6796 & & 7345 & & 8980 & & 9521 & & 10060 \\
+& 5420 & & 5400 & & 5380 & & 5320 & & 5300 & & 5280 \\ \hline
+& 11665 & & 12196 & & 12725 & & 14300 & & 14821 & & 15340 \\
+& 5220 & & 5200 & & 5180 & & 5120 & & 5100 & & 5080 \\ \hline
+& 16885 & & 17396 & & 17905 & & 19420 & & 19921 & & 20420 \\
+& 5020 & & 5000 & & 4980 & & 4920 & & 4900 & & 4880 \\ \hline
+& 21905 & & 22396 & & 22885 & & 24340 & & 24821 & & 25300 \\
+& 4820 & & 4800 & & 4780 & & 4720 & & 4700 & & 4680 \\ \hline
+& 26725 & & 27196 & & 27665 & & 29060 & & 29521 & & 29980 \\
+& 4620 & & 4600 & & 4580 & & 4520 & & 4500 & & 4480 \\ \hline
+& 31345 & & 31796 & & 32245 & & 33580 & & 34021 & & 34460 \\
+& 4420 & & 4400 & & 4380 & & 4320 & & 4300 & & 4280 \\ \hline
+& 35765 & & 36196 & & 36625 & & 37900 & & 38321 & & 38740 \\
+& 4220 & & 4200 & & 4180 & & 4120 & & 4100 & & 4080 \\ \hline
+& 39985 & & 40396 & & 40805 & & 42020 & & 42421 & & 42820
+\end{array} \]
+Cum igitur hic vnicum occurrat quadratum $625$, ideoque numerus propositus $82421$ vnico modo sit in
+duo quadrata resolubilis nempe $=25^{2}+286^{2}$, is erit primus.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~46.} In hoc computo quatuor columnae, vbi numeri residui desinunt vel in $5$ vel in $0$,
+notabiliter contrahi possunt, omittendis omnibus iis, qui non desinunt vel in $25$ vel in $00$. Quare
+in columnis, in quibus residua desinunt vel in $5$ vel in $0$, subtrahatur primo
+\origpage{36}
+proximum quadratum, quod residuum praebet vel in $25$ vel in $00$ desinens, hocque quadratum dicatur
+$pp$, vt residuum sit $=N-pp$: tum quadrata, vnde residua simili modo desinentia oriuntur, erunt
+$(p-50)^{2}$, $(p-100)^{2}$, $(p-150)^{2}$ etc.\ ideoque haec residua obtinebuntur si ad $N-pp$
+continuo addantur hi numeri $100p-2500$;
+$100p-17500$;\ednote{Printed $100p-17500$ instead of $100p-7500$; an apparent misprint, since the numbers decrease by $5000$.}
+$100p-125000$\ednote{Printed $100p-125000$ instead of $100p-12500$; an apparent misprint, since the numbers decrease by $5000$.}
+qui decrescunt arithmetice secundum differentiam constantem $5000$; vnde hae columnae mox ad finem
+perducentur, dum eas non vltra semissem numeri propositi continuari opus est. Hoc igitur compendium
+locum habebit in numeris vel in $1$ vel in $9$ desinentibus, qui propterea, etiamsi sex columnas
+requirant, dum pro reliquis quatuor sufficiunt, facilius expedientur.
+
+\subsection*{EXEMPLVM 2.}
+
+\textbf{§.~47.} \emph{Explorare vtrum hic numerus $100981$ primus sit
+nec?}\ednote{Printed ``nec?'' instead of ``nec ne?'', as in the other examples; an apparent misprint.}
+\[ \begin{array}{rr|rr|rr|rr|}
+p & 100981 & p & 100981 & p & 100981 & p & 100981 \\
+316. & \underline{99856} & 315. & \underline{99225} & 309. & \underline{95481} & 310. & \underline{96100} \\
+& 1125 & & 1756 & & 5500 & & 4881 \\
+& \underline{29100} & & \underline{6200} & & \underline{28400} & & \underline{6100} \\
+& 30225 & & 7956 & & 33900 & & 10981 \\
+& \underline{24100} & & \underline{6000} & & \underline{23400} & & \underline{5900} \\
+& *\ \underline{54325} & & 13956 & & *\ \underline{\underline{57300}} & & 16881 \\
+p & 100981 & & \underline{5800} & & 100981 & & \underline{5700} \\
+284 & \underline{80656} & & 19756 & 291.. & \underline{84681} & & 22581 \\
+& 20326 & & \underline{5600} & & 16300 & & \underline{5500} \\
+& \underline{25900} & & 25356 & & \underline{26600} & & 28081 \\
+215^{2}= & 46225 & & \underline{5400} & & 42900 & & \underline{5300} \\
+& & & 30756 & & \underline{21600} & & 33381 \\
+& & & \underline{5200} & & *\ 64500 & & \underline{5100} \\
+& & & 35956 & & & & 38481 \\
+& & & \underline{5000} & & & & \underline{4900} \\
+& & & 40956 & & & & 43381 \\
+& & & \underline{4800} & & & & \underline{4700} \\
+& & & 45756 & & & & 48081 \\
+& & & \underline{4600} & & & & \\
+& & & 50356 & & & &
+\end{array} \]
+\ednote{In the first column, below $80656$, printed $20326$ instead of $20325$; an apparent misprint, since $100981-80656=20325$ and $20325+25900=46225$.}
+\origpage{37}
+Cum ergo vnicum occurrat quadratum $46225=215^{2}$ vnde fit $100981=215^{2}+234^{2}$, erit hic
+numerus primus.
+
+\subsection*{EXEMPLVM 3.}
+
+\textbf{§.~48.} \emph{Explorare vtrum hic numerus $1000009$ sit primus nec ne?}
+\[ \begin{array}{r|rr|rr|rr|rr|r|}
+ & p & 1000009 & p & 1000009 & p & 1000009 & & 1000009 &  \\
+ & 1000 & \underline{1000000} & 978.. & \underline{956484} & 997.. & \underline{994009} & 995. & \underline{990025} &  \\
+ & 3^{2}= & 9 & & 43525 & & 6000 & & 9984 &  \\
+ & & \underline{19900} & & \underline{95300} & & \underline{97200} & & \underline{19800} &  \\
+ & & 19909 & & 138825 & & 103200 & & 29784 &  \\
+ & & \underline{19700} & & \underline{90300} & & \underline{92200} & & \underline{19600} &  \\
+ & & 39609 & & 229125 & & 195400 & & 49384 &  \\
+ & & \underline{19500} & & \underline{85300} & & \underline{87200} & & \underline{19400} &  \\
+ & & 59109 & & 314425 & & 282600 & & 69784 &  \\
+ & & \underline{19300} & & \underline{80300} & & \underline{82200} & & \underline{19200} &  \\
+ & & 78409 & & 394725 & & 364800 & & 88984 &  \\
+ & & \underline{19100} & & \underline{75300} & & \underline{77200} & & \underline{19000} &  \\
+ & & 97509 & & \underline{\underline{470025}} & & \underline{\underline{442000}} & & 107984 &  \\
+ & & \underline{18900} & p & 1000009 & & 1000009 & & \underline{18800} &  \\
+ & & 116409 & 972 & \underline{944784} & 953.. & \underline{908209} & & 126784 &  \\
+ & & \underline{18700} & 235^{2}= & 55225 & & 91800 & & \underline{18600} &  \\
+ & & 135109 & & \underline{94700} & & \underline{92800} & & 145384 &  \\
+ & & \underline{18500} & & 149925 & & 184600 & & \underline{18400} &  \\
+ & & 153609 & & \underline{89700} & & \underline{87800} & & 163784 &  \\
+ & & \underline{13300} & & 239625 & & 272400 & & \underline{18200} &  \\
+ & & 171909 & & \underline{84700} & & \underline{82800} & & 181984 &  \\
+* & & \underline{18100} & & 324325 & & 355200 & & \underline{18000} &  \\
+360009 & & 190009 & & \underline{79700} & & \underline{77800} & & 199984 &  \\
+\underline{15900} & & \underline{17900} & & 404025 & & \underline{433000} & & \underline{17800} &  \\
+375909 & & 207909 & & \underline{74700} & & & & 217784 & * \\
+\underline{15700} & & \underline{17700} & & 478725 & & & & \underline{17600} & 368984 \\
+391609 & & 225609 & & & & & & 235384 & \underline{15800} \\
+\underline{15500} & & \underline{17500} & & & & & & \underline{17400} & 384784 \\
+407109 & & 243109 & & & & & & 252784 & \underline{15600} \\
+\underline{15300} & & \underline{17300} & & & & & & \underline{17200} & 400384 \\
+422409 & & 260409 & & & & & & 269984 & \underline{15400} \\
+\underline{15100} & & \underline{17100} & & & & & & \underline{17000} & 415784 \\
+437509 & & 277509 & & & & & & 286984 & \underline{15200} \\
+\underline{14900} & & \underline{16900} & & & & & & \underline{16800} & 430984 \\
+452409 & & 294409 & & & & & & 303784 & \underline{15000} \\
+\underline{14700} & & \underline{16700} & & & & & & \underline{16600} & 445984 \\
+467109 & & 311109 & & & & & & 320384 & \underline{14800} \\
+\underline{14500} & & \underline{16500} & & & & & & \underline{16400} & 460784 \\
+481609 & & 327609 & & & & & & 336784 & \underline{14600} \\
+\underline{14300} & & \underline{16300} & & & & & & \underline{16200} & 475384 \\
+495909 & & 343909 & & & & & & 352984 & \underline{14400} \\
+ & & \underline{16100} & & & & & & \underline{16000} & 489784 \\
+ & & * & & & & & & * & 
+\end{array} \]
+\ednote{The outermost columns on the left and right continue, from the asterisk on, the columns that begin with $1000000$ and $990025$ respectively. In the column for $995$ the sum after $19400$ is printed $69784$ instead of $68784$ ($49384+19400=68784$), and the error of $1000$ is carried through all the later sums of that column and of its continuation. In the column that begins with $1000000$, $13300$ is printed between $153609$ and $171909$ instead of $18300$; an apparent misprint, since $153609+18300=171909$.}
+\origpage{38}
+Hic ergo numerus $1000009$ duplici modo est in duo quadrata resolubilis quippe
+$=1000^{2}+3^{2}=235^{2}+972^{2}$, vnde is non erit primus: factores vero eius reperientur ex hac
+formula $\frac{1000\pm 972}{235\pm 3}$ ad minimos terminos reducta, vnde oritur:
+\[ \begin{aligned}
+\frac{1000+972}{235+3} &= \frac{1972}{238}\overset{\overset{2}{\smile}}{\Big|}\frac{986}{119}\overset{\overset{17}{\smile}}{\Big|}\frac{58}{7}\ \text{ ergo factor }=3413 \\
+\frac{1000+972}{235-3} &= \frac{1972}{232}\overset{\overset{4}{\smile}}{\Big|}\frac{493}{58}\overset{\overset{29}{\smile}}{\Big|}\frac{17}{2}\ \text{ ergo factor }=293
+\end{aligned} \]
+qui factores facilius inuenientur ex formula $\frac{1000-972}{235\pm 3}$
+$\frac{28}{238}=\frac{14}{119}=\frac{2}{17}$ et $\frac{28}{232}=\frac{7}{58}$. Nouimus ergo esse
+$1000009=293.\,3413$, qui factores nulla alia methodo tam facile reperti fuissent.
+
+\subsection*{EXEMPLVM 4.}
+
+\textbf{§.~49.} \emph{Explorare vtrum hic numerus $233033$ primus sit nec ne?}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 233033 & & 233033 & & 233033 & & 233033 \\
+482^{2}= & 232324 & 477^{2}= & 227529 & 473^{2}= & 223729 & 478^{2}= & 228484 \\ \hline
+& 709 & & 5504 & & 9304 & & 4549 \\
+& 9540 & & 9440 & & 9360 & & 9460 \\ \hline
+& 10249 & & 14944 & & 18664 & & 14009 \\
+& 9340 & & 9240 & & 9160 & & 9260 \\ \hline
+& 19589 & & 24184 & & 27824 & & 23269 \\
+& 9140 & & 9040 & & 8960 & & 9060 \\ \hline
+& 28729 & & 33224 & & 36784 & & 32329 \\
+& 8940 & & 8840 & & 8760 & & 8860 \\ \hline
+& 37669 & & 42064 & & 45544 & & 41189 \\
+& 8740 & & 8640 & & 8560 & & 8660 \\ \hline
+& 46409 & & 50704 & & 54104 & & 49849 \\
+& 8540 & & 8440 & & 8360 & & 8460 \\ \hline
+& 54949 & & 59144 & & 62464 & & 58309 \\
+& 8340 & & 8240 & & 8160 & & 8260 \\ \hline
+& 63289 & & 67384 & & 70624 & & 66569 \\
+& 8140 & & 8040 & & 7960 & & 8060 \\ \hline
+& 71429 & & 75424 & & 78584 & & 74629 \\
+& 7940 & & 7840 & & 7760 & & 7860 \\ \hline
+& 79369 & & 83264 & & 86344 & & 82489 \\
+& 7740 & & 7640 & & 7560 & & 7660 \\ \hline
+& 87109 & & 90904 & & 93904 & & 90149 \\
+& 7540 & & 7440 & & 7360 & & 7460 \\ \hline
+& 94649 & & 98344 & & 101264 & & 97609 \\
+& 7340 & & 7240 & & 7160 & & 7260 \\ \hline
+& 101989 & & 105584 & & 108424 & & 104869 \\
+& 7140 & & 7040 & & 6960 & & 7060 \\ \hline
+& 109129 & & 112624 & & 115384 & & 111929 \\
+& 6940 & & 6840 & & 6760 & & 6860 \\ \hline
+& 116069 & & *\ 119464 & & *\ 122144 & & *\ 118789
+\end{array} \]
+\origpage{39}
+Quia ergo hic numerus, etsi est formae $4n+1$, non est summa duorum quadratorum, vi \emph{Prop.\ V.}
+colligimus eum non esse numerum primum. Factores quidem eius hinc assignare non licet, interim tamen
+concludimus eum saltem duos habere factores formae $4m-1$: qui, inuestigatione instituta, reperientur
+$467.\,499$.
+
+\subsection*{EXEMPLVM 5.}
+
+\textbf{§.~50.} \emph{Explorare vtrum hic numerus $262657$ primus sit nec ne?}
+\[ \begin{array}{rr|rr|rr|rr|}
+& 262657 & & 262657 & & 262657 & & 262657 \\
+511^{2}= & 261121 & 509^{2}= & 259081 & 506^{2}= & 256036 & 504^{2}= & 254016 \\ \hline
+& 1536 & & 3576 & & 6621 & & 8641 \\
+& 10120 & & 10080 & & 10020 & & 9980 \\ \hline
+& 11656 & & 13656 & 129^{2}= & 16641 & & 18621 \\
+& 9920 & & 9880 & & 9820 & & 9780 \\ \hline
+& 21576 & & 23536 & & 26461 & & 28401 \\
+& 9720 & & 9680 & & 9620 & & 9580 \\ \hline
+& 31296 & & 33216 & & 36081 & & 37981 \\
+& 9520 & & 9480 & & 9420 & & 9380 \\ \hline
+& 40816 & & 42696 & & 45501 & & 47361 \\
+& 9320 & & 9280 & & 9220 & & 9180 \\ \hline
+& 50136 & & 51976 & & 54721 & & 56541 \\
+& 9120 & & 9080 & & 9020 & & 8980 \\ \hline
+& 59256 & & 61056 & & 63741 & & 65521 \\
+& 8920 & & 8880 & & 8820 & & 8780 \\ \hline
+& 68176 & & 69936 & & 72561 & & 74301 \\
+& 8720 & & 8680 & & 8620 & & 8580 \\ \hline
+& 76896 & & 78616 & & 81181 & & 82881 \\
+& 8520 & & 8480 & & 8420 & & 8380 \\ \hline
+& 85416 & & 87096 & & 89601 & & 91261 \\
+& 8320 & & 8280 & & 8220 & & 8180 \\ \hline
+& 93736 & & 95376 & & 97821 & & 99441 \\
+& 8120 & & 8080 & & 8020 & & 7980 \\ \hline
+& 101856 & & 103456 & & 105841 & & 107421 \\
+& 7920 & & 7880 & & 7820 & & 7780 \\ \hline
+& 109776 & & 111336 & & 113661 & & 115201 \\
+& 7720 & & 7680 & & 7620 & & 7580 \\ \hline
+& 117496 & & 119016 & & 121281 & & 122781 \\
+& 7520 & & 7480 & & 7420 & & 7380 \\ \hline
+& 125016 & & 126496 & & 128701 & & 130161 \\
+& 7320 & & 7280 & & 7220 & & 7180 \\ \hline
+& *\ 132336 & & *\ 133776 & & *\ 135921 & & *\ 137341
+\end{array} \]
+Cum igitur hic vnicum quadratum occurrat $16641=129^{2}$ ita vt sit vnico modo
+$262657=129^{2}+496^{2}$, hique
+\origpage{40}
+numeri $129$ et $496$ sint inter se primi, certum est numerum $262657$ esse primum.
+
+\subsection*{EXEMPLVM 6.}
+
+\textbf{§.~51.} \emph{Explorare vtrum hic numerus $32129$ sit primus nec ne?}
+\[ \begin{array}{rr|rr|rr|rr}
+& 32129 & & 32129 & & 32129 & & 32129 \\
+152^{2}= & 23104 & 177^{2}= & 31329 & 175^{2}= & 30625 & 170^{2}= & 28900 \\ \hline
+95^{2}= & 9025 & & 800 & & 1504 & & 3229 \\
+& 12700 & & 15200 & & 3400 & & 3300 \\ \hline
+*\ & 21725 & & 16000 & & 4904 & & 6529 \\
+\underline{\hphantom{152^{2}=}} & \underline{\hphantom{23104}} & \underline{\hphantom{177^{2}=}} & \underline{\hphantom{31329}} & & 3200 & & 3100 \\ \hline
+& 32129 & & 32129 & & 8104 & & 9629 \\
+148^{2}= & 21904 & 173^{2}= & 29929 & & 3000 & & 2900 \\ \hline
+& 10225 & & 2200 & & 11104 & & 12529 \\
+& 12300 & & 14800 & & 2800 & & 2700 \\ \hline
+*\ & 22525 & *\ & 17000 & & 13904 & & 15229 \\
+& & & & & \underline{2600} & & \underline{2500} \\
+& & & & *\ & 16504 & *\ & 17729
+\end{array} \]
+Hic igitur numerus quoque vnico modo est in duo quadrata resolubilis $=95^{2}+152^{2}$, sed quia hi
+numeri $95$ et $152$ non sunt primi inter se, sed communem diuisorem habent $19$, numerus propositus
+non erit primus, sed factorem habet $19^{2}=361$, estque $32129=19^{2}.\,89$.
+
+\subsection*{SCHOLION.}
+
+\textbf{§.~52.} Quanquam haec methodus explorandi numeros vtrum sint primi nec ne? tantum ad numeros
+in hac forma $4n+1$ contentos extenditur, tamen saepe numero in diiudicandis numeris magnum subsidium
+afferre potest. Quantum autem aliis regulis hoc idem praestandi antecellat, quilibet, qui periculum
+huius rei facere velit, facile experietur. Qui enim numerum millione non minorem via consueta
+examinare voluerit, eius divisionem per omnes numeros primos ad millenarium vsque tentare debet, quod
+opus intra plures horas non absoluet: dum ope huius regulae ipsi vix semihora opus erit.
+
+\end{document}

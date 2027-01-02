@@ -1,0 +1,45 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 3–13 of Novi Commentarii V (1760).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: [5, 8, 12, 13]
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full Latin text of E241, §§ 1–15, from the first printing. Every page was compared with the scan by a
+    second, independent pass, which found no discrepancies. Five places are kept as printed and marked with
+    an editorial note: p. 5 (a plus sign for a minus, and a turned u), p. 8 (missing parentheses), p. 12
+    (a missing point, and $(m-1)^{m+1}$ for $(m-2)^{m+1}$) and p. 13 (punctuation of the table).
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex. Mathematics and page markers are unchanged; the words inside displays are translated (R21).
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex. Mathematics and page markers are unchanged; the words inside displays are translated (R21).

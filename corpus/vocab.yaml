@@ -48,6 +48,7 @@ languages:
   it: Italian
   ru: Russian
   da: Danish
+  nl: Dutch
 
 # Publication venues. Normalize aggressively — one canonical key per venue.
 #
@@ -228,6 +229,16 @@ venues:
     archives:
       - label: "Biodiversity Heritage Library"
         url: "https://www.biodiversitylibrary.org/bibliography/9527"
+  bullettino-boncompagni:
+    name: "Bullettino di bibliografia e di storia delle scienze matematiche e fisiche"
+    aka: "Boncompagni's Bullettino"
+    founded: 1868
+    ceased: 1887
+    place: "Rome"
+    publisher: "Baldassarre Boncompagni (editor)"
+    note: >-
+      Boncompagni's journal for the history of the mathematical sciences, in which many historical
+      manuscripts were printed for the first time.
   journal-de-mathematiques-pures-et-appliquees:
     name: "Journal de mathématiques pures et appliquées"
     aka: "Liouville's Journal"
