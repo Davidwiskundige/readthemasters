@@ -45,9 +45,9 @@ significance: 'In this reply to Goldbach''s letter of 1 December 1729, Euler giv
   Fermat had written down seven of these numbers in 1640, the sixth and seventh included.[1]
   The sixth, $2^{32}+1$, is the first that is not prime, as Euler himself later found.'
 significance_sources:
-- citation: Fermat to Frenicle, about August 1640, in Œuvres de Fermat, vol. II (1894),
-    no. XLIII, p. 206.
-  url: https://archive.org/details/oeuvresdefermat942ferm
+- citation: Fermat to Frenicle, about August 1640, in this corpus (Œuvres de Fermat,
+    vol. II, 1894, no. XLIII, pp. 205–206).
+  url: /works/fermat-1640-lettre-frenicle-nombres-premiers/
 source:
   scan_url: https://archive.org/details/bub_gb_ZT6u1fau4zUC
   scan_id: archive.org:bub_gb_ZT6u1fau4zUC (Fuss, Correspondance, tome I, 1843, pp.

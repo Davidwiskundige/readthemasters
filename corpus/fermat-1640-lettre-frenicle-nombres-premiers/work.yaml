@@ -1,0 +1,79 @@
+id: fermat-1640-lettre-frenicle-nombres-premiers
+title: Pour les nombres premiers de M. Ferm. à Frenicle
+title_en: Fermat to Frenicle on prime numbers of the form 2^(2^n) + 1 (August 1640?)
+authors:
+- name: Pierre de Fermat
+  wikidata_id: Q75655
+  birth_year: 1607
+  death_year: 1665
+  mactutor: Fermat
+publication:
+  year: 1879
+  venue: bullettino-boncompagni
+  volume: '12'
+  pages: 716–717
+  title_full: '"Fragments sur les nombres premiers", piece XXII in Charles Henry,
+    "Recherches sur les manuscrits de Pierre de Fermat", Bullettino di bibliografia
+    e di storia delle scienze matematiche e fisiche, tomo XII, Rome 1879, pp. 716–717.
+    Reprinted in the offprint of 1880, pp. 192–193, and in Œuvres de Fermat, vol.
+    II, Paris 1894, no. XLIII, pp. 205–206.'
+edition:
+  year: 1879
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing (1879). The editor, Charles Henry,
+    died in 1926; his heading, footnotes and marginal folio references are not transcribed.
+discipline: mathematics
+tags:
+- number-theory
+language: fr
+type: letter
+significance: 'The oldest known statement of Fermat''s claim that the numbers $2^{2^{n}}+1$
+  are all prime, according to the editors of 1894. When the exponent is not a power
+  of $2$, he says, a number $2^{m}+1$ is always composite. When it is one, he is "quasi
+  persuadé" that the number is prime, and he writes out the first seven: $3$, $5$,
+  $17$, $257$, $65537$, then $2^{32}+1$ and $2^{64}+1$. He admits that he has no exact
+  proof, but says that he has excluded a great many divisors. The claim is false.
+  Euler found that $641$ divides $2^{32}+1$, and $2^{64}+1$ is divisible by $274177$.
+  In 1730, answering Goldbach, Euler had still supposed that Fermat had not got as
+  far as the sixth number.[1] The fragment has no date; August 1640 is the conjecture
+  of the 1894 edition.'
+significance_sources:
+- citation: Euler to Goldbach, 8 January 1730, in this corpus.
+  url: /works/euler-1730-lettre-goldbach/
+source:
+  scan_url: https://archive.org/details/bullebiblistoriamatema12
+  scan_id: archive.org:bullebiblistoriamatema12 (Bullettino XII, 1879, pp. 716–717)
+sources:
+  death_date: Pierre de Fermat, died 12 January 1665 (wikidata:Q75655; MacTutor archive,
+    https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/).
+  publication_date: Bullettino di bibliografia e di storia delle scienze matematiche
+    e fisiche, tomo XII, dated 1879 in the signature lines of the scanned volume.
+    Named as the first publication in Œuvres de Fermat II (1894), p. 205, note 1.
+  edition: First printing, Bullettino XII (1879), pp. 716–717, Internet Archive scan
+    bullebiblistoriamatema12, made from the draft copy by Arbogast (Paris, Bibliothèque
+    nationale, nouvelles acquisitions françaises 3280, f. 171). Compared with Œuvres
+    de Fermat II (1894), pp. 205–206.
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1665
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1879
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'
