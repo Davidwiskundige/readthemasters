@@ -1,0 +1,71 @@
+% Faithful transcription — original Latin. Christian Goldbach to Leonhard Euler, Moscow, 1 December 1729.
+% Transcribed from the first printing: P. H. Fuss (ed.), Correspondance mathématique et physique de
+% quelques célèbres géomètres du XVIIIème siècle, tome I, St. Petersburg 1843, Lettre II, pp. 8–10.
+% Scan: Internet Archive bub_gb_ZT6u1fau4zUC (PDF pages 137, 140, 141).
+% The editor's French heading ("Lettre II. Goldbach à Euler") and "Sommaire" are omitted. Points that are
+% worn away in this copy (the comma of "licebit," on p. 8; the points after "etc" on p. 9, in 4^{1-m}.5^m, in 1.2.3 and in 4.5.6) are supplied.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{8}
+Vir Clarissime,
+
+Moscuae $1$ Decembr. $1729$.
+
+Ad epistolam Tuam, quae mihi gratissima fuit, generatim respondeo me in terminis mediis serierum
+inveniendis satis habuisse, si quos in numeros rationales cogere non possem, eosdem per series infinitas
+numerorum rationalium utcunque exprimerem, quodsi deinde ostendi possit seriem hujusmodi, qua valor termini
+medii quaesiti continetur, vel ad numeros irrationales vel ad logarithmos, vel denique ad curvarum quadraturas
+nondum inventas pertinere, id minime contemnendum puto, nam si alii operam dederunt ut incognitam rationem
+diametri ad circulum per seriem infinitam determinarent, e contrario summam seriei nondum cognitam per
+quadraturam circuli explicare licebit, hac tamen notabili
+\origpage{9}
+differentia, quod numeros irrationales ad rationales redigi non posse facile demonstretur, quadraturam vero
+circuli numeris rationalibus definiri non posse nemo, quod sciam, evicerit.
+
+Terminum generalem seriei $1 + 2 + 6 + 24 + \text{etc.}$, quem pro exponente quocunque $m$ facis
+
+\[ \frac{1.2^{m}}{1+m}\cdot\frac{2^{1-m}.3^{m}}{2+m}\cdot\frac{3^{1-m}.4^{m}}{3+m}\cdot\frac{4^{1-m}.5^{m}}{4+m}\cdot\ \text{etc.} \]
+
+sic demonstro: Sit $x$ exponens factoris cujuscunque, erit formula generalis factorum $\frac{x^{1-m}.(x+1)^{m}}{x+m}$, et productum omnium
+factorum a primo usque ad ultimum cujus exponens est $x$, inclusive, $(x+1)^{m} : \left(\frac{(x+1)}{1}\cdot\frac{(x+2)}{2}\cdot\frac{(x+3)}{3}\cdots\frac{(x+m)}{m}\right)$. Ex. gratia si $m = 2$, fiet productum
+factorum ad datum quemcunque factorem (cujus exponens est $x$) $\frac{2(x+1)^{2}}{(x+1)(x+2)} = \frac{2(x+1)}{x+2}$, adeoque productum omnium in infinitum $= 2$.
+Si $m = 3$, erit simile productum ad datum quemcunque factorem $6(x+1)^{3} : \left(\frac{x+1}{1}\right)\left(\frac{x+2}{2}\right)\left(\frac{x+3}{3}\right)$\ednote{So printed, but the factor $6$ is counted twice: it is already contained in the denominators $1, 2, 3$. By the general formula above the product should be $(x+1)^{3}$ divided by the three fractions, or $6(x+1)^{3}$ divided by $(x+1)(x+2)(x+3)$; either tends to $6$, as stated, whereas the printed expression tends to $36$.} adeoque productum omnium in
+infinitum $= 6$, et sic porro. Sed observasti sine dubio series algebraicas omnes, quarum termini consueto more
+per signum $+$ conjungi solent, etiam in hujusmodi factores converti posse, erunt enim hic producta factorum, quae
+illic sunt aggregata terminorum.
+
+Fateor me non satis perspectam habere naturam logarithmorum hyperbolicorum, quin et Cl. Wolfius, ubi de
+logarithmis agit, hyperbolicorum mentionem nullam facit.
+
+In reliquarum serierum, quas commemoras, terminis generalibus, Tuo more per factores exprimendis non magnam
+video difficultatem, nam seriei
+
+\[ \frac{1}{2} + \frac{2.4}{3.5} + \frac{3.6.9}{4.7.10} + \frac{4.8.12.16}{5.9.13.17} + \text{etc.} \]
+
+\origpage{10}
+terminus generalis est $\frac{x}{x+1}\cdot\frac{2x}{2x+1}\cdot\frac{3x}{3x+1}\cdots\frac{mx}{mx+1}$ donec $m$ fiat $= x$, quod si nusquam contingat, erunt factores numero infiniti; sic
+terminus respondens exponenti $\frac{1}{2}$ fit $\frac{1}{3}\cdot\frac{2}{4}\cdot\frac{3}{5}\cdot\frac{4}{6}\cdot\ \text{etc.}$
+
+Seriei $\frac{2}{3} + \frac{2.4}{3.5} + \frac{2.4.6}{3.5.7} + \frac{2.4.6.8}{3.5.7.9} + \text{etc.}$ terminus generalis est
+
+\[ \frac{2(2n+3)}{3(2n+2)}\cdot\frac{4(2n+5)}{5(2n+4)}\cdot\frac{6(2n+7)}{7(2n+6)}\cdot\frac{8(2n+9)}{9(2n+8)}\cdot\ \text{etc.} \]
+
+Seriei $\frac{1}{2} + \frac{1.2}{3.4} + \frac{1.2.3}{4.5.6} + \frac{1.2.3.4}{5.6.7.8} + \text{etc.}$ terminus generalis est\ednote{The expression that follows is right only for $n = 1$. For $n = 2$ and $n = 3$ it gives $\frac{2}{3}$ and $\frac{4}{5}$, while the terms of the series are $\frac{1}{6}$ and $\frac{1}{20}$. It becomes right when the factor $\frac{1}{2}$ in front is replaced by $\frac{1}{2^{2n-1}}$. Whether the slip is in the letter or in the print cannot be seen from this edition.}
+
+\[ \frac{1}{2}\left(\frac{2(4n+2)}{6(n+1)}\cdot\frac{3(4n+6)}{10(n+2)}\cdot\frac{4(4n+10)}{14(n+3)}\cdot\frac{5(4n+14)}{18(n+4)}\cdot\ \text{etc.}\right) \]
+
+neque adeo difficile est assumere numeros quadraturam circuli exprimentes, aliunde jam cognitos et pro iisdem series
+concinnare, quarum terminos medios hi numeri constituant, cujus artificii mihi probe gnarus videris.
+
+Caeterum egregias plane judico methodos, quarum specimina mecum communicasti, neque dubito quin iisdem vestigiis
+progrediens multa nova et praeclara in hoc genere reperturus sis; misi ego quoque nuper ad Cl. Bernoullium nostrum
+theorema, quo methodum summandi series ad calculum quem vocant integralem accomodavi. Vale.
+
+Goldbach.
+
+\emph{P. S.} Notane Tibi est Fermatii observatio omnes numeros hujus formulae $2^{2^{x-1}} + 1$, nempe $3, 5, 17$, etc. esse
+primos, quam tamen ipse fatebatur se demonstrare non posse, et post eum nemo, quod sciam, demonstravit.\ednote{The numbers $3, 5, 17, 257$ and $65537$ are prime, but the next is not: Euler later found that $2^{32} + 1$ is divisible by $641$.}
+
+\end{document}

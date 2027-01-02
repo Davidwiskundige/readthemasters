@@ -1,0 +1,42 @@
+changelog:
+  - date: "2027-01-01"
+    summary: Transcription added (AI draft), pp. 716–717 of the Bullettino, vol. XII (1879).
+  - date: "2027-01-01"
+    summary: Translations (en, nl) added (AI draft).
+
+transcription:
+  status: ai-draft
+  model: claude
+  effort: medium
+  prompt_version: transcribe-v1
+  submitted_via: skill
+  produced: "2027-01-01"
+  verification:
+    model: claude
+    flagged_pages: []
+    date: "2027-01-01"
+  uncertainty_flags: 0
+  note: >-
+    Full text of the fragment from its first printing, compared with the edition of 1894. The misprint in the sixth number (p. 717) is kept and noted.
+
+translations:
+  en:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full English translation made only from our own original.tex.
+  nl:
+    status: ai-draft
+    model: claude
+    effort: medium
+    prompt_version: translate-v1
+    submitted_via: skill
+    source: transcription
+    produced: "2027-01-01"
+    note: >-
+      Full Dutch translation made only from our own original.tex.

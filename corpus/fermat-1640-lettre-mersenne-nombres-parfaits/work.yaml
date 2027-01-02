@@ -1,0 +1,72 @@
+id: fermat-1640-lettre-mersenne-nombres-parfaits
+title: Lettre de Monsieur de Fermat au Reverend Pere Mersenne (juin 1640)
+title_en: Letter to Mersenne on magic squares and perfect numbers (June 1640)
+authors:
+- name: Pierre de Fermat
+  wikidata_id: Q75655
+  birth_year: 1607
+  death_year: 1665
+  mactutor: Fermat
+publication:
+  year: 1679
+  venue: collected-works
+  pages: 176–178
+  title_full: Varia Opera Mathematica D. Petri de Fermat, Senatoris Tolosani (Toulouse,
+    1679), pp. 176–178. Reprinted in Œuvres de Fermat, vol. II, Paris 1894, no. XL,
+    pp. 195–199.
+edition:
+  year: 1679
+  is_transcribed_edition: true
+  rights_cleared: true
+  rights_note: Transcribed from the first printing, the posthumous Varia Opera of
+    1679.
+discipline: mathematics
+tags:
+- number-theory
+language: fr
+type: letter
+significance: 'A number is perfect when it is the sum of its proper divisors, and
+  Euclid had shown that $2^{n-1}(2^{n}-1)$ is perfect whenever $2^{n}-1$ is prime.
+  In March 1640 Frenicle, writing to Mersenne, challenged Fermat to produce a perfect
+  number of $20$ digits, or the next one after that. Fermat had at first believed
+  that $2^{37}-1$ would give one. In this letter, after a page on magic squares, he
+  corrects himself and states the three propositions that showed him the error. The
+  second says that $2^{p}-2$ is divisible by $2p$ when $p$ is an odd prime: the case
+  of base $2$ of what is now called Fermat''s little theorem. The third says that
+  every prime divisor of $2^{p}-1$ is one more than a multiple of $2p$. So for $p=37$
+  he needed to try only $149$ and then $223$, which divides it. He says that he found
+  and proved the propositions "non sans peine", but gives no proof. The letter is
+  undated; June 1640 is the dating of the 1894 edition.'
+source:
+  scan_url: https://archive.org/details/variaoperamathe00ferm
+  scan_id: archive.org:variaoperamathe00ferm (Varia Opera, 1679, pp. 176–178)
+sources:
+  death_date: Pierre de Fermat, died 12 January 1665 (wikidata:Q75655; MacTutor archive,
+    https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/).
+  publication_date: Varia Opera Mathematica, Toulouse 1679; first printing recorded
+    as "Va, p. 176–178" in Œuvres de Fermat II (1894), p. 195.
+  edition: First printing, Varia Opera (1679), pp. 176–178, Internet Archive scan
+    variaoperamathe00ferm. Compared with Œuvres de Fermat II (1894), pp. 195–199.
+copyright_assessment:
+  public_domain: true
+  evaluated:
+    pma_70:
+      verdict: pass
+      inputs:
+        death_years:
+        - 1665
+        term: 70
+    us_publication:
+      verdict: pass
+      inputs:
+        publication_year: 1679
+        term: 95
+    edition_rights:
+      verdict: pass
+      inputs:
+        rights_cleared: true
+    translation_source:
+      verdict: pass
+      inputs:
+        external_translations: 0
+  evaluated_at: '2027-01-01'

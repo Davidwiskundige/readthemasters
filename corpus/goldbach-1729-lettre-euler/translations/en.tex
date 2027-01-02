@@ -1,0 +1,69 @@
+% English translation, made from our own transcription (original.tex), not from any existing
+% translation. Every math expression and \origpage marker is unchanged; only the prose and the editorial
+% notes are translated.
+\documentclass{article}
+\usepackage{readmasters}
+\begin{document}
+
+\origpage{8}
+Most distinguished Sir,
+
+Moscow, $1$ December $1729$.
+
+To your letter, which was most welcome to me, I reply in general that, in finding the intermediate terms of series, I have
+been content, if there were any that I could not force into rational numbers, to express these in some way by infinite
+series of rational numbers. And if it can then be shown that a series of this kind, in which the value of the intermediate term sought is contained, belongs either to irrational numbers, or to logarithms, or finally to as yet undiscovered quadratures of
+curves, I think that this is by no means to be despised. For if others have taken pains to determine the unknown
+ratio of the diameter to the circumference by an infinite series, one will conversely be able to express the sum of a
+series, not yet known, by the quadrature of the circle, yet with this notable
+\origpage{9}
+difference, that it is easily demonstrated that irrational numbers cannot be reduced to rational ones, whereas no one,
+so far as I know, has proved that the quadrature of the circle cannot be determined by rational numbers.
+
+The general term of the series $1 + 2 + 6 + 24 + \text{etc.}$, which for any exponent $m$ you give as
+
+\[ \frac{1.2^{m}}{1+m}\cdot\frac{2^{1-m}.3^{m}}{2+m}\cdot\frac{3^{1-m}.4^{m}}{3+m}\cdot\frac{4^{1-m}.5^{m}}{4+m}\cdot\ \text{etc.} \]
+
+I demonstrate thus: Let $x$ be the exponent of any factor; the general formula of the factors will be $\frac{x^{1-m}.(x+1)^{m}}{x+m}$, and the
+product of all the factors from the first up to the last, whose exponent is $x$, inclusive, $(x+1)^{m} : \left(\frac{(x+1)}{1}\cdot\frac{(x+2)}{2}\cdot\frac{(x+3)}{3}\cdots\frac{(x+m)}{m}\right)$. For example, if
+$m = 2$, the product of the factors up to any given factor (whose exponent is $x$) becomes $\frac{2(x+1)^{2}}{(x+1)(x+2)} = \frac{2(x+1)}{x+2}$, and so the product of
+all to infinity $= 2$. If $m = 3$, the corresponding product up to any given factor will be $6(x+1)^{3} : \left(\frac{x+1}{1}\right)\left(\frac{x+2}{2}\right)\left(\frac{x+3}{3}\right)$\ednote{So printed, but the factor $6$ is counted twice: it is already contained in the denominators $1, 2, 3$. By the general formula above the product should be $(x+1)^{3}$ divided by the three fractions, or $6(x+1)^{3}$ divided by $(x+1)(x+2)(x+3)$; either tends to $6$, as stated, whereas the printed expression tends to $36$.} and so the product
+of all to infinity $= 6$, and so on. But you have without doubt observed that all algebraic series, whose terms are
+usually joined in the accustomed way by the sign $+$, can also be converted into factors of this kind, for what are there aggregates of terms
+will here be products of factors.
+
+I confess that I do not have sufficient insight into the nature of hyperbolic logarithms; indeed even the celebrated
+Wolff, where he treats of logarithms, makes no mention of hyperbolic ones.
+
+In expressing by factors, in your manner, the general terms of the remaining series that you mention, I see no great
+difficulty, for of the series
+
+\[ \frac{1}{2} + \frac{2.4}{3.5} + \frac{3.6.9}{4.7.10} + \frac{4.8.12.16}{5.9.13.17} + \text{etc.} \]
+
+\origpage{10}
+the general term is $\frac{x}{x+1}\cdot\frac{2x}{2x+1}\cdot\frac{3x}{3x+1}\cdots\frac{mx}{mx+1}$ until $m$ becomes $= x$, and if this nowhere happens, the factors will be infinite in number;
+thus the term corresponding to the exponent $\frac{1}{2}$ becomes $\frac{1}{3}\cdot\frac{2}{4}\cdot\frac{3}{5}\cdot\frac{4}{6}\cdot\ \text{etc.}$
+
+Of the series $\frac{2}{3} + \frac{2.4}{3.5} + \frac{2.4.6}{3.5.7} + \frac{2.4.6.8}{3.5.7.9} + \text{etc.}$ the general term is
+
+\[ \frac{2(2n+3)}{3(2n+2)}\cdot\frac{4(2n+5)}{5(2n+4)}\cdot\frac{6(2n+7)}{7(2n+6)}\cdot\frac{8(2n+9)}{9(2n+8)}\cdot\ \text{etc.} \]
+
+Of the series $\frac{1}{2} + \frac{1.2}{3.4} + \frac{1.2.3}{4.5.6} + \frac{1.2.3.4}{5.6.7.8} + \text{etc.}$ the general term is\ednote{The expression that follows is right only for $n = 1$. For $n = 2$ and $n = 3$ it gives $\frac{2}{3}$ and $\frac{4}{5}$, while the terms of the series are $\frac{1}{6}$ and $\frac{1}{20}$. It becomes right when the factor $\frac{1}{2}$ in front is replaced by $\frac{1}{2^{2n-1}}$. Whether the slip is in the letter or in the print cannot be seen from this edition.}
+
+\[ \frac{1}{2}\left(\frac{2(4n+2)}{6(n+1)}\cdot\frac{3(4n+6)}{10(n+2)}\cdot\frac{4(4n+10)}{14(n+3)}\cdot\frac{5(4n+14)}{18(n+4)}\cdot\ \text{etc.}\right) \]
+
+nor is it so difficult to take numbers expressing the quadrature of the circle, already known from elsewhere, and to
+devise for them series of which these numbers constitute the intermediate terms, an art in which you seem to me well versed.
+
+For the rest, I judge the methods of which you have communicated specimens to me to be plainly excellent, and I do not
+doubt that, proceeding in the same footsteps, you will find many new and splendid things in this field. I too recently
+sent to our celebrated Bernoulli a theorem by which I have adapted the method of summing series to the calculus that
+they call integral. Farewell.
+
+Goldbach.
+
+\emph{P. S.} Is Fermat's observation known to you, that all numbers of this formula $2^{2^{x-1}} + 1$, namely $3, 5, 17$, etc., are
+primes? He himself, however, admitted that he could not demonstrate it, and after him no one, so far as I know, has
+demonstrated it.\ednote{The numbers $3, 5, 17, 257$ and $65537$ are prime, but the next is not: Euler later found that $2^{32} + 1$ is divisible by $641$.}
+
+\end{document}
